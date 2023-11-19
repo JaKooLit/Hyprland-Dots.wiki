@@ -13,6 +13,6 @@
 + Some users reported that they are getting rofi-theme error after upgrade like [THIS](https://github.com/JaKooLit/screenshots/blob/main/Errors/rofi-theme-error.jpg). Inorder to fix that open tty ( SUPER Enter) and execute this command 
 ```bash
 ln -sf "$HOME/.cache/wal/colors-rofi-dark.rasi" "$HOME/.config/rofi/pywal-color/pywal-theme.rasi"
-
+```
 
 + Disabling Wallpaper Change. - By default, it is changing wallpaper every 5 mins. If you dont want that, you can edit ~/.config/hypr/configs/Execs.conf with your favorite editor or SUPER E , choose view Execs.conf . comment by adding # on exec-once = $SwwwRandom $WallpaperPath # random wallpaper switcher every 5 minutes. Reboot to take effect as logout does not work since the initial part of script (timer) is already loaded in system's memory
