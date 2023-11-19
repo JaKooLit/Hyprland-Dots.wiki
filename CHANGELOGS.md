@@ -7,7 +7,7 @@
 - samples of rofi-themes
 <p align="center">
     <img align="center" width="49%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Changelogs-Screenshots/rofi-19-11-23/rofi1.png" /> <img align="center" width="49%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Changelogs-Screenshots/rofi-19-11-23/rofi2.png" />   
-    <img align="center" width="49%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Changelogs-Screenshots/rofi-19-11-23/rofi4.png" /> <img align="center" width="49%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Changelogs-Screenshots/rofi-19-11-23/rofi4.png" />
+    <img align="center" width="49%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Changelogs-Screenshots/rofi-19-11-23/rofi4.png" /> <img align="center" width="49%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Changelogs-Screenshots/rofi-19-11-23/rofi6.png" />
 
 - more rofi screenshots [`Link`](https://github.com/JaKooLit/screenshots/tree/main/Changelogs-Screenshots/rofi-19-11-23)  
 
