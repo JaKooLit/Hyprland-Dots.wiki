@@ -1,5 +1,9 @@
 ## CHANGES
 
+### 20-Nov-2023
+- added Rose-Pine waybar style
+- Officially moved Changelogs into WIKI
+
 ### 19-Nov-2023
 - Created a wiki page to utilize a centralized tips and FAQ. And also to not over populate Readme page
 - Tweaks on rofi themes
