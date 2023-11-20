@@ -1,10 +1,8 @@
 ### Welcome to my Hyprland help, and tips and tricks #
 
-If you have questions, or need help you can open issue on my github
-Or you can reach me in or join on Discord that I admin
-Discord link https://discord.gg/V2SJ92vbEN  
+If you have questions, or need help you can open issue on my github. Or you can reach me in or join my Discord Server - link https://discord.gg/V2SJ92vbEN  
 
-Common Operation Keys
+### Common Operation Keys
   Super = Windows Key
 
 - common operations
@@ -31,7 +29,7 @@ Common Operation Keys
   Super Shift Tab         *cycle previous workspaces*
 
   
-wallpaper / styling stuff
+### wallpaper / styling stuff
   CTRL    ALT     w       *wallpaper shuffle* (right click on wallpaper   waybar module)
   Super           w       *wallpaper select* (click on wallpaper waybar    module) add more wallpaper in ~/Pictures/wallpapers
   
@@ -41,24 +39,24 @@ wallpaper / styling stuff
   
   - scripts for wallpaper stuff are located in *~/.config/hypr/scripts* file names `DarkLight.sh` `Wallpaper.sh` `WallpaperSelect.sh` `WallpaperRandom.sh` (last one for automatic wallpaper changed every 5 mins)
 
-Monitor, executables, keybindings, window rules, 
+### Monitor, executables, keybindings, window rules, 
   - files are located in *~/.config/hypr/configs* . View with SUPER E
   - Keybindings file is located here *~/.config/hypr/configs/Keybinds.conf*
 
-Taking Screen shots (you may need to hold down the function (`fn`) key. You can change keybinds in *~/.config/hypr/configs/Keybinds.conf*)
+### Taking Screen shots (you may need to hold down the function (`fn`) key. You can change keybinds in *~/.config/hypr/configs/Keybinds.conf*)
   Super PrintScr(button)       *full screenshot*
   Super Shift PrintSrc(button) *active window screenshot*         
   Super CTRL SHIFT PrintScr    *full screenshot + timer (5s)*
   Super Alt PrintScr           *full screenshot + timer (10s)*
   Super Shift S                *screenshot with swappy*
 
-clipboard manager (cliphist)
+### clipboard manager (cliphist)
   Super Alt V   *launch the rofi menu of clipboard manager* 
     - click to select the clipboard. And paste as normal (CTRL V or right click menu)
     - to clean up clipboard manager, launch kitty (super enter) then type ```cliphist wipe```
 
 
-waybar customizations
+### waybar customizations
   - waybar font too big or too small. Edit the font-size in waybar styles located in ~/.config/waybar/styles/ . By default, it is set to 98%. After adjusting the GTK font scaling to your liking, edit all the waybar styles. Reduce or increase according to your needs. NOTE that its on percent %. You can also change to px whichever suits you. Note: This corresponds well with nwg-look
 
   - if you want 12h format instead of 24H format, edit the ~/.config/waybar/modules look for clock. for 12h format, should be like %I:%M%P; for 24H format, %H:%M:%S.. ensure to disable one format by adding // before that line. For clock formatting, you can use website: https://help.gnome.org/users/gthumb/stable/gthumb-date-formats.html.en
@@ -74,7 +72,7 @@ waybar customizations
 
   - 4 waybar hyprland/workspaces to choose from. Circle Roman Number, pacman, and workspace number and icons. Just assign accordingly on waybar configs. They are called hyprland/workspaces, #2, #3, #4 etc...
 
-Hyprland configurations
+### Hyprland configurations
   - *Hyprland* configuration files are in `~/.config/hypr/configs` Can view using SUPER E (by default, will be opened with nano. You can edit default editor by editing ~/.config/hypr/scripts/QuickEdit.sh)
   - files located in this folder can be edited using editor of your choice.
 
@@ -83,12 +81,12 @@ Hyprland configurations
   
   - a guide on wiki - https://wiki.hyprland.org/Nvidia/
 
-other notes
+### other notes
   - *Multimedia keys* - may not work for every keyboard may need to hold down the function (`fn`) key
   - Follow the wiki - https://wiki.hyprland.org/
   - Follow the github - https://github.com/hyprwm/Hyprland
 
-HIDDEN FEATURES!
+### HIDDEN FEATURES!
   - ROFI BEATS or ONLINE Music ( SUPER SHIFT S) (note: you may need to install yt-dlp or youtube-dl)
   - EMOTICONS (SUPER ALT E) - useful for chats or messages ). Click to copy and CTRL ALT V to paste
 
