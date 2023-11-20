@@ -1,4 +1,4 @@
-### 🐌 Manual copy (not recommended for newbies) as I may have missed something
+### Manual copy (not recommended for newbies) as I may have missed something
 
 - Backup your existing folders in ~/.config (advisable)
 - copy all contents of configs into ~/.config, overwriting all
