@@ -9,3 +9,8 @@ Welcome to the Hyprland-Dots wiki!
 - [Arch-Linux](https://github.com/JaKooLit/Arch-Hyprland)
 
 
+
+### Most of the notable updates, I posted it on my youtube Channel
+- [LINK](https://www.youtube.com/@Ja.Koolit)
+
+#### Updates and changes, I posted on the changelog section
