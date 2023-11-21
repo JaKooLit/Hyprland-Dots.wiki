@@ -1,5 +1,8 @@
 ## CHANGES
 
+### 21-Nov-2023
+- added a small file in ~/.config/hypr/ to indicate the version number. (Note that this will always be higher than the released version)
+
 ### 20-Nov-2023
 - added Rose-Pine waybar style
 - Officially moved Changelogs into WIKI
