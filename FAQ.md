@@ -1,3 +1,13 @@
+### Rofi themes error on start
+- Some users reported that they are getting rofi-theme error after upgrade like [THIS](https://github.com/JaKooLit/screenshots/blob/main/Errors/rofi-theme-error.jpg). Inorder to fix that open tty ( SUPER Enter) and execute this command 
+```bash
+ln -sf "$HOME/.cache/wal/colors-rofi-dark.rasi" "$HOME/.config/rofi/pywal-color/pywal-theme.rasi"
+```
+
+### Getting some errors on configs (red colored mark on top) after update,
+- This is is mostly for Arch Linux users. The Arch has NEVER updated their hyprland package [Hyprland-Arch](https://archlinux.org/packages/extra/x86_64/hyprland/). Up to this moment, its already 2 months since they have not updated. To correct this, install hyprland-git (yay or paru -S hyprland-git)
+
+
 ### Themes are broken when changing dark light - 
 - Ensure you have Tokyo Night Dark and Light themes installed and Tokyo Night SE icons or adjust the Dark Light script located in ~/.config/hypr/scripts/DarkLight.sh
 
@@ -13,12 +23,6 @@
 ### Pywal color changed on tty or kitty
 - if you dont want tty (kitty) to change color during wallpaper changed, edit ~/.config/hypr/PywalSwww.sh. At the bottom of the script, change `wal -i $wallpaper_path` to `wal -s $wallpaper_path -s -t` that will skip the changing color of your opened tty. source [pywal](https://github.com/dylanaraps/pywal/wiki/Getting-Started)
 
-
-### Rofi themes error on start
-- Some users reported that they are getting rofi-theme error after upgrade like [THIS](https://github.com/JaKooLit/screenshots/blob/main/Errors/rofi-theme-error.jpg). Inorder to fix that open tty ( SUPER Enter) and execute this command 
-```bash
-ln -sf "$HOME/.cache/wal/colors-rofi-dark.rasi" "$HOME/.config/rofi/pywal-color/pywal-theme.rasi"
-```
 
 ### Wallpaper automatic change Disabling Wallpaper Change. 
 - By default, it is changing wallpaper every 5 mins. If you dont want that, you can edit ~/.config/hypr/configs/Execs.conf with your favorite editor or SUPER E , choose view Execs.conf . comment by adding # on exec-once = $SwwwRandom $WallpaperPath # random wallpaper switcher every 5 minutes. Reboot to take effect as logout does not work since the initial part of script (timer) is already loaded in system's memory
