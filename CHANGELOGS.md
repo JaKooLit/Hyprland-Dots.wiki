@@ -1,5 +1,9 @@
 ## CHANGES
 
+### 22-Nov-2023
+- Removal of unnecessary margins on waybar styles which causes misalignments of waybar modules in vertical layout
+- fixed alignment of backlight module in vertical waybar layout
+
 ### 21-Nov-2023
 - added a small file in ~/.config/hypr/ to indicate the version number. (Note that this will always be higher than the released version)
 
