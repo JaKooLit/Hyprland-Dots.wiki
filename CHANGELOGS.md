@@ -10,6 +10,11 @@
 
 - Notes if manual upgrading.. To enable the semi transparent on the rofi themes, you need to copy the wal folder into your ~/.config . After that, choose wallpaper.. and once you relaunch rofi, you will get the semi-transparent.
 
+- network speed waybar indicator module created called network#speed. NOTE!!!! that this is only available in Default layout! If you require on other layout, just add network#speed on which layout you wanted to appear
+<p align="center">
+    <img align="center" width="49%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Changelogs-Screenshots/network-speed.png" /> 
+
+
 
 ### 22-Nov-2023
 - Removal of unnecessary margins on waybar styles which causes misalignments of waybar modules in vertical layout

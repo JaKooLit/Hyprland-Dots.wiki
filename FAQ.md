@@ -24,5 +24,9 @@ ln -sf "$HOME/.cache/wal/colors-rofi-dark.rasi" "$HOME/.config/rofi/pywal-color/
 - if you dont want tty (kitty) to change color during wallpaper changed, edit ~/.config/hypr/PywalSwww.sh. At the bottom of the script, change `wal -i $wallpaper_path` to `wal -s $wallpaper_path -s -t` that will skip the changing color of your opened tty. source [pywal](https://github.com/dylanaraps/pywal/wiki/Getting-Started)
 
 
-### Wallpaper automatic change Disabling Wallpaper Change. 
+### How to disable automatic wallpaper change? 
 - By default, it is changing wallpaper every 5 mins. If you dont want that, you can edit ~/.config/hypr/configs/Execs.conf with your favorite editor or SUPER E , choose view Execs.conf . comment by adding # on exec-once = $SwwwRandom $WallpaperPath # random wallpaper switcher every 5 minutes. Reboot to take effect as logout does not work since the initial part of script (timer) is already loaded in system's memory
+
+
+### Waybar modules are missing on some waybar layouts.
+- Every waybar layouts are unique. You need to add manually or reorganize the waybar modules according to your preference.
