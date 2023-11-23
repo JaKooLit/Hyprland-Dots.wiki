@@ -3,14 +3,13 @@
 ### 23-Nov-2023
 - Dark rofi theme enhanced 
 <p align="center">
-    <img align="center" width="49%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Changelogs-Screenshots/rofi-23-11-23/rofi1.png" /> <img align="center" width="49%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Changelogs-Screenshots/rofi-23-11-23/rofi4.png" />   
-    <img align="center" width="49%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Changelogs-Screenshots/rofi-23-11-23/rofi5.png" /> <img align="center" width="49%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Changelogs-Screenshots/rofi-23-11-23/rofi7.png" />
+    <img align="center" width="49%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Changelogs-Screenshots/rofi-23-11-23/rofi1.png" /> <img align="center" width="49%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Changelogs-Screenshots/rofi-23-11-23/rofi5.png" />   
+    <img align="center" width="49%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Changelogs-Screenshots/rofi-23-11-23/rofi-light1.png" /> <img align="center" width="49%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Changelogs-Screenshots/rofi-23-11-23/rofi-light2.png" />
 
 - more rofi screenshots [`Link`](https://github.com/JaKooLit/screenshots/tree/main/Changelogs-Screenshots/rofi-23-11-23) 
 
 - Notes if manual upgrading.. To enable the semi transparent on the rofi themes, you need to copy the wal folder into your ~/.config . After that, choose wallpaper.. and once you relaunch rofi, you will get the semi-transparent.
 
-- Take note, this is only for dark themes.. (for now).. 
 
 ### 22-Nov-2023
 - Removal of unnecessary margins on waybar styles which causes misalignments of waybar modules in vertical layout
