@@ -1,5 +1,9 @@
 ## CHANGES
 
+### 24-Nov-2023 (on v2.1.9 Branch)
+- Added Fira Code Medium for Dunst
+- Corrected Dark Light script (small mistake)
+
 ### 23-Nov-2023
 - Dark rofi theme enhanced 
 <p align="center">
