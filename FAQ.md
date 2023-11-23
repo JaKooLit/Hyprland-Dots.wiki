@@ -1,3 +1,7 @@
+### How to change wallpaper
+- Just add your wallpaper in ~/Pictures/wallpapers and choose it with SUPER W. 
+-However, do note that automatic wallpaper change still in effect by default. See below for disabling the automatic wallpaper change
+
 ### Rofi themes error on start
 - Some users reported that they are getting rofi-theme error after upgrade like [THIS](https://github.com/JaKooLit/screenshots/blob/main/Errors/rofi-theme-error.jpg). Inorder to fix that open tty ( SUPER Enter) and execute this command 
 ```bash
