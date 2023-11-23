@@ -14,3 +14,6 @@ Welcome to the Hyprland-Dots wiki!
 - [LINK](https://www.youtube.com/@Ja.Koolit)
 
 #### Updates and changes, I posted on the changelog section
+
+
+[<img src="https://i.ytimg.com/vi/nO7uwtKLgOo/maxresdefault.jpg" width="50%">](https://www.youtube.com/watch?v=nO7uwtKLgOo "Hyprland-Dots")
