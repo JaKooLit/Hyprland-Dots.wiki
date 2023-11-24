@@ -2,6 +2,7 @@
 - Just add your wallpaper in ~/Pictures/wallpapers and choose it with SUPER W. 
 - However, do note that automatic wallpaper change still in effect by default. See below for disabling the automatic wallpaper change
 - If you want to change and make it permanent, edit the ~/.config/hypr/configs/Execs.conf . You will see the note I placed "persistent" wallpaper
+- Dark Light wallpapers are placed in ~/Pictures/wallpapers/Dynamic-Wallpapers/
 
 ### Rofi themes error on start
 - Some users reported that they are getting rofi-theme error after upgrade like [THIS](https://github.com/JaKooLit/screenshots/blob/main/Errors/rofi-theme-error.jpg). Inorder to fix that open tty ( SUPER Enter) and execute this command 
