@@ -4,6 +4,7 @@
 - Changelogs now every released only and not on dates where made changes
 - Added Fira Code Medium for Dunst
 - Corrected Dark Light script (small mistake)
+- changes of border and shadow colors based on pywal. As a result, the catppuccin themes have been dropped.
 - Rofi-Power menu has been introduced. Thanks to @darkeddie
 - Wlogout configs removed
 - Clean up of scripts
