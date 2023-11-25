@@ -8,6 +8,8 @@
 - Rofi-Power menu has been introduced. Thanks to @darkeddie
 - Wlogout configs removed
 - Clean up of scripts
+<p align="center">
+    <img align="center" width="49%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Changelogs-Screenshots/v2.1.9/rofi.png" /> 
 
 ### 23-Nov-2023
 - Dark rofi theme enhanced 
