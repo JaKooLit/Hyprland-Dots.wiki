@@ -1,8 +1,12 @@
 ## CHANGES
 
-### 24-Nov-2023 (on v2.1.9 Branch)
+### v.2.1.9
+- Changelogs now every released only and not on dates where made changes
 - Added Fira Code Medium for Dunst
 - Corrected Dark Light script (small mistake)
+- Rofi-Power menu has been introduced. Thanks to @darkeddie
+- Wlogout configs removed
+- Clean up of scripts
 
 ### 23-Nov-2023
 - Dark rofi theme enhanced 
