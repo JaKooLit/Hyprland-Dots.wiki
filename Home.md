@@ -8,6 +8,7 @@ Welcome to the Hyprland-Dots wiki!
 
 - [Arch-Linux](https://github.com/JaKooLit/Arch-Hyprland)
 
+- [OpenSUSE(Tumbleweed)](https://github.com/JaKooLit/OpenSuse-Hyprland)
 
 
 ### Most of the notable updates, I posted it on my youtube Channel
