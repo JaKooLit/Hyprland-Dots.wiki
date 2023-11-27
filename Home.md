@@ -11,11 +11,13 @@
 - [OpenSUSE(Tumbleweed)](https://github.com/JaKooLit/OpenSuse-Hyprland)
 
 
-### Most of the notable updates, are posted on my youtube Channel. Please subscribe 😎
+### Most of the notable updates are posted on my youtube Channel. Please subscribe 😎
+
 - [LINK](https://www.youtube.com/@Ja.Koolit)
 
 #### Updates and changes, are posted on the changelog section
+
 - [`Changelogs`](https://github.com/JaKooLit/Hyprland-Dots/wiki/CHANGELOGS)
 
-### My discord
-- my discord channel [`Discord`](https://discord.gg/V2SJ92vbEN)
+
+- my discord server [`Discord`](https://discord.gg/V2SJ92vbEN)
