@@ -1,0 +1,3 @@
+Hyprland - Obviously :)
+waybar
+dunst
