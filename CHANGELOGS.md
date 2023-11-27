@@ -4,10 +4,10 @@
 - Dunst pywal
 - some waybar styles renaming and some bug fixing / alignment
 
-
 ### v2.1.10
-- mostly clean up of scripts / and configs
+- mostly clean up / rewriting of scripts / and configs
 - added new-wallaper (Anime-girl by Abyss)
+- Random wallpaper auto change now increased timing to change every 15 mins
 
 ### v.2.1.9
 - Changelogs now every released only and not on dates where made changes
