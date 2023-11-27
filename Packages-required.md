@@ -1,4 +1,4 @@
-## List of packages for these dots
+## List of packages for this dots
 - **Window Manager** --- hyprland (duh)
 - **Status Bar** --- waybar 
 - **App Launcher** --- rofi 
@@ -23,7 +23,7 @@
 - **Theme** --- Tokyo-Night with Tokyo Night SE icons + Bibata Modern Cursor
 
 
-#### Those are just small list. You can edit/view on the distro-hyprland install scripts below
+#### <u>These are just small list. You can edit/view on the distro-hyprland install scripts below<u>
 
 ## Installation
 - See Readme for dots
