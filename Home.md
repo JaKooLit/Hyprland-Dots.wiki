@@ -12,12 +12,11 @@
 
 
 ### Most of the notable updates are posted on my youtube Channel. Please subscribe 😎
-
 - [LINK](https://www.youtube.com/@Ja.Koolit)
 
 #### Updates and changes, are posted on the changelog section
-
 - [`Changelogs`](https://github.com/JaKooLit/Hyprland-Dots/wiki/CHANGELOGS)
 
 
+#### Discord Server
 - my discord server [`Discord`](https://discord.gg/V2SJ92vbEN)
