@@ -1,6 +1,11 @@
 #### 👋 Welcome to my Hyprland help, and tips and tricks #
 
-If you have questions, or need help you can open issue on my github. Or you can reach me in or join my Discord Server - link https://discord.gg/V2SJ92vbEN  
+If you have questions, or need help you can open issue on my github. Or you can reach me in or join my Discord Server - link https://discord.gg/V2SJ92vbEN
+
+#### 🔙 Make backup
+- Before making any change in config files make a backup
+- > `cp fileName.conf fileName.bak`
+
 
 #### ⌨️ Common Operation Keys
   >> Super = Windows Key
