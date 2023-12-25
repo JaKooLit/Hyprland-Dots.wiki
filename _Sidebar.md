@@ -5,7 +5,7 @@
 - **[Changelogs](./Changelogs)**
 - **[FAQ](./FAQ)**
 - **[TIPS](./TIPS)**
-- **[Notes to remember](./Notes_to_remember)**
+- **[NOTES to remember](./Notes_to_remember)**
 - **[Gallery](./Gallery)**
 - **[Other Distros](./Other_Distros)**
-- **[Videos and Reviews](./Videos.md)**
+- **[Youtube Videos](./Youtube_Videos)**
