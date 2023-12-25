@@ -1,6 +1,6 @@
 ## CHANGES
 
-#### v2.2.1 (still on upstream or not yet released)
+#### v2.2.1
 - Readme updated to avoid confusion between copy, install, upgrade
 - moved network speed waybar module on default layouts to not interfere with tray due to constant changing of values
 - Added Tokyo-Day kvantum theme app
