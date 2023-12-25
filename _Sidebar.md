@@ -1,5 +1,5 @@
 - **[Home](./Home)**
-- **[Installation Copy & Update](./Installation_Update)**
+- **[Installation Copy & Update](./Install_&_Update)**
 - **[Packages Required](./Packages_Required)**
 - **[Known Issues](./Known_Issues)**
 - **[Changelogs](./Changelogs)**
@@ -8,4 +8,4 @@
 - **[Notes to remember](./Notes_to_remember)**
 - **[Gallery](./Gallery)**
 - **[Other Distros](./Other_Distros)**
-- **[Videos and Reviews](./Videos_and_Reviews.md)**
+- **[Videos and Reviews](./Videos.md)**
