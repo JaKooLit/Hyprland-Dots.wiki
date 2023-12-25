@@ -15,7 +15,7 @@
 - [LINK](https://www.youtube.com/@Ja.Koolit)
 
 #### Updates and changes, are posted on the changelog section
-- [`Changelogs`](https://github.com/JaKooLit/Hyprland-Dots/wiki/001 CHANGELOGS)
+- [`Changelogs`](https://github.com/JaKooLit/Hyprland-Dots/wiki/Changelogs)
 
 
 #### Discord Server

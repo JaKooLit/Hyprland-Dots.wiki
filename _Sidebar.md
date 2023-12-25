@@ -8,3 +8,4 @@
 - [Notes to remember](./Notes_to_remember)
 - [Gallery](./Gallery)
 - [Other Distros](./Other_Distros)
+- [Videos and Reviews](./Videos_and_Reviews.md)
