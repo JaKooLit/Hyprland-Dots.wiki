@@ -119,4 +119,8 @@
   - ROFI BEATS or ONLINE Music ( SUPER CTRL S) (note: you may need to install yt-dlp or youtube-dl). You can edit the links of your choice. Script is located in `~/.config/hypr/scripts/RofiBeats.sh`
   - EMOTICONS (SUPER ALT E) - useful for chats or messages ). Click to copy and CTRL ALT V to paste
 
-
+#### 💡 Reducing cpu usages / Battery saving
+  - Hyprland has a nice animation but it cost cpu and gpu usages including ram usages.
+  - On this dotfiles, you disable the borderangle animation in Hyprland settings under animations.
+  - You can also disable blur, reduce the shadow
+  - You can also refer to [`Hyprland Wiki`](https://wiki.hyprland.org/hyprland-wiki/pages/FAQ/#how-do-i-make-hyprland-draw-as-little-power-as-possible-on-my-laptop)
