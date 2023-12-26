@@ -1,5 +1,10 @@
 ## CHANGES
 
+#### v2.2.2 (Upcoming changes)
+- implementating swaync in favor of dunst
+- Screenshot active window (ALT PrintScr)
+- Rearranging configs in preparation for the Easy Upgrade Plan
+
 #### v2.2.1
 - Readme updated to avoid confusion between copy, install, upgrade
 - moved network speed waybar module on default layouts to not interfere with tray due to constant changing of values
