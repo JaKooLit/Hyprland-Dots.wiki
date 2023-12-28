@@ -4,6 +4,7 @@
 - implementating swaync in favor of dunst
 - Screenshot active window (ALT PrintScr)
 - Cleaned up keybinds. Removal of all the vim style functions
+- Added window mode in rofi menu
 - Rearranging configs in preparation for the Easy Upgrade Plan
 
 #### v2.2.1
