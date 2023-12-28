@@ -6,7 +6,7 @@
 - **Terminal** --- kitty 
 - **Font** --- jetbrains, fira code
 - **clipboard manager** --- cliphist 
-- **Notification** --- dunst 
+- **Notification** --- ~~dunst~~ swaync (from v2.2.2 - Still not published) 
 - **Media Player** --- mpv
 - **Lock Screen** --- swaylock-effects
 - **gtk-settings** --- nwg-look
