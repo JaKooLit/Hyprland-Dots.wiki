@@ -1,5 +1,9 @@
 ## CHANGES
 
+#### v2.2.3 (Plan stage)
+- Added custom waybar module called cava_mviz
+- Start to work on upgrade script to only not touch UserConfigs and UserScripts folder inside hypr folder
+
 #### v2.2.2
 - implementating swaync in favor of dunst
 - Screenshot active window (ALT PrintScr)
