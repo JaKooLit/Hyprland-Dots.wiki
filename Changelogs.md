@@ -8,6 +8,8 @@
 - Restructure of Hypr folder in ~/.config/hypr to prepare for future upgrade plans
 - Added templates for contributing, bug report, etc
 - change of default wallpaper and waybar style
+<p align="center">
+    <img align="center" width="100%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Changelogs-Screenshots/v2.2.2/v2.2.2.png" />
 
 #### v2.2.1
 - Readme updated to avoid confusion between copy, install, upgrade
