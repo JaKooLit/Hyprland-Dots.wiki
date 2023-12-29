@@ -5,7 +5,8 @@
 - Screenshot active window (ALT PrintScr)
 - Cleaned up keybinds. Removal of all the vim style functions
 - Added window mode in rofi menu
-- Rearranging configs in preparation for the Easy Upgrade Plan
+- Restructure of Hypr folder in ~/.config/hypr to prepare for future upgrade plans
+- Added templates for contributing, bug report, etc
 
 #### v2.2.1
 - Readme updated to avoid confusion between copy, install, upgrade
