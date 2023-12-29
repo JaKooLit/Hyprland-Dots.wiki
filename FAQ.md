@@ -49,7 +49,7 @@ ln -sf "$HOME/.cache/wal/colors-rofi-dark.rasi" "$HOME/.config/rofi/pywal-color/
 
 #### ♨️ Automatic wallpaper change 
 - By default, it is changing wallpaper every 30 mins. If you dont want that, you can edit `~/.config/hypr/configs/Execs.conf` (v2.2.2 `~.config/hypr/UserConfigs/Startup_Apps.conf`)  with your favorite text editor or SUPER E , choose view Execs.conf . comment by adding # on exec-once = $SwwwRandom $WallpaperPath # random wallpaper switcher every 30 minutes. Reboot to take effect as logout does not work since the initial part of script (timer) is already loaded in system's memory
-- From Hyprland-Dots v2.2, the Automatic wallpaper script will not refresh waybar anymore. Means the pywal colors on waybars wont take effect. To quickly apply the pywal colors on waybar, you can press `CTRL SHIFT W` to refresh it.
+- From Hyprland-Dots v2.2, the Automatic wallpaper script will not refresh waybar anymore. Means the pywal colors on waybars wont take effect. To quickly apply the pywal colors on waybar, you can press `SUPER ALT R` to refresh it.
 
 #### ♨️ Waybar modules are missing on some waybar layouts.
 - Every waybar layouts are unique. You need to add manually or reorganize the waybar modules according to your preference.

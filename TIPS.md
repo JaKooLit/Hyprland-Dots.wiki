@@ -79,8 +79,12 @@
 
 #### ⌨️ Keyboard passthrough for VM
   - Starting v2.2.1, the kb_passthrough will be disabled by default. To re-enable, edit `~/.config/hypr/configs/Keybinds.conf` At the bottom you will see the Keyboard passthrough
+  - v2.2.2 woul be `~/.config/hypr/UserConfigs/UserKeybinds.conf`
 
 #### 🎗️ waybar customizations
+  > [!TIP]
+  > Rename your waybar configs and styles that you have costumized so it wont be overwritten during upgrade (plan for v2.2.3)
+
   - waybar font too big or too small. Edit the font-size in waybar styles located in ~/.config/waybar/styles/ . By default, it is set to 97%. After adjusting the GTK font scaling to your liking, edit all the waybar styles. Reduce or increase according to your needs. NOTE that its on percent %. You can also change to px whichever suits you. Note: This corresponds well with nwg-look (GTK Settings). So suggest to adjust first your font settings using nwg-look. And then adjust the waybar.
 
   - if you want 12h format instead of 24H format, edit the ~/.config/waybar/modules look for clock. for 12h format, should be like %I:%M%P; for 24H format, %H:%M:%S.. ensure to disable one format by adding // before that line. For clock formatting, you can use website: https://help.gnome.org/users/gthumb/stable/gthumb-date-formats.html.en
@@ -101,6 +105,7 @@
 #### 🎗️ Hyprland configurations
   - *Hyprland* configuration files are in `~/.config/hypr/configs` Can view using SUPER E (by default, will be opened with nano. You can edit default editor by editing `~/.config/hypr/scripts/QuickEdit.sh`
   - files located in this folder can be edited using editor of your choice.
+  - v2.2.2 Introduced UserConfigs and UserScripts. This is where you can edit according to your preference as this folder wont be touched on the upcoming upgrade function (plan) for v2.2.3
 
 #### 🧲 notes for nvidia gpu users
   - Do note that you need to enable or disable some items in ENVariables.conf file located in `~/.config/hypr/configs/ENVariables.conf`
@@ -109,6 +114,10 @@
 #### 🔒 Swaylock
   - Swaylock-effects has ability to either use either current wallpaper as lock screen or current "workspace" screenshot.
   - To be able to do that, edit ~/.config/swaylock/config . Screenshot means your current window / desktop screen.
+
+#### 🔔 SwayNC
+  - if you only want to use notification part of swayNC, edit ~/.config/swaync/config.json
+  - look at the widgets part. you can disable by putting /* <widget> */ i.e. /*"buttons-grid",*/ or delete that line. Then you can refresh with `SUPER ALT R`
 
 #### 🎗️ other notes
   - *Multimedia keys* - may not work for every keyboard may need to hold down the function (`fn`) key
