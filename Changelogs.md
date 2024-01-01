@@ -5,18 +5,19 @@
 - ~~Start to work on upgrade script to only not touch UserConfigs and UserScripts folder inside hypr folder~~
 - Upgrade script will be offered in v2.2.4 as small re-constructing about UserConfigs and UserCripts folder.
 - slight adjustment on copy.sh to use localectl first then setxkbmap if localectl not available for auto detect kb_layout
-- wallpaper rofi menu
+- small adjustment on wlogout for 4k Monitor
+- wallpaper rofi menu (screenshot of it)
 <p align="center">
     <img align="center" width="100%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Changelogs-Screenshots/v2.2.3/wallpaper_menu.png" />
 
 #### v2.2.2
-- implementating swaync in favor of dunst
 - Screenshot active window (ALT PrintScr)
 - Cleaned up keybinds. Removal of all the vim style functions
 - Added window mode in rofi menu
 - Restructure of Hypr folder in ~/.config/hypr to prepare for future upgrade plans
 - Added templates for contributing, bug report, etc
 - change of default wallpaper and waybar style
+- implementating swaync in favor of dunst (Sceenshot below)
 <p align="center">
     <img align="center" width="100%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Changelogs-Screenshots/v2.2.2/v2.2.2.png" />
 
