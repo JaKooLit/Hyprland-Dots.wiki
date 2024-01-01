@@ -1,9 +1,10 @@
 ## CHANGES
 
-#### v2.2.3 (Plan stage)
+#### v2.2.3
 - Added custom waybar module called cava_mviz
 - ~~Start to work on upgrade script to only not touch UserConfigs and UserScripts folder inside hypr folder~~
 - Upgrade script will be offered in v2.2.4 as small re-constructing about UserConfigs and UserCripts folder.
+- Some scripts are moved into UserScripts since this are the things that probably users needed to edit. Like weather location, or rofi-beats stations.. etc etc
 - slight adjustment on copy.sh to use localectl first then setxkbmap if localectl not available for auto detect kb_layout
 - small adjustment on wlogout for 4k Monitor
 - wallpaper rofi menu (screenshot of it)
