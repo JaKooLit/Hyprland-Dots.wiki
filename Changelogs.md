@@ -3,6 +3,10 @@
 #### v2.2.3 (Plan stage)
 - Added custom waybar module called cava_mviz
 - Start to work on upgrade script to only not touch UserConfigs and UserScripts folder inside hypr folder
+- slight adjustment on copy.sh to use localectl first then setxkbmap if localectl not available for auto detect kb_layout
+- wallpaper rofi menu
+<p align="center">
+    <img align="center" width="100%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Changelogs-Screenshots/v2.2.3/wallpaper_menu.png" />
 
 #### v2.2.2
 - implementating swaync in favor of dunst
