@@ -1,6 +1,7 @@
 ## CHANGES
 
 #### v2.2.3
+- Some keybinds changes. Like Rofi beats is now super shift M, SUPER ALT L for changing layout.. etc etc.. be sure to check the updated Hints and of course keybinds.
 - Added custom waybar module called cava_mviz
 - ~~Start to work on upgrade script to only not touch UserConfigs and UserScripts folder inside hypr folder~~
 - Upgrade script will be offered in v2.2.4 as small re-constructing about UserConfigs and UserCripts folder.
