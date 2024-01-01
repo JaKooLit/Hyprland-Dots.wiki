@@ -35,8 +35,8 @@
   - > Super Ctrl     B     *waybar style* (waybar)
   - > Super Alt      B     *waybar layout* (waybar)
 
-- refresh waybar, dunst, rofi
-  - > Super Alt      R     *reloads waybar, rofi, dunst*
+- refresh waybar, swaync, rofi
+  - > Super Alt      R     *reloads waybar, rofi, swaync*
 - These are only some. All keybinds are located in  *~/.config/hypr/configs/Keybinds.conf*
 
 
@@ -79,11 +79,11 @@
 
 #### ⌨️ Keyboard passthrough for VM
   - Starting v2.2.1, the kb_passthrough will be disabled by default. To re-enable, edit `~/.config/hypr/configs/Keybinds.conf` At the bottom you will see the Keyboard passthrough
-  - v2.2.2 woul be `~/.config/hypr/UserConfigs/UserKeybinds.conf`
+  - v2.2.2 would be `~/.config/hypr/UserConfigs/UserKeybinds.conf`
 
 #### 🎗️ waybar customizations
   > [!TIP]
-  > Rename your waybar configs and styles that you have costumized so it wont be overwritten during upgrade (plan for v2.2.3)
+  > Rename your waybar configs and styles that you have costumized so it wont be overwritten during upgrade (plan for v2.2.4)
 
   - waybar font too big or too small. Edit the font-size in waybar styles located in ~/.config/waybar/styles/ . By default, it is set to 97%. After adjusting the GTK font scaling to your liking, edit all the waybar styles. Reduce or increase according to your needs. NOTE that its on percent %. You can also change to px whichever suits you. Note: This corresponds well with nwg-look (GTK Settings). So suggest to adjust first your font settings using nwg-look. And then adjust the waybar.
 
@@ -105,7 +105,7 @@
 #### 🎗️ Hyprland configurations
   - *Hyprland* configuration files are in `~/.config/hypr/configs` Can view using SUPER E (by default, will be opened with nano. You can edit default editor by editing `~/.config/hypr/scripts/QuickEdit.sh`
   - files located in this folder can be edited using editor of your choice.
-  - v2.2.2 Introduced UserConfigs and UserScripts. This is where you can edit according to your preference as this folder wont be touched on the upcoming upgrade function (plan) for v2.2.3
+  - v2.2.2 Introduced UserConfigs and UserScripts. This is where you can edit according to your preference as this folder wont be touched on the upcoming upgrade function (plan) for ~~v2.2.3~~ v2.2.4 
 
 #### 🧲 notes for nvidia gpu users
   - Do note that you need to enable or disable some items in ENVariables.conf file located in `~/.config/hypr/configs/ENVariables.conf`
@@ -125,7 +125,7 @@
   - Follow the github - https://github.com/hyprwm/Hyprland
 
 #### 🎗️ HIDDEN FEATURES!
-  - ROFI BEATS or ONLINE Music ( SUPER CTRL S) (note: you may need to install yt-dlp or youtube-dl). You can edit the links of your choice. Script is located in `~/.config/hypr/scripts/RofiBeats.sh`
+  - ROFI BEATS or ONLINE Music ( SUPER CTRL S) (note: you may need to install yt-dlp or youtube-dl). You can edit the links of your choice. Script is located in `~/.config/hypr/scripts/RofiBeats.sh` . `Note SUPER SHIFT M on v2.2.3`
   - EMOTICONS (SUPER ALT E) - useful for chats or messages ). Click to copy and CTRL ALT V to paste
 
 #### 💡 Reducing cpu usages / Battery saving

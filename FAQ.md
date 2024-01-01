@@ -37,7 +37,7 @@ ln -sf "$HOME/.cache/wal/colors-rofi-dark.rasi" "$HOME/.config/rofi/pywal-color/
 - to adjust Kitty fonts, edit `~/.config/kitty/kitty.conf`
 
 #### ♨️ Keyboard shortcuts or customized Keybinds are broken! 
-- copy over your previous Keybinds.conf from the hypr-backup in `~/.config/hypr/configs` (v2.2.2 UserConfigs and UserScripts directories wont be touched during update)
+- copy over your previous Keybinds.conf from the hypr-backup in `~/.config/hypr/configs` (v2.2.3 UserConfigs and UserScripts directories)
 
 #### ♨️ Background for rofi is not changing 
 - This actually applies to multimonitor setup! I have designed that background will be pulled from ~/.cache/swww first monitor. To fix, delete the files in ~/.cache/swww and then reselect a new wallpaper either by `SUPER W` or `CTRL ALT W`.
@@ -76,10 +76,11 @@ ln -sf "$HOME/.cache/wal/colors-rofi-dark.rasi" "$HOME/.config/rofi/pywal-color/
 #### 💻 Laptop, while lid was closed, whenever do changes on settings or automatic wallpaper change, the main laptop display woke's up or re-enabled.
 - it is now offered as optional in v2.1.18 . See notes on Laptops.conf and LaptopDisplay.conf in ~/.config/hypr/configs. (v2.2.2 `~/.config/hypr/UserConfigs/` )
 - The reason being optional is that there is a CON for doing this. See NOTES in Laptops.conf
+- or one solution if you have only 1 external monitor, is to just mirror your laptop display :)
 
 #### 📽️ Screen Recording like OBS
 - Install pipewire and OBS
-- If OBS screenshare still does not work, you could try forcing to start the xdg-desktop-portal-hyprland. Edit ~/.config/hypr/configs/Execs.conf (xdg-desktop-portal-hyprland). Remove # before exec-once=$scriptsDir/PortalHyprland.sh . Logout and relogin
+- If OBS screenshare still does not work, you could try forcing to start the xdg-desktop-portal-hyprland. Edit ~/.config/hypr/configs/Execs.conf (xdg-desktop-portal-hyprland). `from v2.2.2 - ~/.config/hypr/UserConfigs/Startup_Apps.conf` Remove # before exec-once=$scriptsDir/PortalHyprland.sh . Logout and relogin
 
 #### ⌨️ Added keybinds but does not work
 - make sure that it does not conflict with other pre-defined keybinds in `~/.config/hypr/configs/Keybinds.conf`. If you think that I should change the pre-defined Keybinds due to conflict with i.e Global Shortcuts, let me know through github or on my Discord Server. Make sure to present a valid argument

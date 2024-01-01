@@ -6,7 +6,7 @@
 - **Terminal** --- kitty 
 - **Font** --- jetbrains, fira code
 - **clipboard manager** --- cliphist 
-- **Notification** --- ~~dunst~~ swaync (from v2.2.2 - Still not published) 
+- **Notification** --- ~~dunst~~ swaync (from v2.2.2)
 - **Media Player** --- mpv
 - **Lock Screen** --- swaylock-effects
 - **gtk-settings** --- nwg-look
@@ -24,7 +24,7 @@
 
 ### Optional
 - **File Manager** - Thunar
-- **Shell** --- zsh 
+- **Shell** --- zsh + oh-my-zsh
 - **Theme** --- Tokyo-Night GTK Themes and icons + Bibata Modern Cursor
 - **Bluetooth** --- Bluez, blueman
 - **misc** --- pokemon-colorscripts
