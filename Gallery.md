@@ -1,6 +1,6 @@
 The Gallery
 
-Waybars: 
+#### Waybars: 
 - Plenty layouts to choose and plenty styles that you can mix and match
 <p align="center">
 <img align="center" width="100%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/gallery/waybar/waybar1.png" /> 
