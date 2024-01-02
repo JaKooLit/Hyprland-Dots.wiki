@@ -43,9 +43,9 @@ ln -sf "$HOME/.cache/wal/colors-rofi-dark.rasi" "$HOME/.config/rofi/pywal-color/
 - This actually applies to multimonitor setup! I have designed that background will be pulled from ~/.cache/swww first monitor. To fix, delete the files in ~/.cache/swww and then reselect a new wallpaper either by `SUPER W` or `CTRL ALT W`.
 
 #### ♨️ Pywal color changed on tty or kitty
-- starting Hyprland-Dots v2.2, the tty and kitty pywal color change are disabled by default. You can re-enable by editing `~/.config/kitty/kitty.conf` `~/.config/hypr/scripts/PywallSwww.sh`
+- starting Hyprland-Dots v2.2, the tty and kitty pywal color change are disabled by default. 
+- You can re-enable by editing `~/.config/kitty/kitty.conf` `~/.config/hypr/scripts/PywallSwww.sh` . At the bottom of the script, change to `wal -i $wallpaper_path` from `wal -i $wallpaper_path -s -t` source [pywal](https://github.com/dylanaraps/pywal/wiki/Getting-Started).
 - if you opted to install zsh, you can also edit the ~/.zshrc . re-enable the pywal part by deleting the # before (cat ~/.cache/wal/sequences &), cat ~/.cache/wal/sequences & source ~/.cache/wal/colors-tty.sh
-- ~~if you dont want tty (kitty) to change color during wallpaper changed, edit ~/.config/hypr/PywalSwww.sh. At the bottom of the script, change `wal -i $wallpaper_path` to `wal -s $wallpaper_path -s -t` that will skip the changing color of your opened tty. source [pywal](https://github.com/dylanaraps/pywal/wiki/Getting-Started)~~
 
 #### ♨️ Automatic wallpaper change 
 - By default, it is changing wallpaper every 30 mins. If you dont want that, you can edit `~/.config/hypr/configs/Execs.conf` (v2.2.2 `~.config/hypr/UserConfigs/Startup_Apps.conf`)  with your favorite text editor or SUPER E , choose view Execs.conf . comment by adding # on exec-once = $SwwwRandom $WallpaperPath # random wallpaper switcher every 30 minutes. Reboot to take effect as logout does not work since the initial part of script (timer) is already loaded in system's memory
