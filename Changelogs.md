@@ -1,5 +1,8 @@
 ## CHANGES
 
+#### v2.2.4
+- small fix swaync color for light theme
+
 #### v2.2.3
 - Some keybinds changes. Like Rofi beats is now super shift M, SUPER ALT L for changing layout.. etc etc.. be sure to check the updated Hints and of course keybinds.
 - Added custom waybar module called cava_mviz
