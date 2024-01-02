@@ -1,32 +1,32 @@
 > [!NOTE]
 > Because of the changes for v2.2.2 . I will slowly add here the changes. you will see with note v2.2.2 below Please check versions in your ~/.config/hypr folder
 
-#### 🖥️ Will it work on a VM, VMware, Virtualbox or any virtualization?
+$ 🖥️ Will it work on a VM, VMware, Virtualbox or any virtualization?
 - Most probably. Just ensure 3D acceleration is enabled
 
-#### 🖥️ It goes back to log-in Manager after install
+$ 🖥️ It goes back to log-in Manager after install
 - Check logs. Probably Hyprland or any other packages was not installed properly. Or if you are using a VM, See above
 - You can also try to ran Hyprland manually. CTRL ALT F2 or F3, login as user. Once logged in, type Hyprland. If command not found, check installation log or you can re-ran script
 
-#### ♨️ How to change wallpaper
+$ ♨️ How to change wallpaper
 - Just add your wallpaper in ~/Pictures/wallpapers and choose it with SUPER W. 
 - However, do note that automatic wallpaper change still in effect by default. See below for disabling the automatic wallpaper change
 - Dark & Light wallpapers are placed in `~/Pictures/wallpapers/Dynamic-Wallpapers/`
 - If you want to change and make it permanent, edit the `~/.config/hypr/configs/Execs.conf` . You will see the note I placed "persistent" wallpaper. (v2.2.2 `~.config/hypr/UserConfigs/Startup_Apps.conf`)
  
-#### ♨️ Rofi themes error on start
+$ ♨️ Rofi themes error on start
 - Some users reported that they are getting rofi-theme error after upgrade like [THIS](https://github.com/JaKooLit/screenshots/blob/main/Errors/rofi-theme-error.jpg). Inorder to fix that open tty ( SUPER Enter) and execute this command 
 ```bash
 ln -sf "$HOME/.cache/wal/colors-rofi-dark.rasi" "$HOME/.config/rofi/pywal-color/pywal-theme.rasi"
 ```
 
-#### ♨️ Themes are broken when changing dark light or NO THEMES after installing even opted to install GTK Themes
+$ ♨️ Themes are broken when changing dark light or NO THEMES after installing even opted to install GTK Themes
 - Ensure you have Tokyo Night Dark and Light themes installed. Check contents of ~.themes and ~.icons . If no contents, you can download from here [`GTK Themes & Icons Link`](https://github.com/JaKooLit/GTK-themes-icons)
 - Press the dark light button on waybar "" to switch between dark or light and gtk theme to take effect. Or use nwg-look utility to adjust GTK settings.
 - If you opt for GTK themes, Bibata cursor was also downloaded in your system but not applied. use nwg-look to apply it.!
 - You can also install your own dark and light themes and icons. Just ensure to rename the themes icons  with -Dark or -Light as this is the reference keyword that script is looking for.
 
-#### ♨️ Adjusting fonts sizes and font scaling including waybar fonts and kitty (terminal)
+$ ♨️ Adjusting fonts sizes and font scaling including waybar fonts and kitty (terminal)
 - nwg-look is a very good app. Use it to adjust your own preference. 
 - for qt-apps, use qt5ct and/or qt6ct
 - HiDPI users, I suggest you do the following to have a better appearance.
@@ -36,7 +36,7 @@ ln -sf "$HOME/.cache/wal/colors-rofi-dark.rasi" "$HOME/.config/rofi/pywal-color/
 - > Lastly, if desired, adjust waybar fonts sizes in `~/.config/waybar/styles/` . NOT the styles.css since that is only a symlink to the styles in waybar styles folder 
 - to adjust Kitty fonts, edit `~/.config/kitty/kitty.conf`
 
-#### ♨️ Keyboard shortcuts or customized Keybinds are broken! 
+$ ♨️ Keyboard shortcuts or customized Keybinds are broken! 
 - copy over your previous Keybinds.conf from the hypr-backup in `~/.config/hypr/configs` (v2.2.3 UserConfigs and UserScripts directories)
 
 #### ♨️ Background for rofi is not changing 
@@ -71,7 +71,11 @@ ln -sf "$HOME/.cache/wal/colors-rofi-dark.rasi" "$HOME/.config/rofi/pywal-color/
 - or if you just want to disable it, edit your ~/.zshrc . Comment out (#) the pokemon part.
 
 #### ♨️ Dont like nano as Quick Editor for Super E (quick editor)
-- edit ~/.config/hypr/scripts/QuickEdit.sh 
+- edit ~/.config/hypr/UserScripts/QuickEdit.sh
+
+
+$ 🔔 swaync no backlight
+- you maybe dont have intel_backlight . Check [`HERE`](https://github.com/JaKooLit/Hyprland-Dots/issues/118)
 
 #### 💻 Laptop, while lid was closed, whenever do changes on settings or automatic wallpaper change, the main laptop display woke's up or re-enabled.
 - it is now offered as optional in v2.1.18 . See notes on Laptops.conf and LaptopDisplay.conf in ~/.config/hypr/configs. (v2.2.2 `~/.config/hypr/UserConfigs/` )
@@ -85,3 +89,5 @@ ln -sf "$HOME/.cache/wal/colors-rofi-dark.rasi" "$HOME/.config/rofi/pywal-color/
 #### ⌨️ Added keybinds but does not work
 - make sure that it does not conflict with other pre-defined keybinds in `~/.config/hypr/configs/Keybinds.conf`. If you think that I should change the pre-defined Keybinds due to conflict with i.e Global Shortcuts, let me know through github or on my Discord Server. Make sure to present a valid argument
 - Starting v2.2.2 add your own keybinds in `~/.config/hypr/UserConfigs/UserKeybinds.conf`
+
+####
