@@ -1,5 +1,8 @@
+#### ❓ FAQ on Ja's Hyprland-Dots
+
 > [!NOTE]
-> Because of the changes for v2.2.2 . I will slowly add here the changes. you will see with note v2.2.2 below Please check versions in your ~/.config/hypr folder
+> All links will be based from v2.2.3 (ls ~/.config/hypr to check which Hyprland-Dots you currently have)
+> If you have less than v2.2.3, please upgrade to v2.2.3 atleast
 
 #### 🖥️ Will it work on a VM, VMware, Virtualbox or any virtualization?
 - Most probably. Just ensure 3D acceleration is enabled
@@ -12,7 +15,7 @@
 - Just add your wallpaper in ~/Pictures/wallpapers and choose it with SUPER W. 
 - However, do note that automatic wallpaper change still in effect by default. See below for disabling the automatic wallpaper change
 - Dark & Light wallpapers are placed in `~/Pictures/wallpapers/Dynamic-Wallpapers/`
-- If you want to change and make it permanent, edit the `~/.config/hypr/configs/Execs.conf` . You will see the note I placed "persistent" wallpaper. (v2.2.2 `~.config/hypr/UserConfigs/Startup_Apps.conf`)
+- If you want to change and make it permanent, edit `~.config/hypr/UserConfigs/Startup_Apps.conf`
  
 #### ♨️ Rofi themes error on start
 - Some users reported that they are getting rofi-theme error after upgrade like [THIS](https://github.com/JaKooLit/screenshots/blob/main/Errors/rofi-theme-error.jpg). Inorder to fix that open tty ( SUPER Enter) and execute this command 
@@ -30,25 +33,25 @@ ln -sf "$HOME/.cache/wal/colors-rofi-dark.rasi" "$HOME/.config/rofi/pywal-color/
 - nwg-look is a very good app. Use it to adjust your own preference. 
 - for qt-apps, use qt5ct and/or qt6ct
 - HiDPI users, I suggest you do the following to have a better appearance.
-- > adjust scaling according to your taste by editing `~/.config/hypr/configs/Monitors.conf` (v2.2.2 `~/.config/hypr/UserConfigs/Monitors.conf`)
+- > adjust scaling according to your taste by editing `~/.config/hypr/UserConfigs/Monitors.conf`
 - > adjust font size using nwg-look (GTK Settings)
 - > You can tweak the fonts scaling in Font tab in nwg-look
 - > Lastly, if desired, adjust waybar fonts sizes in `~/.config/waybar/styles/` . NOT the styles.css since that is only a symlink to the styles in waybar styles folder 
 - to adjust Kitty fonts, edit `~/.config/kitty/kitty.conf`
 
 #### ♨️ Keyboard shortcuts or customized Keybinds are broken! 
-- copy over your previous Keybinds.conf from the hypr-backup in `~/.config/hypr/configs` (v2.2.3 UserConfigs and UserScripts directories)
+- copy over your previous Keybinds.conf from the hypr-backups in `~/.config/hypr/Userconfigs` 
 
 #### ♨️ Background for rofi is not changing 
-- This actually applies to multimonitor setup! I have designed that background will be pulled from ~/.cache/swww first monitor. To fix, delete the files in ~/.cache/swww and then reselect a new wallpaper either by `SUPER W` or `CTRL ALT W`.
+- This actually applies to multimonitor setup! I have designed that background will be pulled from `~/.cache/swww` first monitor. To fix, delete the files in `~/.cache/swww` and then reselect a new wallpaper either by `SUPER W` or `CTRL ALT W`.
 
 #### ♨️ Pywal color changed on tty or kitty
 - starting Hyprland-Dots v2.2, the tty and kitty pywal color change are disabled by default. 
-- You can re-enable by editing `~/.config/kitty/kitty.conf` `~/.config/hypr/scripts/PywallSwww.sh` . At the bottom of the script, change to `wal -i $wallpaper_path` from `wal -i $wallpaper_path -s -t` source [pywal](https://github.com/dylanaraps/pywal/wiki/Getting-Started).
+- You can re-enable by editing `~/.config/kitty/kitty.conf` `~/.config/hypr/scripts/PywallSwww.sh` . At the bottom of the script, change to `wal -i $wallpaper_path` from `wal -i $wallpaper_path -s -t` .source [pywal](https://github.com/dylanaraps/pywal/wiki/Getting-Started).
 - if you opted to install zsh, you can also edit the ~/.zshrc . re-enable the pywal part by deleting the # before (cat ~/.cache/wal/sequences &), cat ~/.cache/wal/sequences & source ~/.cache/wal/colors-tty.sh
 
 #### ♨️ Automatic wallpaper change 
-- By default, it is changing wallpaper every 30 mins. If you dont want that, you can edit `~/.config/hypr/configs/Execs.conf` (v2.2.2 `~.config/hypr/UserConfigs/Startup_Apps.conf`)  with your favorite text editor or SUPER E , choose view Execs.conf . comment by adding # on exec-once = $SwwwRandom $WallpaperPath # random wallpaper switcher every 30 minutes. Reboot to take effect as logout does not work since the initial part of script (timer) is already loaded in system's memory
+- By default, it is changing wallpaper every 30 mins. If you dont want that, you can edit `~.config/hypr/UserConfigs/Startup_Apps.conf`  with your favorite text editor or SUPER E , choose view Execs.conf . comment by adding # on exec-once = $SwwwRandom $WallpaperPath # random wallpaper switcher every 30 minutes. Reboot to take effect as logout does not work since the initial part of script (timer) is already loaded in system's memory
 - From Hyprland-Dots v2.2, the Automatic wallpaper script will not refresh waybar anymore. Means the pywal colors on waybars wont take effect. To quickly apply the pywal colors on waybar, you can press `SUPER ALT R` to refresh it.
 
 #### ♨️ Waybar modules are missing on some waybar layouts.
@@ -56,10 +59,13 @@ ln -sf "$HOME/.cache/wal/colors-rofi-dark.rasi" "$HOME/.config/rofi/pywal-color/
 - Make sure that once you do the changes, to rename the configs and styles. So you can easily copy over whenever there is an update.
 
 #### ♨️ Dont like Rainbow borders?
-- Simplest way is to delete `~/.config/hypr/scripts/RainbowBorders.sh`
-- if not, edit ~/.config/hypr/configs/Execs.conf (Comment by adding # exec-once = $ScriptsDir/RainbowBorders.sh)
-- Then edit `~/.config/hypr/scripts/Refresh.sh` & `~/.config/hypr/scripts/RefreshNoWaybar.sh` (Comment out both sleep and ${SCRIPTSDIR}/RainbowBorders.sh &)
-- On `v2.2.2` you simply just need to delete the `~/.config/hypr/scripts/RainbowBorders.sh` and edit `~/.config/hypr/UserConfigs/Startup_Apps.conf`
+- Simplest way is to delete `~/.config/hypr/UserScripts/RainbowBorders.sh`
+- if not, edit `~/.config/hypr/UserConfigs/Startup_Apps.conf` (Comment by adding # exec-once = $ScriptsDir/RainbowBorders.sh)
+- You can also edit `~/.config/hypr/UserConfigs/UserSettings.conf` and delete `animation = borderangle...`
+
+#### ♨️ colorful borders and just one simple border colors?
+- edit `~/.config/hypr/UserConfigs/UserSettings.conf` . Note that by default is sourcing colors from pywal-colors. around line 8 delete or put # on `source = $HOME/.cache/wal.....`
+- all the one with $color0-15 are from pywal-colors. Set colors how ever you want. [`Hyprland WIKI`](https://wiki.hyprland.org/Configuring/Variables)
 
 #### ♨️ Annoying Refresh of waybars during automatic wallpaper change?
 - ~~If you dont like the automatic refresh of waybar during automatic wallpaper change, you can edit ~/.config/hypr/scripts/WallpaperRandom.sh. Comment or delete pywal_refresh at beginning and $pywal_refresh close to bottom part (Above sleep $INTERVAL). Do note however that by deleting that part, the packages waybar, rofi, dunst, rainborders will be affected nor they wont be refreshed by new colors set by pywal. You can manually refresh with CTRL SHIFT W~~
@@ -77,13 +83,13 @@ ln -sf "$HOME/.cache/wal/colors-rofi-dark.rasi" "$HOME/.config/rofi/pywal-color/
 - you maybe dont have intel_backlight . Check [`HERE`](https://github.com/JaKooLit/Hyprland-Dots/issues/118)
 
 #### 💻 Laptop, while lid was closed, whenever do changes on settings or automatic wallpaper change, the main laptop display woke's up or re-enabled.
-- it is now offered as optional in v2.1.18 . See notes on Laptops.conf and LaptopDisplay.conf in ~/.config/hypr/configs. (v2.2.2 `~/.config/hypr/UserConfigs/` )
+- it is now offered as optional in v2.1.18 . See notes on Laptops.conf and LaptopDisplay.conf in `~/.config/hypr/UserConfigs/` )
 - The reason being optional is that there is a CON for doing this. See NOTES in Laptops.conf
 - or one solution if you have only 1 external monitor, is to just mirror your laptop display :)
 
 #### 📽️ Screen Recording like OBS
 - Install pipewire and OBS
-- If OBS screenshare still does not work, you could try forcing to start the xdg-desktop-portal-hyprland. Edit ~/.config/hypr/configs/Execs.conf (xdg-desktop-portal-hyprland). `from v2.2.2 - ~/.config/hypr/UserConfigs/Startup_Apps.conf` Remove # before exec-once=$scriptsDir/PortalHyprland.sh . Logout and relogin
+- If OBS screenshare still does not work, you could try forcing to start the xdg-desktop-portal-hyprland. Edit (xdg-desktop-portal-hyprland) in `~/.config/hypr/UserConfigs/Startup_Apps.conf` Remove # before exec-once=$scriptsDir/PortalHyprland.sh . Logout and relogin
 
 #### ⌨️ Added keybinds but does not work
 - make sure that it does not conflict with other pre-defined keybinds in `~/.config/hypr/configs/Keybinds.conf`. If you think that I should change the pre-defined Keybinds due to conflict with i.e Global Shortcuts, let me know through github or on my Discord Server. Make sure to present a valid argument

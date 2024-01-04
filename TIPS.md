@@ -1,5 +1,9 @@
 #### 👋 Welcome to my Hyprland help, and tips and tricks #
 
+> [!NOTE]
+> All links will be based from v2.2.3 (ls ~/.config/hypr to check which Hyprland-Dots you currently have)
+> If you have less than v2.2.3, please upgrade to v2.2.3 atleast
+
 > [!TIP]
 > Before changing any files or configuration, it is advisable to create a back-up. So you can easily revert back to original settings if things goes sideways.
 - i.e. `cp fileName.conf fileName.bak`
@@ -9,14 +13,15 @@
   >> Super = Windows Key
 
 - common operations
-  - > Super Shift    H        *keyhint* (Keyhints)
-  - > Super          Return   *term* (`kitty`)
-  - > Super          Q        *quit* (closes (not kills) the active window)
-  - > Super   Shift  Q        *quit* (closes a specified window)
-  - > Super          D        *show app menu* (`rofi`)
+  - > Super Shift   H        *keyhint* (Keyhints)
+  - > Super         Return   *term* (`kitty`)
+  - > Super         Q        *quit* (closes (not kills) the active window)
+  - > Super Shift   Q        *quit* (closes a specified window)
+  - > Super         D        *show app menu* (`rofi`)
+  - > Super         F        *full screen*
   
 - applications shortcuts
-  - > Super   T		  *file manager* (`thunar`) - if you chose to install
+  - > Super         T		  *file manager* (`thunar`) - if you chose to install
     
 - container layout
   - > uper   Shift   F           *toggle tiling/floating mode*
@@ -26,8 +31,8 @@
 
 - workspaces
   - > Super 1 .. 0         *switch to workspace 1 .. 10*
-  - > Super CTRL  1 .. 0   *move (silent) container to workspace 1 .. 10*
   - > Super Shift 1 .. 0   *move (follow) container to workspace 1 .. 10*
+  - > Super CTRL  1 .. 0   *move (silent) container to workspace 1 .. 10*
   - > Super Tab            *cycle through workspaces*
   - > Super Shift Tab      *cycle previous workspaces*
 
@@ -45,14 +50,14 @@
   - > Super           w       *wallpaper select* (click on wallpaper waybar    module) add more wallpaper in ~/Pictures/wallpapers  
   - right click on update   waybar module  *wallpaper cycle using swww* 
   - for the wallpaper styles and configurations, you can watch my video about it *https://youtu.be/6ZGzOjMJBe4*
-  - scripts for wallpaper stuff are located in *~/.config/hypr/scripts* file names `DarkLight.sh` `Wallpaper.sh` `WallpaperSelect.sh` `WallpaperRandom.sh` (last one for automatic wallpaper changed every 5 mins)
+  - scripts for wallpaper stuff are located in *~/.config/hypr/UserScripts* file names  `WallpaperAutoChange.sh` `WallpaperSelect.sh` `WallpaperRandom.sh` (first one for automatic wallpaper changed every 5 mins)
   - if your wallpapers are on a different path, edit the scripts above.
 
 #### 💻 Monitor, executables, keybindings, window rules, 
-  - files are located in *~/.config/hypr/configs* . View with SUPER E
-  - Keybindings file is located here *~/.config/hypr/configs/Keybinds.conf*
+  - files are located in *~/.config/hypr/UserConfigs* . View with SUPER E
+  - Keybindings file is located here *~/.config/hypr/UserConfigs/UserKeybinds.conf*
 
-#### 🖼️ Taking Screen shots (you may need to hold down the function (`fn`) key. You can change keybinds in *~/.config/hypr/configs/Keybinds.conf*)
+#### 🖼️ Taking Screen shots (you may need to hold down the function (`fn`) key. You can change keybinds in *~/.config/hypr/UserConfigs/UserKeybinds.conf*)
   - Super PrintScr(button)       *full screenshot*
   - Super Shift PrintSrc(button) *active window screenshot*         
   - Super CTRL SHIFT PrintScr    *full screenshot + timer (5s)*
@@ -68,7 +73,7 @@
 - nwg-look is a very good app. Use it to adjust your own preference. 
 - for qt-apps, use qt5ct and/or qt6ct
 - HiDPI users, I suggest you do the following to have a better appearance.
-- > adjust scaling according to your taste by editing ~/.config/hypr/configs/Monitors.conf
+- > adjust scaling according to your taste by editing ~/.config/hypr/UserConfigs/Monitors.conf
 - > adjust font size using nwg-look (GTK Settings)
 - > You can tweak the fonts scaling in Font tab in nwg-look
 - > Lastly, if desired, adjust waybar fonts sizes in ~/.config/waybar/styles/ . NOT the styles.css since that is only a symlink to the styles in waybar styles folder 
@@ -78,8 +83,7 @@
   - For QT Apps theming, use qt5ct, and/or qt6ct and Kvantum Manager. By default, the qt-theme (set using kvantum), is set to Tokyo-Night theme. You can change the qt apps theme using kvantum-manager.
 
 #### ⌨️ Keyboard passthrough for VM
-  - Starting v2.2.1, the kb_passthrough will be disabled by default. To re-enable, edit `~/.config/hypr/configs/Keybinds.conf` At the bottom you will see the Keyboard passthrough
-  - v2.2.2 would be `~/.config/hypr/UserConfigs/UserKeybinds.conf`
+  - kb_passthrough is disabled by default. To re-enable, edit `~/.config/hypr/UserConfigs/UserKeybinds.conf` At the bottom you will see the Keyboard passthrough
 
 #### 🎗️ waybar customizations
   > [!TIP]
@@ -103,12 +107,13 @@
   - Regarding the waybar keyboard module, If you want to add in different waybar layout, the module name is custom/keyboard. Kindly NOTE that this will read your kb_layout in your Settings.conf. to change kb_layout, add in your Settings.conf .... i.e. kb_layout=us,es,ru and then refresh waybar (SUPER ALT R), then you can change keyboard by left clicking the keyboard module.
 
 #### 🎗️ Hyprland configurations
-  - *Hyprland* configuration files are in `~/.config/hypr/configs` Can view using SUPER E (by default, will be opened with nano. You can edit default editor by editing `~/.config/hypr/scripts/QuickEdit.sh`
+  - *Hyprland* configuration files are in `~/.config/hypr/UserConfigs` with some settings `~/.config/hypr/configs` in  Can view using SUPER E (by default, will be opened with nano. You can edit default editor by editing `~/.config/hypr/scripts/QuickEdit.sh`
+  - In Generaral, costumize your own dots in `~/.config/hypr/UserConfigs`
   - files located in this folder can be edited using editor of your choice.
-  - v2.2.2 Introduced UserConfigs and UserScripts. This is where you can edit according to your preference as this folder wont be touched on the upcoming upgrade function (plan) for ~~v2.2.3~~ v2.2.4 
+
 
 #### 🧲 notes for nvidia gpu users
-  - Do note that you need to enable or disable some items in ENVariables.conf file located in `~/.config/hypr/configs/ENVariables.conf`
+  - Do note that you need to enable or disable some items in ENVariables.conf file located in `~/.config/hypr/UserConfigs/ENVariables.conf`
   - a guide on wiki - https://wiki.hyprland.org/Nvidia/
 
 #### 🔒 Swaylock
@@ -125,8 +130,8 @@
   - Follow the github - https://github.com/hyprwm/Hyprland
 
 #### 🎗️ HIDDEN FEATURES!
-  - ROFI BEATS or ONLINE Music ( SUPER CTRL S) (note: you may need to install yt-dlp or youtube-dl). You can edit the links of your choice. Script is located in `~/.config/hypr/scripts/RofiBeats.sh` . `Note SUPER SHIFT M on v2.2.3`
-  - EMOTICONS (SUPER ALT E) - useful for chats or messages ). Click to copy and CTRL ALT V to paste
+  - ROFI BEATS or ONLINE Music ( SUPER SHIFT M) (note: you may need to install yt-dlp or youtube-dl). You can edit the links of your choice. Script is located in `~/.config/hypr/UserScripts/RofiBeats.sh` .
+  - EMOTICONS (SUPER ALT E) - useful for chats or messages ). Click to copy and CTRL V to paste
 
 #### 💡 Reducing cpu usages / Battery saving
   - Hyprland has a nice animation but it cost cpu and gpu usages including ram usages.
