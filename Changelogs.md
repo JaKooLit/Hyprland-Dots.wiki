@@ -1,10 +1,11 @@
 ## CHANGES
 
 #### v2.2.4 (development branch)
-- Enhance Logging of Copy.sh to easy debugging if things go side-ways
 - Introduced upgrade.sh (it uses rsync)
+- Enhance Logging of Copy.sh to easy debugging if things go side-ways
 - swaync color fix
 - Fixed rofi themes settings. Thin black line border around main rofi windows
+- small padding adjustment on rofi main config rasi
 
 #### v2.2.3
 - Some keybinds changes. Like Rofi beats is now super shift M, SUPER ALT L for changing layout.. etc etc.. be sure to check the updated Hints and of course keybinds.
