@@ -141,8 +141,8 @@
 
 
 #### 📦 Flatpak GTK Themes Dark & Light
-  - Using the Dark Light Theme switcher `` in the waybar (beside the calerdark in Default Layout), you can switch your Flatpack apps to set the Dark / Light GTK themes.
-  - However, some system apps may not honor this
-  - work around, execute this two commands
+  - Using the Dark Light Theme switcher `` in the waybar (beside the calerdar in Waybar Default Layout), you can switch your Flatpak apps to set the Dark / Light GTK themes.
+  - However, some system flatpak apps may not honor this
+  - work arounds: execute this two commands
   - `sudo flatpak override --filesystem=$HOME/.themes`
   - `sudo flatpak override --filesystem=$HOME/.themes`
