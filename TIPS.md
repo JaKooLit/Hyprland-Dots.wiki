@@ -149,3 +149,6 @@
   - work arounds: execute these two commands: in your tty (kitty)
   - `sudo flatpak override --filesystem=$HOME/.themes`
   - `sudo flatpak override --filesystem=$HOME/.themes`
+
+#### 🫥 Improving performance for Older Nvidia Cards using driver 470
+  - [`SEE HERE`](https://github.com/JaKooLit/Hyprland-Dots/discussions/123#discussion-6035205)
