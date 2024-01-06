@@ -138,3 +138,11 @@
   - On this dotfiles, you disable the borderangle animation in Hyprland settings under animations.
   - You can also disable blur, reduce the shadow
   - You can also refer to [`Hyprland Wiki`](https://wiki.hyprland.org/hyprland-wiki/pages/FAQ/#how-do-i-make-hyprland-draw-as-little-power-as-possible-on-my-laptop)
+
+
+#### 📦 Flatpak GTK Themes Dark & Light
+  - Using the Dark Light Theme switcher `` in the waybar (beside the calerdark in Default Layout), you can switch your Flatpack apps to set the Dark / Light GTK themes.
+  - However, some system apps may not honor this
+  - work around, execute this two commands
+  - `sudo flatpak override --filesystem=$HOME/.themes`
+  - `sudo flatpak override --filesystem=$HOME/.themes`
