@@ -7,6 +7,8 @@
 - Fixed rofi themes settings. Thin black line border around main rofi windows
 - small padding adjustment on rofi main config rasi
 - Enhanced clipboard manager (CTL del to del entry, ALT del to carry out cliphist wipe)
+- Fixed cava waybar input
+- Fixed cava creating multiple instances
 
 #### v2.2.3
 - Some keybinds changes. Like Rofi beats is now super shift M, SUPER ALT L for changing layout.. etc etc.. be sure to check the updated Hints and of course keybinds.
