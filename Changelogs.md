@@ -1,6 +1,6 @@
 ## CHANGES
 
-#### v2.2.4 (development branch)
+#### v2.2.4
 - Introduced upgrade.sh (it uses rsync)
 - Enhance Logging of Copy.sh to easy debugging if things go side-ways
 - swaync color fix
