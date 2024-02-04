@@ -1,5 +1,10 @@
 ## CHANGES
 
+#### v2.2.5 (development)
+- Added sound effect for volume and screenshot (thanks to @KKV9)
+- Fixed wallpaper settings for a valid monitor (thanks to @xdonu2x)
+- Fixed WaybarCava.sh (thanks to @ppfloydde)
+
 #### v2.2.4
 - Introduced upgrade.sh (it uses rsync)
 - Enhance Logging of Copy.sh to easy debugging if things go side-ways
