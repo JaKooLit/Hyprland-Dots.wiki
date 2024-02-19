@@ -1,9 +1,10 @@
 ## CHANGES
 
-#### v2.2.5 (development)
+#### v2.2.5
 - Added sound effect for volume and screenshot (thanks to @KKV9)
 - Fixed wallpaper settings for a valid monitor (thanks to @xdonu2x)
 - Fixed WaybarCava.sh (thanks to @ppfloydde)
+- remove extra # to correct latest hyprland update errors
 
 #### v2.2.4
 - Introduced upgrade.sh (it uses rsync)
