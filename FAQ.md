@@ -12,7 +12,8 @@
 - You can also try to ran Hyprland manually. CTRL ALT F2 or F3, login as user. Once logged in, type Hyprland. If command not found, check installation log or you can re-ran script
 
 #### ♨️ How to change wallpaper
-- Just add your wallpaper in ~/Pictures/wallpapers and choose it with SUPER W. 
+- Just add your wallpaper in ~/Pictures/wallpapers and choose it with SUPER W.
+- NOTE: wallpaper file name should not contain any space. you could use - or _ as spacers 
 - However, do note that automatic wallpaper change still in effect by default. See below for disabling the automatic wallpaper change
 - Dark & Light wallpapers are placed in `~/Pictures/wallpapers/Dynamic-Wallpapers/`
 - If you want to change and make it permanent, edit `~.config/hypr/UserConfigs/Startup_Apps.conf`
