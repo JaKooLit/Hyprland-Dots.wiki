@@ -2,6 +2,7 @@
 
 #### v2.2.6 (development branch)
 - Change keybind for Keyboard layout shift. (SHIFT ALT)
+- fixed comment's extra #. Credit to @Ryuuyas
 
 #### v2.2.5
 - Added sound effect for volume and screenshot (thanks to @KKV9)
