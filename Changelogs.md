@@ -1,5 +1,8 @@
 ## CHANGES
 
+#### v2.2.6 (development branch)
+- Change keybind for Keyboard layout shift. (SHIFT ALT)
+
 #### v2.2.5
 - Added sound effect for volume and screenshot (thanks to @KKV9)
 - Fixed wallpaper settings for a valid monitor (thanks to @xdonu2x)
