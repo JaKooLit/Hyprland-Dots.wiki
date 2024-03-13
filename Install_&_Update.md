@@ -28,6 +28,13 @@ chmod +x release.sh
 ./release.sh
 ```
 
+to have a guided upgrade (experimental)
+```bash
+chmod +x release.sh
+./release.sh
+```
+
+
 #### 🗒️ Manual copy (not recommended for newbies) as I may have missed something
 
 - Backup your existing folders in ~/.config (advisable)
@@ -58,4 +65,3 @@ ln -sf "$HOME/.cache/wal/colors-rofi-dark.rasi" "$HOME/.config/rofi/pywal-color/
 
 - at the moment, to update dots is to ran the automatic copy of dots (see above)
 - after copy, log-out/log-in and then restore some settings from the created -backup folders in ~/.config/ . Previous ~/Pictures/wallpapers are also being backed up with file wallpapers-backup
-- I will maybe see in the future an easier way to upgrade
