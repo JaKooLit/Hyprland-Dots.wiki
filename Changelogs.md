@@ -1,8 +1,9 @@
 ## CHANGES
 
 #### v2.2.6 (development branch)
-- Change keybind for Keyboard layout shift. (SHIFT ALT)
+- Change keybind for Keyboard layout switching. (SHIFT ALT_L) Shift and Left Alt key
 - fixed comment's extra #. Credit to @Ryuuyas
+
 
 #### v2.2.5
 - Added sound effect for volume and screenshot (thanks to @KKV9)
