@@ -4,6 +4,7 @@
 - Change keybind for Keyboard layout switching. (SHIFT ALT_L) Shift and Left Alt key
 - fixed comment's extra #. Credit to @Ryuuyas
 - Switched kvantum and qt apps dark and light themes from Tokyo-Night to Catppuccin-Mocha and Catppuccin-Latte. Credit to @prasanthrangan since I have copied the kvantum themes, qt5ct and qt6ct colors from his amazing hyprdots
+- Fixed workspace switching keybind with better compatibility with various keyboard layouts. 
 
 #### v2.2.5
 - Added sound effect for volume and screenshot (thanks to @KKV9)
