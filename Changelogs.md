@@ -1,5 +1,8 @@
 ## CHANGES
 
+#### v2.2.7 (development)
+- rofi emoji script fix
+
 #### v2.2.6
 - Change keybind for Keyboard layout switching. (SHIFT ALT_L) Shift and Left Alt key
 - fixed comment's extra #. Credit to @Ryuuyas
