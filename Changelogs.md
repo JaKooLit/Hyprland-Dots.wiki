@@ -2,6 +2,8 @@
 
 #### v2.2.7 (development)
 - rofi emoji script fix
+- volume script fix incrementing twice when unmuting using volume keys.
+
 
 #### v2.2.6
 - Change keybind for Keyboard layout switching. (SHIFT ALT_L) Shift and Left Alt key
