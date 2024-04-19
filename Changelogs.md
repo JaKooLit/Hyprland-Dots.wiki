@@ -4,6 +4,8 @@
 - rofi emoji script fix
 - volume script fix incrementing twice when unmuting using volume keys.
 - fix waybar clock vertical module
+- added some common apps for transparency and float mode
+
 
 #### v2.2.6
 - Change keybind for Keyboard layout switching. (SHIFT ALT_L) Shift and Left Alt key
