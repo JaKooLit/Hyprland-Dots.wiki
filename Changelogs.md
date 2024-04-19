@@ -1,6 +1,6 @@
 ## CHANGES
 
-#### v2.2.7 (development)
+#### v2.2.7 (development / unreleased)
 - rofi emoji script fix
 - volume script fix incrementing twice when unmuting using volume keys.
 - increase volume to max 150%. Thanks to @Sipper1236
@@ -9,6 +9,7 @@
 - fix Sounds.sh for Nixos
 - use switch keyboard layout using switchxkblayout
 - replace swww init with swww-daemon --format xrgb as a temporary work around
+- added mauve style waybar thanks to @CelestiaKai
 
 
 
