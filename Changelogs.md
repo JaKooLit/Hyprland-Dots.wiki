@@ -3,8 +3,12 @@
 #### v2.2.7 (development)
 - rofi emoji script fix
 - volume script fix incrementing twice when unmuting using volume keys.
+- increase volume to max 150%. Thanks to @Sipper1236
 - fix waybar clock vertical module
 - added some common apps for transparency and float mode
+- fix Sounds.sh for Nixos
+- use switch keyboard layout using switchxkblayout
+
 
 
 #### v2.2.6
