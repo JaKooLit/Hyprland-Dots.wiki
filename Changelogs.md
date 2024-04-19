@@ -8,6 +8,7 @@
 - added some common apps for transparency and float mode
 - fix Sounds.sh for Nixos
 - use switch keyboard layout using switchxkblayout
+- replace swww init with swww-daemon --format xrgb as a temporary work around
 
 
 
