@@ -98,3 +98,8 @@ ln -sf "$HOME/.cache/wal/colors-rofi-dark.rasi" "$HOME/.config/rofi/pywal-color/
 
 #### 🎼 cava does not work
 - unmute the mic
+
+#### ⌛ Automatic Screenlock
+- by default, it is configured that screen will lock in 15 mins. 
+- if you dont want automatic screenlock, edit `~/.config/hypr/UserConfigs/Startup_Apps.conf` line 38 `exec-once = swayidle -w timeout 900 '$lock'`
+- Alternatively, activate the idle_inbitor on your waybar
