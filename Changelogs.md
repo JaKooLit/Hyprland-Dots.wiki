@@ -10,7 +10,7 @@
 - use switch keyboard layout using switchxkblayout
 - replace swww init with swww-daemon --format xrgb as a temporary work around
 - added mauve style waybar thanks to @CelestiaKai
-
+- Make rofi quickedit.sh case insensitive. Thanks to @LeventKaanOguz
 
 
 #### v2.2.6
