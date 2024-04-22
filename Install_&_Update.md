@@ -2,11 +2,13 @@
 
 - [Fedora-Linux](https://github.com/JaKooLit/Fedora-Hyprland)
 
-- [Debian/Ubuntu-Linux](https://github.com/JaKooLit/Debian-Hyprland)
-
 - [Arch-Linux](https://github.com/JaKooLit/Arch-Hyprland)
 
 - [OpenSUSE(Tumbleweed)](https://github.com/JaKooLit/OpenSuse-Hyprland)
+
+### 😳 😳 😳 ##
+- [Debian/Ubuntu-Linux](https://github.com/JaKooLit/Debian-Hyprland)
+- Debian and Ubuntu are just slow to cope up with Hyprland development. That is why I will slow down in developing it and supporting it. From 22-April-2024, last Hyprland-Dots supported will be up to v2.2.6 only.
 
 #### 🔁 It is highly recommend, that in order to update to newer dot files (Hyprland-Dots), re-download and re-run the <distro>-Hyprland scripts above.
 - This is because to ensure that apps / packages are properly installed. You will get the latest released version of the dotfiles.

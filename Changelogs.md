@@ -1,6 +1,6 @@
 ## CHANGES
 
-#### v2.2.7 (development / unreleased)
+#### v2.2.7
 - rofi emoji script fix
 - volume script fix incrementing twice when unmuting using volume keys.
 - increase volume to max 150%. Thanks to @Sipper1236
