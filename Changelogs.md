@@ -1,5 +1,9 @@
 ## CHANGES
 
+#### v2.2.8 (development)
+- Introducing hypridle and hyprlock. Thanks to @SherLock707 for the initial config
+- updated initial_boot.sh
+
 #### v2.2.7
 - rofi emoji script fix
 - volume script fix incrementing twice when unmuting using volume keys.
