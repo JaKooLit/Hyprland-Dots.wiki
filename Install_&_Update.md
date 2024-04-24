@@ -32,10 +32,9 @@ chmod +x release.sh
 
 to have a guided upgrade (experimental)
 ```bash
-chmod +x release.sh
-./release.sh
+chmod +x upgrade.sh
+./upgrade.sh
 ```
-
 
 #### 🗒️ Manual copy (not recommended for newbies) as I may have missed something
 
