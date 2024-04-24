@@ -4,6 +4,7 @@
 - Introducing hypridle and hyprlock. Thanks to @SherLock707 for the initial config
 - updated initial_boot.sh
 - added half-moon waybar style - NOTE: This waybar style is only for some waybar configs
+- added to choose wether wanted a 12H format style. 
 
 #### v2.2.7
 - rofi emoji script fix
