@@ -5,6 +5,7 @@
 - updated initial_boot.sh
 - added half-moon waybar style - NOTE: This waybar style is only for some waybar configs
 - added to choose wether wanted a 12H format style. 
+- minor changes on rofibeats.sh
 
 #### v2.2.7
 - rofi emoji script fix
