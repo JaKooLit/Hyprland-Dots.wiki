@@ -110,6 +110,11 @@
 
   - Regarding the waybar keyboard module, If you want to add in different waybar layout, the module name is custom/keyboard. Kindly NOTE that this will read your kb_layout in your Settings.conf. to change kb_layout, add in your Settings.conf .... i.e. kb_layout=us,es,ru and then refresh waybar (SUPER ALT R), then you can change keyboard by left clicking the keyboard module.
 
+  - unwanted waybar module:
+    - Simplest is to edit `~/.config/waybar/modules` . Put // before or delete that module.
+    - Or you dont really need to worry about since the modules not defined on waybar configs are not loaded.
+    - So best and recommended to is to edit both the configs and styles that you prefer on configs and styles folder in  `~/.config/waybar` . Then simply load it. 
+
 #### 🎗️ Hyprland configurations
   - *Hyprland* configuration files are in `~/.config/hypr/UserConfigs` with some settings `~/.config/hypr/configs` in  Can view using SUPER E (by default, will be opened with nano. You can edit default editor by editing `~/.config/hypr/scripts/QuickEdit.sh`
   - In Generaral, costumize your own dots in `~/.config/hypr/UserConfigs`
