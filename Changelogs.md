@@ -3,6 +3,7 @@
 #### v2.2.9 (develoment)
 - updated waybar style half moon to be part of Dark waybar styles
 - reverted back to swww-daemon as swww dev fix the issues
+- small hyprlock config update
 
 #### v2.2.8
 - Introducing hypridle and hyprlock. Thanks to @SherLock707 for the initial config
