@@ -1,4 +1,4 @@
-This will be use for NixOS related part
+Other Distros:
 
 #### 💨 Will this work on NixOS?
 - Yes. Make sure you have `services.envfs.enable = true` on your configuration.nix else most scripts wont work.
