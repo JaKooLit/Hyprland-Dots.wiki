@@ -1,5 +1,8 @@
 ## CHANGES
 
+#### v2.2.10 (development)
+- xwayland fix for pywal. Thanks to @Dreded
+
 #### v2.2.9
 - updated waybar style half moon to be part of Dark waybar styles
 - small hyprlock config update (grace period to 0)
