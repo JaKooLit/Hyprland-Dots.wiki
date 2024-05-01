@@ -1,10 +1,11 @@
 ## CHANGES
 
-#### v2.2.9 (develoment)
+#### v2.2.9
 - updated waybar style half moon to be part of Dark waybar styles
-- reverted back to swww-daemon as swww dev fix the issues
 - small hyprlock config update (grace period to 0)
 - moving of Sounds.sh from UserScripts to scripts.
+- some small tweaks of the configs
+- updated rofi beats
 
 #### v2.2.8
 - Introducing hypridle and hyprlock. Thanks to @SherLock707 for the initial config
