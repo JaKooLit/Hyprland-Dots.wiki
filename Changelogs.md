@@ -2,6 +2,7 @@
 
 #### v2.2.10 (development)
 - xwayland fix for pywal. Thanks to @Dreded
+- small update on windowrule - floating thunar dialogs
 
 #### v2.2.9
 - updated waybar style half moon to be part of Dark waybar styles
