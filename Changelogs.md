@@ -5,6 +5,7 @@
 - small update on windowrule - floating thunar dialogs
 - added Windowrules.Conf - to assign workspace rules, ie, assigning specific workspace into a certain monitors
 - rofi configs cleaned up. thanks to @KKV9
+- added pyprland plugin (Desktop Zoom & Drop down terminal)
 
 #### v2.2.9
 - updated waybar style half moon to be part of Dark waybar styles
