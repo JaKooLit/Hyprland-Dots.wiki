@@ -5,7 +5,9 @@
 - small update on windowrule - floating thunar dialogs
 - added Windowrules.Conf - to assign workspace rules, ie, assigning specific workspace into a certain monitors
 - rofi configs cleaned up. thanks to @KKV9
-- added pyprland plugin (Desktop Zoom & Drop down terminal)
+- added pyprland plugin (Desktop Zoom & Drop down terminal) 
+- # A note to myself [Enable this on Distro-Hyprland Scripts before submitting]
+- Disable Super Key only to launch rofi..It starting to get annoying :) . Still you can enable in `~/.config/hypr/UserConfigs/UserKeybinds.conf`
 
 #### v2.2.9
 - updated waybar style half moon to be part of Dark waybar styles
