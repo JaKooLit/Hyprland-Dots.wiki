@@ -8,7 +8,7 @@
 - **clipboard manager** --- cliphist 
 - **Notification** --- ~~dunst~~ swaync (from v2.2.2)
 - **Media Player** --- mpv
-- **Lock Screen** --- swaylock-effects
+- **Lock Screen** --- hyprlock
 - **gtk-settings** --- nwg-look
 - **qt-apps theming** --- qt5ct & kvantum
 - **Color Pallete Generator** --- pywal
@@ -19,8 +19,11 @@
 - brightnessctl
 - playerctl
 - pavucontrol
-- swayidle
+- hypridle
 - wlsunset
+
+## Additional packages / apps (Plugins)
+- pyprland
 
 ### Optional
 - **File Manager** - Thunar
