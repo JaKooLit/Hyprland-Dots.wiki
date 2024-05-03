@@ -53,9 +53,11 @@
   - scripts for wallpaper stuff are located in *~/.config/hypr/UserScripts* file names  `WallpaperAutoChange.sh` `WallpaperSelect.sh` `WallpaperRandom.sh` (first one for automatic wallpaper changed every 5 mins)
   - if your wallpapers are on a different path, edit the scripts above.
 
+
 #### 💻 Monitor, executables, keybindings, window rules, 
   - files are located in *~/.config/hypr/UserConfigs* . View with SUPER E
   - Keybindings file is located here *~/.config/hypr/UserConfigs/UserKeybinds.conf*
+
 
 #### 🖼️ Taking Screen shots (you may need to hold down the function (`fn`) key. You can change keybinds in *~/.config/hypr/UserConfigs/UserKeybinds.conf*)
   - Super PrintScr(button)       *full screenshot*
@@ -64,10 +66,12 @@
   - Super Alt PrintScr           *full screenshot + timer (10s)*
   - Super Shift S                *screenshot with swappy*
 
+
 #### 🎗️ clipboard manager (cliphist)
   - Super Alt V   *launch the rofi menu of clipboard manager* 
     - > click to select the clipboard. And paste as normal (CTRL V or right click menu)
     - > to clean up clipboard manager, launch kitty (super enter) then type ```cliphist wipe```
+
 
 #### ♨️ Adjusting fonts sizes and font scaling including waybar fonts
 - nwg-look is a very good app. Use it to adjust your own preference. 
@@ -78,12 +82,15 @@
 - > You can tweak the fonts scaling in Font tab in nwg-look
 - > Lastly, if desired, adjust waybar fonts sizes in ~/.config/waybar/styles/ . NOT the styles.css since that is only a symlink to the styles in waybar styles folder 
 
+
 #### 💫 GTK and QT apps theming.
   - for GTK apps theming, use nwg-look (GTK Settings) utility. Its a very powerful gtk utility theming. Take note that when changing from Dark Light using the waybar button dark-light, the DarkLight.sh (~/.config/hypr/scripts) will take over. The Darklight.sh is looking for "Light" and "Dark" keywords in ~/.themes, ~/.icons, waybar [Light] or [Dark], ~/Pictures/wallpapers/Dynamic-Wallpapers 
   - For QT Apps theming, use qt5ct, and/or qt6ct and Kvantum Manager. By default, the qt-theme (set using kvantum), is set to Tokyo-Night theme. You can change the qt apps theme using kvantum-manager.
 
+
 #### ⌨️ Keyboard passthrough for VM
   - kb_passthrough is disabled by default. To re-enable, edit `~/.config/hypr/UserConfigs/UserKeybinds.conf` At the bottom you will see the Keyboard passthrough
+
 
 #### 🎗️ waybar customizations
   > [!TIP]
@@ -115,6 +122,7 @@
     - Or you dont really need to worry about since the modules not defined on waybar configs are not loaded.
     - So best and recommended to is to edit both the configs and styles that you prefer on configs and styles folder in  `~/.config/waybar` . Then simply load it. 
 
+
 #### 🎗️ Hyprland configurations
   - *Hyprland* configuration files are in `~/.config/hypr/UserConfigs` with some settings `~/.config/hypr/configs` in  Can view using SUPER E (by default, will be opened with nano. You can edit default editor by editing `~/.config/hypr/scripts/QuickEdit.sh`
   - In Generaral, costumize your own dots in `~/.config/hypr/UserConfigs`
@@ -125,9 +133,6 @@
   - Do note that you need to enable or disable some items in ENVariables.conf file located in `~/.config/hypr/UserConfigs/ENVariables.conf`
   - a guide on wiki - https://wiki.hyprland.org/Nvidia/
 
-#### 🔒 Swaylock
-  - Swaylock-effects has ability to either use either current wallpaper as lock screen or current "workspace" screenshot.
-  - To be able to do that, edit ~/.config/swaylock/config . Screenshot means your current window / desktop screen.
 
 #### 🔔 SwayNC
   - if you only want to use notification part of swayNC, edit ~/.config/swaync/config.json
@@ -144,8 +149,8 @@
 
 #### 💡 Reducing cpu usages / Battery saving
   - Hyprland has a nice animation but it cost cpu and gpu usages including ram usages.
-  - On this dotfiles, you disable the borderangle animation in Hyprland settings under animations.
-  - You can also disable blur, reduce the shadow
+  - On this dots, you can disable the borderangle animation in Hyprland settings under animations.
+  - You can also disable blur, reduce the shadow etc
   - You can also refer to [`Hyprland Wiki`](https://wiki.hyprland.org/hyprland-wiki/pages/FAQ/#how-do-i-make-hyprland-draw-as-little-power-as-possible-on-my-laptop)
 
 
@@ -157,3 +162,8 @@
 
 #### 🫥 Improving performance for Older Nvidia Cards using driver 470
   - [`SEE HERE`](https://github.com/JaKooLit/Hyprland-Dots/discussions/123#discussion-6035205)
+
+
+#### 🔒 hypridle and hyprlock
+  - hypridle and hyprlock still a fairly new packages designed for Hyprland. 
+  - All configs are in  `~/.config/hypr/`. hypridle.conf and hyprlock.conf . Edit as you see fit for you
