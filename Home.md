@@ -14,7 +14,8 @@
 
 ### 😳 😳 😳 ##
 - [Debian/Ubuntu-Linux](https://github.com/JaKooLit/Debian-Hyprland)
-- Debian and Ubuntu are just slow to cope up with Hyprland development. That is why I will slow down in developing it and supporting it. From 22-April-2024, last Hyprland-Dots supported will be up to v2.2.6 only.
+- just a small note regarding Debian/Ubuntu Hyprland project.
+- Because it is not a rolling distro, I need to set particular packages to install. Kindly go through Debian-Hyprland [`Readme`](https://github.com/JaKooLit/Debian-Hyprland/blob/main/README.md) and [`Changelogs`](https://github.com/JaKooLit/Debian-Hyprland/blob/main/CHANGELOGS.md)
 
 
 #### 💥 Updates and changes, are posted on the changelog section
