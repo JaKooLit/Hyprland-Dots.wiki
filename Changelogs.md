@@ -9,7 +9,7 @@
 - ### A note to myself [Enable this on Distro-Hyprland Scripts before submitting]
 - Disable Super Key only to launch rofi..It starting to get annoying :) . Still you can enable in `~/.config/hypr/UserConfigs/UserKeybinds.conf`
 - updated weather app (python based) for waybar. Although not enabled by default
-- new rofi themes 
+- new rofi themes credit to @zDyanTB Copied some his rofi themes :)
 <p align="center">
     <img align="center" width="49%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Changelogs-Screenshots/v2.2.10/rofi.png" /> <img align="center" width="49%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Changelogs-Screenshots/v2.2.10/rofi2.png" />   
     <img align="center" width="49%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Changelogs-Screenshots/v2.2.10/rofi3.png" /> <img align="center" width="49%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Changelogs-Screenshots/v2.2.10/rofi4.png" />
