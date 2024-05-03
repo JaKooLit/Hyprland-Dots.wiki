@@ -1,5 +1,4 @@
 ### 👣 Known issues and possible fixes to be posted here
-- ~~[ ] Sometimes losing rainbow borders after random wallpaper change.~~
 - 👉 It is intermittent and I cant pinpoint the issue. to quickly restart rainbow borders, CTRL SHIFT W
 - Seems to be fixed by this https://github.com/JaKooLit/Hyprland-Dots/pull/46/commits/4530ed47e3096a2602f41c58c38d48cf611e9c79
 - 👋 as per my release statement  on v2.1.12 release, "I noticed that some wallpapers are NOT triggering the rainbow borders." So this could be wallpaper formats or size or so.. I am not sure.

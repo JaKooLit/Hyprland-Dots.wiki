@@ -14,5 +14,6 @@
 - To stop that, remove waybar first (sudo zypper rm --clean-deps waybar) and then ran an upgrade. Before restart, reinstall waybar again (sudo zypper in --no-recommends waybar). If you dont add --no-recommends, it will install also sway.
 
 
-### 💔💔 Debian / Ubuntu 22-April-2024
-- Debian and Ubuntu are just slow to cope up with Hyprland development. That is why I will slow down in developing it and supporting it. From 22-April-2024, last Hyprland-Dots supported will be up to v2.2.6 only.
+### ❎ 🐉 For Nvidia GPU users
+- After installation, only few ENV have been activated. Edit and play around `~/.config/hypr/UserConfigs/ENVariables.con` . I suggest to edit ONE by ONE and atleast logout, or better reboot. Sometimes Hyprland may crash or wont let you log in.
+- If you experienced that Hyprland wont start after changes, you can revert with the changes. Be prepared and dont panic. If you are in login manager and wont let you login, CTRL ALT F2 or F3, log in then change the file again. Start hyprland by typing `Hyprland` . Keep doing this until you find the right configuration for your system
