@@ -1,12 +1,11 @@
 ## CHANGES
 
-#### v2.2.10 (development)
+#### v2.2.10
 - xwayland fix for pywal. Thanks to @Dreded
 - small update on windowrule - floating thunar dialogs
 - added Windowrules.Conf - to assign workspace rules, ie, assigning specific workspace into a certain monitors
 - rofi configs cleaned up. thanks to @KKV9
 - added pyprland plugin (Desktop Zoom & Drop down terminal) 
-- ### A note to myself [Enable this on Distro-Hyprland Scripts before submitting]
 - Disable Super Key only to launch rofi..It starting to get annoying :) . Still you can enable in `~/.config/hypr/UserConfigs/UserKeybinds.conf`
 - updated weather app (python based) for waybar. Although not enabled by default
 - new rofi themes credit to @zDyanTB Copied some his rofi themes :)
