@@ -6,16 +6,18 @@
 
 - [Arch-Linux](https://github.com/JaKooLit/Arch-Hyprland)
 
-- [OpenSUSE(Tumbleweed)](https://github.com/JaKooLit/OpenSuse-Hyprland)
+- [OpenSUSE Tumbleweed](https://github.com/JaKooLit/OpenSuse-Hyprland)
+
+- [Debian Trixie Linux](https://github.com/JaKooLit/Debian-Hyprland)
+
+- [Ubuntu 24.04 LTS Linux](https://github.com/JaKooLit/Debian-Hyprland/tree/Ubuntu-24.04-LTS)
+
+> [!NOTE]
+> Ubuntu 24.04 LTS Project
+- Just a small note regarding Ubuntu 24.04 - Hyprland project. This may not be updated as often as the Debian-Hyprland because history, LTS released version wont get much update on Hyprland depencies.  
 
 ### 👉 Most of the notable updates are posted on my youtube Channel. Please subscribe 😎
 - [LINK](https://www.youtube.com/@Ja.Koolit)
-
-
-### 😳 😳 😳 ##
-- [Debian/Ubuntu-Linux](https://github.com/JaKooLit/Debian-Hyprland)
-- just a small note regarding Debian/Ubuntu Hyprland project.
-- Because it is not a rolling distro, I need to set particular packages to install. Kindly go through Debian-Hyprland [`Readme`](https://github.com/JaKooLit/Debian-Hyprland/blob/main/README.md) and [`Changelogs`](https://github.com/JaKooLit/Debian-Hyprland/blob/main/CHANGELOGS.md)
 
 
 #### 💥 Updates and changes, are posted on the changelog section
