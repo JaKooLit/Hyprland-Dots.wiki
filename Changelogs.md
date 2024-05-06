@@ -8,7 +8,7 @@
 - small update on windowrule - floating thunar dialogs
 - added Windowrules.Conf - to assign workspace rules, ie, assigning specific workspace into a certain monitors
 - rofi configs cleaned up. thanks to @KKV9
-- added pyprland plugin (Desktop Zoom & Drop down terminal) 
+- added pyprland plugin (Desktop Zoom & Drop down terminal) thanks to @JohnRTitor
 - Disable Super Key only to launch rofi..It starting to get annoying :) . Still you can enable in `~/.config/hypr/UserConfigs/UserKeybinds.conf`
 - updated weather app (python based) for waybar. Although not enabled by default
 - new rofi themes credit to @zDyanTB Copied some his rofi themes :)
