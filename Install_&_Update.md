@@ -35,11 +35,14 @@ chmod +x release.sh
 ./release.sh
 ```
 
-to have a guided upgrade (experimental)
+to have a guided upgrade (experimental) 
 ```bash
 chmod +x upgrade.sh
 ./upgrade.sh
 ```
+> [!NOTE]
+> The upgrade function script has exclusion folders
+- For example, ~/.config/hypr/UserConfigs and UserScripts are excluded. Use the upgrade.sh with caution
 
 #### 🗒️ Manual copy (not recommended for newbies) as I may have missed something
 
