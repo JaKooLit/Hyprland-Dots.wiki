@@ -2,6 +2,9 @@
 
 #### v2.2.11 (development)
 - small tweak on WindowRules.conf
+- ags overview powered by aylur's gtk shell. Huge thanks to @SherLock707
+ <p align="center">
+    <img align="center" width="49%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Changelogs-Screenshots/v2.2.11/ags.png" /> <img align="center" width="49%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Changelogs-Screenshots/v2.2.11/ags.png" /> 
 
 #### v2.2.10
 - xwayland fix for pywal. Thanks to @Dreded
