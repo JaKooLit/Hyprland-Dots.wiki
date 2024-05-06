@@ -1,5 +1,8 @@
 ## CHANGES
 
+#### v2.2.11 (development)
+- small tweak on WindowRules.conf
+
 #### v2.2.10
 - xwayland fix for pywal. Thanks to @Dreded
 - small update on windowrule - floating thunar dialogs
