@@ -109,7 +109,8 @@
       ```
     - look for `K10temp` for AMD CPU and `coretemp` for Intel CPU's
   
-  - Weather.sh (Default weather app in waybar) edit ~/.config/hypr/UserScripts/Weather.sh or Weather.py and add your city. Make sure a major city in your Area. Delete rbn folder in ~/.cache and refresh waybar by either pressing SUPER SHIFT W or choose waybar layout SUPER ALT W. If wanted to use Weather.py for weather, edit weather module located in  ~/.config/waybar/modules
+  - Weather.sh (Default weather app in waybar) edit ``~/.config/hypr/UserScripts/Weather.sh` to add your city. Make sure a major city in your Area. Delete rbn folder in ~/.cache and refresh waybar by either pressing SUPER SHIFT W or choose waybar layout SUPER ALT W. If wanted to use Weather.py for weather, edit weather module located in  ~/.config/waybar/modules
+  - Starting from v2.2.10, the python based Weather script (`~/.config/hypr/UserScripts/Weather.sh`) needs some tinkering on changing desired city. Explanation on the script
 
   - NOTE!!! some waybars layouts have a separate modules baked into their respective configs (ie Peony, Chrysanthemum, Camelia, etc) and does not get all modules from main waybar modules file. Edit each configs accordingly to your liking (~/.config/waybar/configs)
 
