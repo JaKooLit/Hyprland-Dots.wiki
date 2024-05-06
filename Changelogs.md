@@ -6,7 +6,7 @@
 #### v2.2.10
 - xwayland fix for pywal. Thanks to @Dreded
 - small update on windowrule - floating thunar dialogs
-- added Windowrules.Conf - to assign workspace rules, ie, assigning specific workspace into a certain monitors
+- added WorkspaceRules.Conf - to assign workspace rules, ie, assigning specific workspace into a certain monitors
 - rofi configs cleaned up. thanks to @KKV9
 - added pyprland plugin (Desktop Zoom & Drop down terminal) thanks to @JohnRTitor
 - Disable Super Key only to launch rofi..It starting to get annoying :) . Still you can enable in `~/.config/hypr/UserConfigs/UserKeybinds.conf`
