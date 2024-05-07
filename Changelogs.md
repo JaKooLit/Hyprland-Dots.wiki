@@ -6,6 +6,8 @@
 - couple of typo, bug fixes
 - some waybar style tweaks and re-organized
 - ags overview powered by aylur's gtk shell. Huge thanks to @SherLock707
+- Rofi configs tweaking to accomodate lower resolutions
+- disabled silent moving of thunar to workspace 3. But can still enable in `~/.config/hypr/UserConfigs/WindowRules.conf`
  <p align="center">
     <img align="center" width="49%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Changelogs-Screenshots/v2.2.11/ags.png" /> <img align="center" width="49%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Changelogs-Screenshots/v2.2.11/ags.png" /> 
 
