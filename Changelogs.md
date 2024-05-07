@@ -2,6 +2,8 @@
 
 #### v2.2.11 (development)
 - small tweak on WindowRules.conf
+- fixed hyprlock delay due to weather. thanks to @SherLock707
+- couple of typo, bug fixes
 - ags overview powered by aylur's gtk shell. Huge thanks to @SherLock707
  <p align="center">
     <img align="center" width="49%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Changelogs-Screenshots/v2.2.11/ags.png" /> <img align="center" width="49%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Changelogs-Screenshots/v2.2.11/ags.png" /> 
