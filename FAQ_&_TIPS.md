@@ -172,11 +172,9 @@
 
 #### 🔒 hypridle and hyprlock
   - hypridle and hyprlock still a fairly new packages designed for Hyprland. 
-  - All configs are in  `~/.config/hypr/`. hypridle.conf and hyprlock.conf . Edit as you see fit for you
+  - All configs are in  `~/.config/hypr/`. hypridle.conf and hyprlock.conf . Edit as you see fit for you       
 
--
--
--
+
 
 ## ❓ Some FAQ on Ja's Hyprland-Dots
 
