@@ -175,8 +175,10 @@
   - All configs are in  `~/.config/hypr/`. hypridle.conf and hyprlock.conf . Edit as you see fit for you       
 
 
-
+<p>
+<p>
 ## ❓ Some FAQ on Ja's Hyprland-Dots
+</p>
 
 > [!NOTE]
 > All links will be based from v2.2.3 (ls ~/.config/hypr to check which Hyprland-Dots you currently have)
