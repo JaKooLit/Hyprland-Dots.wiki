@@ -109,5 +109,5 @@ ln -sf "$HOME/.cache/wal/colors-rofi-dark.rasi" "$HOME/.config/rofi/pywal-color/
 - edit kb_layout in `~/.config/hypr/UserConfigs/UserSettings.conf` line 96 . Type in your proper kb_layout. i.e. us . Use command `localectl list-keymaps` . More info from here [`Arch Linux Wiki Keyboard Configuration`](https://wiki.archlinux.org/title/Linux_console/Keyboard_configuration)
 
 #### 🐢 delayed launching of hyprlock (screen lock) 
-- the weather module on hyprlock gives about 3-5 seconds of delay. 
+- ~~the weather module on hyprlock gives about 3-5 seconds of delay.~~  fixed on Hyprland-Dots v2.2.11
 - So you can delete that weather module on `~/.config/hypr/hyprlock.conf`
