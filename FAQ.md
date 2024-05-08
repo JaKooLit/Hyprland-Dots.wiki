@@ -1,4 +1,5 @@
-#### ❓ FAQ on Ja's Hyprland-Dots
+## ❓ Some FAQ on Ja's Hyprland-Dots
+
 
 > [!NOTE]
 > All links will be based from v2.2.3 (ls ~/.config/hypr to check which Hyprland-Dots you currently have)
@@ -111,3 +112,7 @@ ln -sf "$HOME/.cache/wal/colors-rofi-dark.rasi" "$HOME/.config/rofi/pywal-color/
 #### 🐢 delayed launching of hyprlock (screen lock) 
 - ~~the weather module on hyprlock gives about 3-5 seconds of delay.~~  fixed on Hyprland-Dots v2.2.11
 - So you can delete that weather module on `~/.config/hypr/hyprlock.conf`
+
+#### Wrong weather info on hyprlock (screen lock)
+- Weather is based from your settings in `~/.config/hypr/UserScripts/Weather.sh` & `~/.config/hypr/UserScripts/Weather.py` Edit these two scripts for your location.
+- See below

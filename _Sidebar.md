@@ -12,8 +12,6 @@
 
 - **[TIPS](./TIPS)**
 
-- **[FAQ & TIPS](./FAQ_&_TIPS)**
-
 - **[NOTES to remember](./Notes_to_remember)**
 
 - **[Gallery](./Gallery)**

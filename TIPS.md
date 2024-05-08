@@ -1,4 +1,8 @@
+# TIPS and FAQ Section
+
+## TIPS & TRICKS
 #### 👋 Welcome to my Hyprland help, and tips and tricks #
+
 
 > [!NOTE]
 > All links will be based from v2.2.3 (ls ~/.config/hypr to check which Hyprland-Dots you currently have)
@@ -110,7 +114,7 @@
     - look for `K10temp` for AMD CPU and `coretemp` for Intel CPU's
   
   - Weather.sh (Default weather app in waybar) edit ``~/.config/hypr/UserScripts/Weather.sh` to add your city. Make sure a major city in your Area. Delete rbn folder in ~/.cache and refresh waybar by either pressing SUPER SHIFT W or choose waybar layout SUPER ALT W. If wanted to use Weather.py for weather, edit weather module located in  ~/.config/waybar/modules
-  - Starting from v2.2.10, the python based Weather script (`~/.config/hypr/UserScripts/Weather.sh`) needs some tinkering on changing desired city. Explanation on the script
+  - Starting from v2.2.10, the python based Weather script (`~/.config/hypr/UserScripts/Weather.py`) needs some tinkering on changing desired city. Explanation on the script
 
   - NOTE!!! some waybars layouts have a separate modules baked into their respective configs (ie Peony, Chrysanthemum, Camelia, etc) and does not get all modules from main waybar modules file. Edit each configs accordingly to your liking (~/.config/waybar/configs)
 
@@ -144,7 +148,7 @@
   - Follow the wiki - https://wiki.hyprland.org/
   - Follow the github - https://github.com/hyprwm/Hyprland
 
-#### 🎗️ HIDDEN FEATURES!
+#### 🎗️ ROFI BEATS & ROFI EMOTICONS
   - ROFI BEATS or ONLINE Music ( SUPER SHIFT M) (note: you may need to install yt-dlp or youtube-dl). You can edit the links of your choice. Script is located in `~/.config/hypr/UserScripts/RofiBeats.sh` .
   - EMOTICONS (SUPER ALT E) - useful for chats or messages ). Click to copy and CTRL V to paste
 
@@ -167,4 +171,4 @@
 
 #### 🔒 hypridle and hyprlock
   - hypridle and hyprlock still a fairly new packages designed for Hyprland. 
-  - All configs are in  `~/.config/hypr/`. hypridle.conf and hyprlock.conf . Edit as you see fit for you
+  - All configs are in  `~/.config/hypr/`. hypridle.conf and hyprlock.conf . Edit as you see fit for you   
