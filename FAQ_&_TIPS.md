@@ -176,9 +176,10 @@
 
 
 <p>
-<p>
-## ❓ Some FAQ on Ja's Hyprland-Dots
 </p>
+
+## ❓ Some FAQ on Ja's Hyprland-Dots
+
 
 > [!NOTE]
 > All links will be based from v2.2.3 (ls ~/.config/hypr to check which Hyprland-Dots you currently have)
