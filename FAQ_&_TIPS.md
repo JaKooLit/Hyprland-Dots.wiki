@@ -2,7 +2,7 @@
 
 ## TIPS & TRICKS
 #### 👋 Welcome to my Hyprland help, and tips and tricks #
-#### See below for FAQ
+#### See below for [FAQ](https://github.com/JaKooLit/Hyprland-Dots/wiki/FAQ_&_TIPS#-some-faq-on-jas-hyprland-dots)
 
 
 > [!NOTE]
