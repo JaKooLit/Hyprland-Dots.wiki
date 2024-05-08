@@ -4,7 +4,8 @@
 - small tweak on WindowRules.conf
 - fixed hyprlock delay due to weather. thanks to @SherLock707
 - couple of typo, bug fixes
-- some waybar style tweaks and re-organized
+- Wlogout.sh tweaked for higher resolutions
+- some waybar style and module tweaks and re-organized
 - ags overview powered by aylur's gtk shell. Huge thanks to @SherLock707
 - Rofi configs tweaking to accomodate lower resolutions
 - disabled silent moving of thunar to workspace 3. But can still enable in `~/.config/hypr/UserConfigs/WindowRules.conf`
