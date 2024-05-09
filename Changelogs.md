@@ -6,12 +6,13 @@
 - couple of typo, bug fixes
 - Wlogout.sh tweaked for higher resolutions
 - some waybar style and module tweaks and re-organized
+- added new waybar style Pywal - Transparent background
+- updated rofisearch script to close rofi when toggled
+- Rofi configs tweaking to accomodate lower resolutions
+- disabled silent moving of thunar to workspace 3. But can still enable in `~/.config/hypr/UserConfigs/WindowRules.conf`
 - Wallpaper Select and Auto wallpaper change Script updated to be able to set wallpaper on FOCUSED monitor only. NOTE: you need awk
 
 https://github.com/JaKooLit/Hyprland-Dots/assets/85185940/6e5701f3-ffbc-404b-8898-2ad32e4d3769
-
-- Rofi configs tweaking to accomodate lower resolutions
-- disabled silent moving of thunar to workspace 3. But can still enable in `~/.config/hypr/UserConfigs/WindowRules.conf`
 - ags overview powered by aylur's gtk shell. Huge thanks to @SherLock707
  <p align="center">
     <img align="center" width="49%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Changelogs-Screenshots/v2.2.11/ags.png" /> <img align="center" width="49%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Changelogs-Screenshots/v2.2.11/ags.png" /> 
