@@ -4,14 +4,14 @@
 - **App Launcher** --- rofi-wayland
 - **Screenshot** --- grim, slurp, swappy
 - **Terminal** --- kitty 
-- **Font** --- jetbrains, fira code
+- **Font** --- jetbrains mono nerd, fira code
 - **clipboard manager** --- cliphist 
-- **Notification** --- ~~dunst~~ swaync (from v2.2.2)
+- **Notification** --- swaync
 - **Media Player** --- mpv
 - **Lock Screen** --- hyprlock
 - **gtk-settings** --- nwg-look
 - **qt-apps theming** --- qt5ct & kvantum
-- **Color Pallete Generator** --- pywal
+- **Color Pallete Generator** --- pywal (from v2.2.11 - Wallust)
 - **Polkit** --- polkit-gnome or polkit-kde. (but preferred polkit-gnome as kde pull lots of plasma stuff)
 - **Logout/Powermenu** --- wlogout
 
@@ -22,8 +22,9 @@
 - hypridle
 - wlsunset
 
-## Additional packages / apps (Plugins)
-- pyprland
+## Additional packages / apps 
+- pyprland (Plugins)
+- Aylurs Gtk Shell (for overview)
 
 ### Optional
 - **File Manager** - Thunar

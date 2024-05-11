@@ -6,7 +6,7 @@ Other Distros:
 ### 💨 Will this work on NixOS?
 - Yes. Make sure you have `services.envfs.enable = true` on your configuration.nix else most scripts wont work.
 - If you dont like to add that, change all the scripts in `~/.config/hypr/scripts` shebangs to `#!/usr/bin/env bash` from `#!/bin/bash`
-
+- Polkit setup was abit pain to setup in NixOS. If you use this dots, you can add in your configuration.nix and then edit `~/.config/hypr/UserConfigs/Startup_Apps.conf` . On the bottom part, uncomment `exec-once = $scriptsDir/Polkit-NixOS.sh` to have Polkit on startp
 
 ### 💨 Will this work on Gentoo?
 - Yes. I am using same configs on my Gentoo (systemd). Install the packages-required stated on this wiki.
