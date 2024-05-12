@@ -113,6 +113,6 @@ ln -sf "$HOME/.cache/wal/colors-rofi-dark.rasi" "$HOME/.config/rofi/pywal-color/
 - ~~the weather module on hyprlock gives about 3-5 seconds of delay.~~  fixed on Hyprland-Dots v2.2.11
 - So you can delete that weather module on `~/.config/hypr/hyprlock.conf`
 
-#### Wrong weather info on hyprlock (screen lock)
-- Weather is based from your settings in `~/.config/hypr/UserScripts/Weather.sh` & `~/.config/hypr/UserScripts/Weather.py` Edit these two scripts for your location.
-- See below
+#### Wrong weather info on waybar & hyprlock (screen lock)
+- Weather on hyprlock and waybar is based on your settings in `~/.config/hypr/UserScripts/Weather.sh` & `~/.config/hypr/UserScripts/Weather.py` Edit these two scripts for your location. You can only use either but not both.
+- For waybar see [`here`](https://github.com/JaKooLit/Hyprland-Dots/wiki/TIPS#%EF%B8%8F-waybar-customizations)
