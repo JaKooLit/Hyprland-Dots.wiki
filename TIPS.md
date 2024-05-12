@@ -1,5 +1,3 @@
-# TIPS and FAQ Section
-
 ## TIPS & TRICKS
 #### 👋 Welcome to my Hyprland help, and tips and tricks #
 
@@ -127,7 +125,7 @@
     - Or you dont really need to worry about since the modules not defined on waybar configs are not loaded.
     - So best and recommended to is to edit both the configs and styles that you prefer on configs and styles folder in  `~/.config/waybar` . Then simply load it. 
 
-  > [!TIP]
+  > [!NOTE]
   - DO NOT edit directly the files `~/.config/waybar/config` and `~/.config/waybar/style.css` These two files are only symlinks to files in `~/.config/waybar/configs/` and `~/.config/waybar/styles/`
 
 #### 🎗️ Hyprland configurations
