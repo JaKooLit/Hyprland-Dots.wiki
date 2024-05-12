@@ -78,7 +78,7 @@ ln -sf "$HOME/.cache/wal/colors-rofi-dark.rasi" "$HOME/.config/rofi/pywal-color/
 - other distro. Navigate to your downloaded <distro>-Hyprland folder. look for pokemon-colorscripts. cd into it. chmod +x uninstall.sh , then ./uninstall.sh
 - or if you just want to disable it, edit your ~/.zshrc . Comment out (#) the pokemon part.
 
-#### ♨️ Dont like nano as Quick Editor for Super E (quick editor)
+#### ♨️ Dont like nano or kitty for Quick Editor or `Super E`? (quick editor)
 - edit ~/.config/hypr/UserScripts/QuickEdit.sh
 
 #### 🔔 swaync no backlight
