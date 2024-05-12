@@ -6,9 +6,11 @@
 - couple of typo and bug fixes
 - Wlogout.sh tweaked for higher resolutions (4K)
 - some waybar style and module tweaks and re-organized
-- added new waybar style Pywal - Transparent background
+- added new waybar style Wallust - Transparent background
+- added new waybar style - Dark Latte-Wallust combined. thanks to @mannatsingh for the design
 - updated rofisearch script to close rofi when toggled
 - Rofi configs tweaking to accomodate lower resolutions
+- Rofi Beats can play local music. thanks to @Linxford. Need to tweak though as it wont continously play to next music file
 - disabled silent moving of thunar to workspace 3. But can still enable in `~/.config/hypr/UserConfigs/WindowRules.conf`
 - moving to wallust from pywal. NOTE you need v3 of wallust or the dev branch. wallust stable V2.10 wont work
 - Wallpaper Scripts updated (random, select and automatic change) will only set wallpaper on FOCUSED monitor only. NOTE: you need awk for it to work
