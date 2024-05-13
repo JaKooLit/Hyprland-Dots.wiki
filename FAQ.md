@@ -19,11 +19,6 @@
 - Dark & Light wallpapers are placed in `~/Pictures/wallpapers/Dynamic-Wallpapers/`
 - If you want to change and make it permanent, edit `~.config/hypr/UserConfigs/Startup_Apps.conf`
  
-#### ♨️ Rofi themes error on start
-- Some users reported that they are getting rofi-theme error after upgrade like [THIS](https://github.com/JaKooLit/screenshots/blob/main/Errors/rofi-theme-error.jpg). Inorder to fix that open tty ( SUPER Enter) and execute this command 
-```bash
-ln -sf "$HOME/.cache/wal/colors-rofi-dark.rasi" "$HOME/.config/rofi/pywal-color/pywal-theme.rasi"
-```
 
 #### ♨️ Themes are broken when changing dark light or NO THEMES after installing even opted to install GTK Themes
 - Ensure you have Tokyo Night Dark and Light themes installed. Check contents of ~.themes and ~.icons . If no contents, you can download from here [`GTK Themes & Icons Link`](https://github.com/JaKooLit/GTK-themes-icons)
@@ -47,14 +42,14 @@ ln -sf "$HOME/.cache/wal/colors-rofi-dark.rasi" "$HOME/.config/rofi/pywal-color/
 #### ♨️ Background for rofi is not changing 
 - This actually applies to multimonitor setup! I have designed that background will be pulled from `~/.cache/swww` first monitor. To fix, delete the files in `~/.cache/swww` and then reselect a new wallpaper either by `SUPER W` or `CTRL ALT W`.
 
-#### ♨️ Pywal color changed on tty or kitty
-- starting Hyprland-Dots v2.2, the tty and kitty pywal color change are disabled by default. 
-- You can re-enable by editing `~/.config/kitty/kitty.conf` `~/.config/hypr/scripts/PywallSwww.sh` . At the bottom of the script, change to `wal -i $wallpaper_path` from `wal -i $wallpaper_path -s -t` .source [pywal](https://github.com/dylanaraps/pywal/wiki/Getting-Started).
-- if you opted to install zsh, you can also edit the ~/.zshrc . re-enable the pywal part by deleting the # before (cat ~/.cache/wal/sequences &), cat ~/.cache/wal/sequences & source ~/.cache/wal/colors-tty.sh
+#### ♨️ Wallust color changed on tty or kitty
+- starting Hyprland-Dots v2.2.11, the tty and kitty wallust color change are disabled by default. 
+- by running wallust run /path/wallpaper, it will change the tty immediately. To make it permanent, edit `~/.config/wallust/wallust.toml` . This will overwrite kitty.conf so change the settings or put your kitty configs, along with color palette in `~/.config/wallust/templates/kitty.conf`
+- to change tty colors after wallpaper change, edit the `~/.config/hypr/UserScripts/WallpaperSelect.sh` remove the -s in `wallust run "$wallpaper_path" -s &`  
 
 #### ♨️ Automatic wallpaper change 
 - By default, it is changing wallpaper every 30 mins. If you dont want that, you can edit `~.config/hypr/UserConfigs/Startup_Apps.conf`  with your favorite text editor or SUPER E , choose view Execs.conf . comment by adding # on exec-once = $SwwwRandom $WallpaperPath # random wallpaper switcher every 30 minutes. Reboot to take effect as logout does not work since the initial part of script (timer) is already loaded in system's memory
-- From Hyprland-Dots v2.2, the Automatic wallpaper script will not refresh waybar anymore. Means the pywal colors on waybars wont take effect. To quickly apply the pywal colors on waybar, you can press `SUPER ALT R` to refresh it.
+- From Hyprland-Dots v2.2, the Automatic wallpaper script will not refresh waybar anymore. Means the wallust colors on waybars wont take effect. To quickly apply the wallust colors on waybar, you can press `SUPER ALT R` to refresh it.
 
 #### ♨️ Waybar modules are missing on some waybar layouts.
 - Every waybar layouts are unique. You need to add manually or reorganize the waybar modules according to your preference.
@@ -66,12 +61,8 @@ ln -sf "$HOME/.cache/wal/colors-rofi-dark.rasi" "$HOME/.config/rofi/pywal-color/
 - You can also edit `~/.config/hypr/UserConfigs/UserSettings.conf` and delete `animation = borderangle...`
 
 #### ♨️ colorful borders and just one simple border colors?
-- edit `~/.config/hypr/UserConfigs/UserSettings.conf` . Note that by default is sourcing colors from pywal-colors. around line 8 delete or put # on `source = $HOME/.cache/wal.....`
-- all the one with $color0-15 are from pywal-colors. Set colors how ever you want. [`Hyprland WIKI`](https://wiki.hyprland.org/Configuring/Variables)
-
-#### ♨️ Annoying Refresh of waybars during automatic wallpaper change?
-- ~~If you dont like the automatic refresh of waybar during automatic wallpaper change, you can edit ~/.config/hypr/scripts/WallpaperRandom.sh. Comment or delete pywal_refresh at beginning and $pywal_refresh close to bottom part (Above sleep $INTERVAL). Do note however that by deleting that part, the packages waybar, rofi, dunst, rainborders will be affected nor they wont be refreshed by new colors set by pywal. You can manually refresh with CTRL SHIFT W~~
-- This behaviour is now disabled from Hyprland-Dots v2.2
+- edit `~/.config/hypr/UserConfigs/UserSettings.conf` . Note that by default is sourcing colors from wallust. around line 8 delete or put # on `source = $HOME/.config/hypr/wallust/wallust-hyprland.conf`
+- all the one with $color0-15 are from wallust-colors. Set colors how ever you want. [`Hyprland WIKI`](https://wiki.hyprland.org/Configuring/Variables)
 
 #### ♨️ Don't like pokemon-colorscripts?
 - you can uninstall it. For arch - sudo pacman -Rns pokemon-colorscripts-git & edit ~/.zshrc
