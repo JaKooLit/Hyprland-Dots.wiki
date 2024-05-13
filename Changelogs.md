@@ -4,7 +4,7 @@
 - small tweak on WindowRules.conf
 - fixed hyprlock delay due to weather. thanks to @SherLock707
 - couple of typo and bug fixes
-- Wlogout.sh tweaked for higher resolutions (4K)
+- Wlogout.sh tweaked for higher resolutions (4K) & 1080p
 - some waybar style and module tweaks and re-organized
 - added new waybar style Wallust - Transparent background
 - added new waybar style - Dark Latte-Wallust combined. thanks to @mannatsingh for the design
