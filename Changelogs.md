@@ -1,5 +1,7 @@
 ## CHANGES
 
+#### v2.2.12 (development)
+
 #### v2.2.11
 - small tweak on WindowRules.conf
 - fixed hyprlock delay due to weather. thanks to @SherLock707
