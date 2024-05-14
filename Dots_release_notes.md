@@ -20,7 +20,8 @@ Naturally, I have adjusted all the Distro-Hyprland scripts (Arch, Debian, Fedora
 ### For multi-monitor users, Im happy to announce that you can set any wallpapers individually :) All the wallpaper scripts, even the random ones are now only on active monitors o
  :)
 
-And of course, many thanks to few people who have tested this version, reported some bugs, and help me iron-out these dotfiles.
+### Dare I say I forgot wallust? :)
+- Because pywal and neofetch are now in public Archive, need to find alternative. I know there is pywal16-colors but he need to update his readme as well... But, I see greatness ahead of color tweaking with wallust. I just hope maintainer of wallust need to double time to release and pack to major distros. :) 
 
 ## Distro-Hyprland install scripts
 Normally I dont state here but I believe that since this is like the center of attraction for those scripts, better to mention here. Dont you guys agree? 😉
@@ -83,6 +84,8 @@ Here are some of the changelogs:
 
 
 ### known issue: New rofi-beats can play local music, however, I cant make it play randomly and continously all the music inside a certain directory and sub-directories
+
+And of course, many thanks to few people who have tested this version, reported some bugs, and help me iron-out these dotfiles.
 
 ### Closing remarks 
 - As these project requires lots of time to test for compatibilities and such accross distros, perhaps a Kofi or Coffee would be good :)
