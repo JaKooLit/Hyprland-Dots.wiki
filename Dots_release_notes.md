@@ -2,10 +2,13 @@ Created this for easy reference rather than clicking each releases
 
 ## v2.2.11
 So after a week of poking around new things, I now present to you v2.2.11 :)
-Breaking Changes
 
-    - Have now move to wallust. You need v3 of wallust. V2.10 and older wont work. For Arch users, you can just install wallust-git from AUR. Other Distro, compile and install the wallust dev branch
-    - Im setting a new GTK Themes and Icons. LINK. Not really a breaking changes but the automatic install copy for this dots, it was set to initially boot with these new GTK themes and icons. You dont have to install it. After boot, you will just have to reset your GTK themes and icons using nwg-look or anything you prefer. Or you can switch to Dark / Light theme and it should apply your previous GTK themes
+
+### Breaking Changes
+
+- Have now move to wallust. You need v3 of wallust. V2.10 and older wont work. For Arch users, you can just install wallust-git from AUR. Other Distro, compile and install the wallust dev branch
+
+- Im setting a new GTK Themes and Icons. LINK. Not really a breaking changes but the automatic install copy for this dots, it was set to initially boot with these new GTK themes and icons. You dont have to install it. After boot, you will just have to reset your GTK themes and icons using nwg-look or anything you prefer. Or you can switch to Dark / Light theme and it should apply your previous GTK themes
 
 Naturally, I have adjusted all the Distro-Hyprland scripts (Arch, Debian, Fedora, OpenSuse and Ubuntu 24.04).
 That is why I highly suggest you to re-download and re-install these Hyprland install scripts irrespective of which Hyprland Dots version you are currently using.
@@ -17,9 +20,9 @@ That is why I highly suggest you to re-download and re-install these Hyprland in
 
 - For multi-monitor users, Im happy to announce that you can set any wallpapers individually :) All the wallpaper scripts, even the random ones are now only on active monitors :)
 
-If you are coming from Hyprland-Dots v2.2.10 , you can just install ags, wallust and new GTK Themes and Icons and just ran the copy.sh, release.sh or even the upgrade.sh . Please see the wiki I have created
+- If you are coming from Hyprland-Dots v2.2.10 , you can just install ags, wallust and new GTK Themes and Icons and just ran the copy.sh, release.sh or even the upgrade.sh . Please see the wiki I have created
 
-And of course, many thanks to few people who have tested this version, reported some bugs, and help me iron-out these dotfiles.
+- And of course, many thanks to few people who have tested this version, reported some bugs, and help me iron-out these dotfiles.
 Distro-Hyprland install scripts
 
 ### Normally I dont state here but I believe that since this is like the center of attraction for those scripts, better to mention here. Dont you guys agree? 😉
@@ -65,11 +68,10 @@ Nixos
 
 Overall recommendation is to re-download and re-install from Distro-Hyprland script
 
-    Sometimes git pull is NOT enough. I dont know why but I experience it from time to time. That is why I always recommend to Re-download from your Distro-Hyprland install script and reinstall it.
-    Please do yourself a favor to go through changelogs and readme!
-    Two benefits for re-downloading the installs scripts. One is that you will get always the latest Hyprland-Dots release. Second, will be helping me to fix some bugs if present 😉. Dont worry I tested them all on my Machines
+- Sometimes git pull is NOT enough. I dont know why but I experience it from time to time. That is why I always recommend to Re-download from your Distro-Hyprland install script and reinstall it.
+- Please do yourself a favor to go through changelogs and readme! Two benefits for re-downloading the installs scripts. One is that you will get always the latest Hyprland-Dots release. Second, will be helping me to fix some bugs if present 😉. Dont worry I tested them all on my Machines
 
-Some preview of these changelogs are HERE
+Some preview of these changelogs are in changelogs section
 
 Here are some of the changelogs:
 
@@ -91,4 +93,5 @@ Here are some of the changelogs:
 known issue: New rofi-beats can play local music, however, I cant make it play randomly and continously all the music inside a certain directory and sub-directories
 Closing remarks
 
-    As these project requires lots of time to test for compatibilities and such accross distros, perhaps a Kofi or Coffee would be good :)
+
+As these project requires lots of time to test for compatibilities and such accross distros, perhaps a Kofi or Coffee would be good :)
