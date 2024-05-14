@@ -19,3 +19,5 @@
 - **[Other Distros](./Other_Distros)**
 
 - **[Youtube Videos](./Youtube_Videos)**
+
+- **[Release Notes](./Dots_release_notes)**
