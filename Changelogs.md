@@ -1,6 +1,7 @@
 ## CHANGES
 
 #### v2.2.12 (development)
+- some updates on WindowRules.conf
 
 #### v2.2.11
 - small tweak on WindowRules.conf
