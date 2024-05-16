@@ -34,13 +34,10 @@
 - > adjust font size using nwg-look (GTK Settings)
 - > You can tweak the fonts scaling in Font tab in nwg-look
 - > Lastly, if desired, adjust waybar fonts sizes in `~/.config/waybar/styles/` . NOT the styles.css since that is only a symlink to the styles in waybar styles folder 
-- to adjust Kitty fonts, edit `~/.config/kitty/kitty.conf`
+- to adjust Kitty fonts, edit `~/.config/kitty/kitty.conf`. Utilizing wallust to change your kitty background, kindly change the settings in `~/.config/wallust/templates/kitty.con`
 
 #### ♨️ Keyboard shortcuts or customized Keybinds are broken! 
 - copy over your previous Keybinds.conf from the hypr-backups in `~/.config/hypr/Userconfigs` 
-
-#### ♨️ Background for rofi is not changing 
-- This actually applies to multimonitor setup! I have designed that background will be pulled from `~/.cache/swww` first monitor. To fix, delete the files in `~/.cache/swww` and then reselect a new wallpaper either by `SUPER W` or `CTRL ALT W`.
 
 #### ♨️ Wallust color changed on tty or kitty
 - starting Hyprland-Dots v2.2.11, the tty and kitty wallust color change are disabled by default. 
@@ -92,18 +89,20 @@
 - unmute the mic
 
 #### ⌛ Automatic Screenlock
-- by default, it is configured that screen will lock in 15 mins. 
-- if you dont want automatic screenlock, edit `~/.config/hypr/UserConfigs/Startup_Apps.conf` line 38 `exec-once = swayidle -w timeout 900 '$lock'`
-- Alternatively, activate the idle_inbitor on your waybar
+- by default, it is configured that screen will lock in 10 mins.
+- to change this settings, edit `~/.config/hypr/hypridle.conf` 
+- if you dont want automatic screenlock, edit `~/.config/hypr/UserConfigs/Startup_Apps.conf` comment out or delet line 38 `exec-once = hypridle -q`
+- Alternatively, activate the idle_inbitor on your waybar. Thats the `  `
 
 #### ⌨️ Keyboard layout unset error
-- This happens because when asked about your keyboard layout, you just answered y. 
+- This happens because when asked about your keyboard layout during copy / installation, you just answered y even detected layout is (unset) 
 - edit kb_layout in `~/.config/hypr/UserConfigs/UserSettings.conf` line 96 . Type in your proper kb_layout. i.e. us . Use command `localectl list-keymaps` . More info from here [`Arch Linux Wiki Keyboard Configuration`](https://wiki.archlinux.org/title/Linux_console/Keyboard_configuration)
 
 #### 🐢 delayed launching of hyprlock (screen lock) 
 - ~~the weather module on hyprlock gives about 3-5 seconds of delay.~~  fixed on Hyprland-Dots v2.2.11
-- So you can delete that weather module on `~/.config/hypr/hyprlock.conf`
+- configuration of hyprlock is in `~/.config/hypr/hyprlock.conf`
+[`hyprlock link`](https://wiki.hyprland.org/Hypr-Ecosystem/hyprlock/)
 
 #### Wrong weather info on waybar & hyprlock (screen lock)
 - Weather on hyprlock and waybar is based on your settings in `~/.config/hypr/UserScripts/Weather.sh` & `~/.config/hypr/UserScripts/Weather.py` Edit these two scripts for your location. You can only use either but not both.
-- For waybar see [`here`](https://github.com/JaKooLit/Hyprland-Dots/wiki/TIPS#%EF%B8%8F-waybar-customizations)
+- For waybar weather settings, see [`here`](https://github.com/JaKooLit/Hyprland-Dots/wiki/TIPS#%EF%B8%8F-waybar-customizations)

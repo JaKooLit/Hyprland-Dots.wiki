@@ -1,11 +1,6 @@
 ## TIPS & TRICKS
 #### 👋 Welcome to my Hyprland help, and tips and tricks #
 
-
-> [!NOTE]
-> All links will be based from v2.2.3 (ls ~/.config/hypr to check which Hyprland-Dots you currently have)
-> If you have less than v2.2.3, please upgrade to v2.2.3 atleast
-
 > [!TIP]
 > Before changing any files or configuration, it is advisable to create a back-up. So you can easily revert back to original settings if things goes sideways.
 - i.e. `cp fileName.conf fileName.bak`
@@ -41,9 +36,10 @@
 - waybar
   - > Super Ctrl     B     *waybar style* (waybar)
   - > Super Alt      B     *waybar layout* (waybar)
+  - > Super          B     *Hide / Unhide Waybar* (waybar)
 
 - refresh waybar, swaync, rofi
-  - > Super Alt      R     *reloads waybar, rofi, swaync*
+  - > Super Alt      R     *reloads waybar, rofi, swaync, ags*
 - These are only some. All keybinds are located in  *~/.config/hypr/configs/Keybinds.conf*
 
 
@@ -52,7 +48,7 @@
   - > Super           w       *wallpaper select* (click on wallpaper waybar    module) add more wallpaper in ~/Pictures/wallpapers  
   - right click on update   waybar module  *wallpaper cycle using swww* 
   - for the wallpaper styles and configurations, you can watch my video about it *https://youtu.be/6ZGzOjMJBe4*
-  - scripts for wallpaper stuff are located in *~/.config/hypr/UserScripts* file names  `WallpaperAutoChange.sh` `WallpaperSelect.sh` `WallpaperRandom.sh` (first one for automatic wallpaper changed every 5 mins)
+  - scripts for wallpaper stuff are located in *~/.config/hypr/UserScripts* file names  `WallpaperAutoChange.sh` `WallpaperSelect.sh` `WallpaperRandom.sh` (first one for automatic wallpaper changed every 15 mins)
   - if your wallpapers are on a different path, edit the scripts above.
 
 
@@ -65,14 +61,14 @@
   - Super PrintScr(button)       *full screenshot*
   - Super Shift PrintSrc(button) *active window screenshot*         
   - Super CTRL SHIFT PrintScr    *full screenshot + timer (5s)*
-  - Super Alt PrintScr           *full screenshot + timer (10s)*
+  - Super CTRL Alt PrintScr      *full screenshot + timer (10s)*
   - Super Shift S                *screenshot with swappy*
 
 
 #### 🎗️ clipboard manager (cliphist)
   - Super Alt V   *launch the rofi menu of clipboard manager* 
     - > click to select the clipboard. And paste as normal (CTRL V or right click menu)
-    - > to clean up clipboard manager, launch kitty (super enter) then type ```cliphist wipe```
+    - > some additional actions at the clipboard manager entry (CTRL del or ALT del)
 
 
 #### ♨️ Adjusting fonts sizes and font scaling including waybar fonts
@@ -87,7 +83,7 @@
 
 #### 💫 GTK and QT apps theming.
   - for GTK apps theming, use nwg-look (GTK Settings) utility. Its a very powerful gtk utility theming. Take note that when changing from Dark Light using the waybar button dark-light, the DarkLight.sh (~/.config/hypr/scripts) will take over. The Darklight.sh is looking for "Light" and "Dark" keywords in ~/.themes, ~/.icons, waybar [Light] or [Dark], ~/Pictures/wallpapers/Dynamic-Wallpapers 
-  - For QT Apps theming, use qt5ct, and/or qt6ct and Kvantum Manager. By default, the qt-theme (set using kvantum), is set to Tokyo-Night theme. You can change the qt apps theme using kvantum-manager.
+  - For QT Apps theming, use qt5ct, and/or qt6ct and Kvantum Manager. By default, the qt-theme (set using kvantum), is set to Catpuccin-Mocha theme. You can change the qt apps theme using kvantum-manager.
 
 
 #### ⌨️ Keyboard passthrough for VM
@@ -96,7 +92,7 @@
 
 #### 🎗️ waybar customizations
   > [!TIP]
-  > Rename your waybar configs and styles that you have costumized so it wont be overwritten during upgrade (plan for v2.2.4)
+  > Rename your waybar configs and styles that you have costumized so it wont be overwritten during upgrade
 
   - waybar font too big or too small. Edit the font-size in waybar styles located in ~/.config/waybar/styles/ . By default, it is set to 97%. After adjusting the GTK font scaling to your liking, edit all the waybar styles. Reduce or increase according to your needs. NOTE that its on percent %. You can also change to px whichever suits you. Note: This corresponds well with nwg-look (GTK Settings). So suggest to adjust first your font settings using nwg-look. And then adjust the waybar.
 
