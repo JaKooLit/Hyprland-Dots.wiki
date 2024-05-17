@@ -2,6 +2,8 @@
 
 #### v2.2.12 (development)
 - some updates on WindowRules.conf
+- by Default is now dwindle layout
+- some animation changes
 
 #### v2.2.11
 - small tweak on WindowRules.conf
