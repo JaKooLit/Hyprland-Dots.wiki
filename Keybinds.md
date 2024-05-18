@@ -18,11 +18,9 @@
 | <kbd>Super</kbd> + <kbd>F</kbd> | Toggle the window between focus and fullscreen |
 | <kbd>CTRL</kbd> + <kbd>ALT</kbd> + <kbd>L</kbd> | | Launch lock screen |
 | <kbd>Super</kbd> + <kbd>SHIFT</kbd> + <kbd>G</kbd> | Gamemode (all animations off) |
-
 | <kbd>Super</kbd> + <kbd>B</kbd> | Toggle waybar |
 | <kbd>Super</kbd> + <kbd>T</kbd> | Launch file manager (thunar) |
 | <kbd>Super</kbd> + <kbd>S</kbd> | Google Search (rofi + browser) |
-
 | <kbd>Super</kbd> + <kbd>W</kbd> | Toggle Wallpaper Menu (rofi) |
 | <kbd>CTRLr</kbd> + <kbd>ALT</kbd> + <kbd>W</kbd> | random wallpaper (swww) |
 | <kbd>Super</kbd> + <kbd>CTRL</kbd> + <kbd>B</kbd> | Toggle Waybar Style Menu (rofi) |
@@ -32,8 +30,6 @@
 | <kbd>Super</kbd> + <kbd>ALT</kbd> + <kbd>M</kbd> | RofiBeats Menu (rofi) |
 | <kbd>Super</kbd> + <kbd>SHIFT</kbd> + <kbd>O</kbd> | Oh my ZSH theme switcher (rofi) |
 | <kbd>Super</kbd> + <kbd>SHIFT</kbd> + <kbd>N</kbd> | Launch Notification Panel (swaync) |
-
-
 | <kbd>Super</kbd> + <kbd>PrntScr</kbd> | Screenshot (Monitor) |
 | <kbd>Super</kbd> + <kbd>Shift</kbd> + <kbd>PrntScr</kbd> | Screenshot Region |
 | <kbd>Super</kbd> + <kbd>Shift</kbd> + <kbd>S</kbd> | Screenshot Region (swappy) |
