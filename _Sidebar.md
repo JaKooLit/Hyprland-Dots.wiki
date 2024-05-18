@@ -4,6 +4,8 @@
 
 - **[Packages Required](./Packages_Required)**
 
+- **[Keybinds](./Keybinds)**
+
 - **[Known Issues](./Known_Issues)**
 
 - **[Changelogs](./Changelogs)**
