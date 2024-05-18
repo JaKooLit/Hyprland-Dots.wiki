@@ -41,3 +41,8 @@
 | <kbd>Alt</kbd> + <kbd>PrntScr</kbd> | Active Window Screenshot |
 
 </div>
+
+<div align="right">
+  <br>
+  <a href="https://github.com/JaKooLit/Hyprland-Dots"><kbd> <br> Back to Main 🔙 <br> </kbd></a>
+</div>
