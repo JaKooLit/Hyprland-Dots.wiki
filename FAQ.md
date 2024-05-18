@@ -110,3 +110,6 @@
 #### Rofi not getting auto focus, or some weird things going on with rofi 
 - Make sure you installed the ROFI-WAYLAND. Rofi will work but you will have some small issues
 - ROFI-wayland [`LINK`](https://github.com/lbonn/rofi)
+
+#### Flatpak apps not showing in rofi
+- [`THIS`](https://github.com/JaKooLit/Debian-Hyprland/issues/72#issuecomment-2118682548)  might help
