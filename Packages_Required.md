@@ -1,7 +1,7 @@
 ## List of packages for this dots
 - **Window Manager** --- hyprland (duh)
 - **Status Bar** --- waybar 
-- **App Launcher** --- rofi-wayland
+- **App Launcher** --- rofi-wayland (make sure its the wayland version)
 - **Screenshot** --- grim, slurp, swappy
 - **Terminal** --- kitty 
 - **Font** --- jetbrains mono nerd, fira code
