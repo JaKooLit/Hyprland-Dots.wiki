@@ -4,6 +4,7 @@
 - some updates on WindowRules.conf
 - by Default is now dwindle layout
 - some animation changes
+- waybar css (some) are tweaked
 
 #### v2.2.11
 - small tweak on WindowRules.conf
