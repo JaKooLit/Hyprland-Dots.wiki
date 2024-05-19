@@ -1,6 +1,6 @@
 ## Keybindings
 
-<div align="center">
+<div align="left">
 
 | Keys | Action |
 | :--- | :--- |
@@ -45,7 +45,7 @@
 </div>
 
 
-<div align="center">
+<div align="left">
 
 | Keys | Action |
 | :--- | :--- |
@@ -57,7 +57,7 @@
 </div>
 
 
-<div align="center">
+<div align="left">
 
 | Keys | Action |
 | :--- | :--- |
