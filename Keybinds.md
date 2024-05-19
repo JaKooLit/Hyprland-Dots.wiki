@@ -6,8 +6,9 @@
 | :--- | :--- |
 | <kbd>Super</kbd> + <kbd>H</kbd> | Launch Hint / Help File |
 | <kbd>Super</kbd> + <kbd>D</kbd> | Launch application launcher (rofi) |
+| <kbd>Super</kbd> + <kbd>E</kbd> | Quick Edit / View Hyprland Settings / Keybinds |
 | <kbd>Super</kbd> + <kbd>Enter</kbd> | Launch terminal emulator (kitty) |
-| <kbd>Super</kbd> + <kbd>Shift</kbd> + <kbd>Enter</kbd> | Launch terminal Drop-Down emulator (kitty) |
+| <kbd>Super</kbd> + <kbd>Shift</kbd> + <kbd>Enter</kbd> | Launch terminal Drop-Down emulator (pyprland |
 | <kbd>Super</kbd> + <kbd>A</kbd> | Windows Overview (ags) |
 | <kbd>Super</kbd> + <kbd>Q</kbd> | Close active / focused window |
 | <kbd>Super</kbd> + <kbd>Shift</kbd> + <kbd>Q</kbd> | Close window |
@@ -20,6 +21,7 @@
 | <kbd>CTRL</kbd> + <kbd>ALT</kbd> + <kbd>L</kbd> | Launch lock screen |
 | <kbd>Super</kbd> + <kbd>SHIFT</kbd> + <kbd>G</kbd> | Gamemode (all animations off) |
 | <kbd>Super</kbd> + <kbd>Alt</kbd> + <kbd>L</kbd> | Toggle Dwindle or Master Layout |
+| <kbd>Super</kbd> + <kbd>Z</kbd> | Zoom Desktop (pyprland) |
 | <kbd>Super</kbd> + <kbd>Shitf</kbd> + <kbd>B</kbd> | Toggle Blur |
 | <kbd>Super</kbd> + <kbd>B</kbd> | Toggle waybar (hide or unhide Not Kill) |
 | <kbd>Super</kbd> + <kbd>T</kbd> | Launch file manager (thunar) |
@@ -30,7 +32,7 @@
 | <kbd>Super</kbd> + <kbd>ALT</kbd> + <kbd>B</kbd> | Toggle Waybar Config Menu (rofi) |
 | <kbd>Super</kbd> + <kbd>ALT</kbd> + <kbd>V</kbd> | Clipboard Manager (rofi) |
 | <kbd>Super</kbd> + <kbd>ALT</kbd> + <kbd>E</kbd> | Emoticons Menu (rofi) |
-| <kbd>Super</kbd> + <kbd>ALT</kbd> + <kbd>M</kbd> | RofiBeats Menu (rofi) |
+| <kbd>Super</kbd> + <kbd>SHIFT</kbd> + <kbd>M</kbd> | RofiBeats - Online Music (rofi) |
 | <kbd>Super</kbd> + <kbd>SHIFT</kbd> + <kbd>O</kbd> | Oh my ZSH theme switcher (rofi) |
 | <kbd>Super</kbd> + <kbd>SHIFT</kbd> + <kbd>N</kbd> | Launch Notification Panel (swaync) |
 | <kbd>Super</kbd> + <kbd>PrntScr</kbd> | Screenshot (Monitor) |
@@ -39,8 +41,35 @@
 | <kbd>Super</kbd> + <kbd>CTRL</kbd> + <kbd>PrnScr</kbd> | Screenshot (timer 5secs) |
 | <kbd>Super</kbd> + <kbd>CTRL</kbd> + <kbd>Shift</kbd> + <kbd>PrnScr</kbd> | Screenshot (timer 10secs) |
 | <kbd>Alt</kbd> + <kbd>PrntScr</kbd> | Active Window Screenshot |
-
+| <kbd>Shift</kbd> + <kbd>ALT_L</kbd> | Switch Keyboard Layout |
 </div>
+
+
+<div align="center">
+
+| Keys | Action |
+| :--- | :--- |
+| <kbd>Super</kbd> + <kbd>Shift</kbd> + <kbd>←</kbd><kbd>→</kbd><kbd>↑</kbd><kbd>↓</kbd> | Resize Active Window |
+| <kbd>Super</kbd> + <kbd>CTRL</kbd> + <kbd>←</kbd><kbd>→</kbd><kbd>↑</kbd><kbd>↓</kbd> | Move Active Window |
+| <kbd>Super</kbd> + <kbd>←</kbd><kbd>→</kbd><kbd>↑</kbd><kbd>↓</kbd> | Change Focus Window |
+| <kbd>Super</kbd> + <kbd>Tab</kbd> | Workspace +1 |
+| <kbd>Super</kbd> + <kbd>Shift</kbd> + <kbd>Tab</kbd> | Workspace -1 |
+</div>
+
+
+<div align="center">
+
+| Keys | Action |
+| :--- | :--- |
+| <kbd>Super</kbd> + <kbd>[0-9]</kbd> | Change to workspace |
+| <kbd>Super</kbd> + <kbd>Shift</kbd> + <kbd>[0-9]</kbd> | Move focused window to a relative workspace + follow |
+| <kbd>Super</kbd> + <kbd>CTRL</kbd> + <kbd>[0-9]</kbd> | Move focused window to a relative workspace (silent) |
+| <kbd>Super</kbd> + <kbd>Shift</kbd> + <kbd>U</kbd> | Move to special workspace |
+| <kbd>Super</kbd> + <kbd>U</kbd> | toggle special workspace |
+</div>
+
+All multimedia keys, Brightness controls, Airplane mode, should work OOB
+`SUPER E` to view Additional Keybinds / View Hyprland Settings
 
 <div align="right">
   <br>
