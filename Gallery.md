@@ -1,4 +1,4 @@
-The Gallery
+## *<div align="center"><sub>The Gallery</sub></div>*
 
 <details>
 <summary>
@@ -72,6 +72,11 @@ The Gallery
 ### Crystal Clear
 <img align="center" width="100%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/gallery/waybar/Crystal Clear.png" />
 
+<div align="right">
+  <br>
+  <a href="#-The Gallery"><kbd> <br> Back to Top ⬆️ <br> </kbd></a>
+</div>
+
 </details>
 
 <details>
@@ -121,5 +126,10 @@ The Gallery
 
 ### SummitSplit
 <img align="center" width="100%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/gallery/waybar/SummitSplit.png" />
+
+<div align="right">
+  <br>
+  <a href="#-The Gallery"><kbd> <br> Back to Top ⬆️ <br> </kbd></a>
+</div>
 
 </details>
