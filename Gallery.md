@@ -129,7 +129,7 @@
 
 <div align="right">
   <br>
-  <a href="#-The Gallery"><kbd> <br> Back to Top ⬆️ <br> </kbd></a>
+  <a href="#The Gallery"><kbd> <br> Back to Top ⬆️ <br> </kbd></a>
 </div>
 
 </details>
