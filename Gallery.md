@@ -74,7 +74,7 @@
 
 <div align="right">
   <br>
-  <a href="##Gallery"><kbd> <br> Back to Top ⬆️ <br> </kbd></a>
+  <a href="https://github.com/JaKooLit/Hyprland-Dots/wiki/Gallery"><kbd> <br> Back to Top ⬆️ <br> </kbd></a>
 </div>
 
 </details>
@@ -129,7 +129,7 @@
 
 <div align="right">
   <br>
-  <a href="##Gallery"><kbd> <br> Back to Top ⬆️ <br> </kbd></a>
+  <a href="https://github.com/JaKooLit/Hyprland-Dots/wiki/Gallery"><kbd> <br> Back to Top ⬆️ <br> </kbd></a>
 </div>
 
 </details>
