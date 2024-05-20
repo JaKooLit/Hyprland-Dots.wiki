@@ -3,9 +3,9 @@ The Gallery
 <details>
 <summary>
 <h3 align="center">
-	<img src="https://github.com/JaKooLit/Telegram-Animated-Emojis/blob/main/Symbols/Growing Heart.webp" alt="Sparkles" width="38" height="38" />
+	<img src="https://github.com/JaKooLit/Telegram-Animated-Emojis/blob/main/Travel and Places/Rocket.webp" alt="Sparkles" width="38" height="38" />
 	Waybar Styles 
-	<img src="https://github.com/JaKooLit/Telegram-Animated-Emojis/blob/main/Symbols/Growing Heart.webp" alt="Sparkles" width="38" height="38" />
+	<img src="https://github.com/JaKooLit/Telegram-Animated-Emojis/blob/main/Travel and Places/Rocket.webp" alt="Sparkles" width="38" height="38" />
 </h3>
 </summary>
 - Plenty layouts to choose and plenty styles that you can mix and match
@@ -77,7 +77,7 @@ The Gallery
 <details>
 <summary>
 <h3 align="center">
-	<img src="https://github.com/JaKooLit/Telegram-Animated-Emojis/blob/main/Symbols/Cool Button.webpp" alt="Sparkles" width="38" height="38" />
+	<img src="https://github.com/JaKooLit/Telegram-Animated-Emojis/blob/main/Symbols/Cool Button.webp" alt="Sparkles" width="38" height="38" />
 	Waybar Styles 
 	<img src="https://github.com/JaKooLit/Telegram-Animated-Emojis/blob/main/Symbols/Cool Button.webp" alt="Sparkles" width="38" height="38" />
 </h3>
