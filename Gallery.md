@@ -83,7 +83,7 @@
 <summary>
 <h3 align="center">
 	<img src="https://github.com/JaKooLit/Telegram-Animated-Emojis/blob/main/Symbols/Cool Button.webp" alt="Sparkles" width="38" height="38" />
-	Waybar Styles 
+	Waybar Layouts / Styles 
 	<img src="https://github.com/JaKooLit/Telegram-Animated-Emojis/blob/main/Symbols/Cool Button.webp" alt="Sparkles" width="38" height="38" />
 </h3>
 </summary>
