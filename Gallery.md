@@ -1,4 +1,4 @@
-## *<div align="center"><sub>The Gallery</sub></div>*
+## *<div align="center"><sub>Gallery</sub></div>*
 
 <details>
 <summary>
@@ -74,7 +74,7 @@
 
 <div align="right">
   <br>
-  <a href="#-The Gallery"><kbd> <br> Back to Top ⬆️ <br> </kbd></a>
+  <a href="##Gallery"><kbd> <br> Back to Top ⬆️ <br> </kbd></a>
 </div>
 
 </details>
@@ -129,7 +129,7 @@
 
 <div align="right">
   <br>
-  <a href="#The Gallery"><kbd> <br> Back to Top ⬆️ <br> </kbd></a>
+  <a href="##Gallery"><kbd> <br> Back to Top ⬆️ <br> </kbd></a>
 </div>
 
 </details>
