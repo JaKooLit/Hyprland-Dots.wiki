@@ -5,6 +5,7 @@
 - by Default is now dwindle layout
 - some animation changes
 - waybar css (some) are tweaked
+- Rofi beats can now play shuffle local music. Thanks to @darkeddie
 
 #### v2.2.11
 - small tweak on WindowRules.conf
