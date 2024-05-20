@@ -1,4 +1,4 @@
-## *<div align="center"><sub>Gallery</sub></div>*
+# The Gallery
 
 <details>
 <summary>

@@ -1,4 +1,4 @@
-# $${\color{red}Welcome \space \color{lightblue}to \space \color{orange}Hyprland-Dots \space wiki!}$$
+# $${\color{red}Welcome \space \color{lightblue}to \space \color{orange}KooL Hyprland-Dots\space wiki!}$$
 
 ### 👉 This dots (released version) are being pulled by this Hyprland-Install Scripts
 
