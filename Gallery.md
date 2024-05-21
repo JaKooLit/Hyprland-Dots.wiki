@@ -2,7 +2,6 @@
 
 <details>
 <summary>
-	<img src="https://github.com/JaKooLit/Telegram-Animated-Emojis/blob/main/Travel and Places/Rocket.webp" alt="Sparkles" width="38" height="38" />
 	Waybar Styles 
 	<img src="https://github.com/JaKooLit/Telegram-Animated-Emojis/blob/main/Travel and Places/Rocket.webp" alt="Sparkles" width="38" height="38" />
 </summary>
@@ -81,7 +80,6 @@
 
 <details>
 <summary>
-	<img src="https://github.com/JaKooLit/Telegram-Animated-Emojis/blob/main/Symbols/Cool Button.webp" alt="Sparkles" width="38" height="38" />
 	Waybar Layouts / Styles 
 	<img src="https://github.com/JaKooLit/Telegram-Animated-Emojis/blob/main/Symbols/Cool Button.webp" alt="Sparkles" width="38" height="38" />
 </summary>
