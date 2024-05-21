@@ -23,5 +23,5 @@ gradient_color_8 = '#cdc9c3'
 - edit as well `~/.config/wallust/wallust.toml` . Under templates comment or delete the 2 cava lines
 
 ### 🎵 Rofi-Beats (v2.2.11)
-- New rofi-beats can play local music, however, I cant make it play randomly and continously all the music inside a certain directory and sub-directories
+-~~~New rofi-beats can play local music, however, I cant make it play randomly and continously all the music inside a certain directory and sub-directories~~~ fixed on v2.2.12
 
