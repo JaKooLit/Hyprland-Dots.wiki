@@ -98,6 +98,10 @@
 - This happens because when asked about your keyboard layout during copy / installation, you just answered y even detected layout is (unset) 
 - edit kb_layout in `~/.config/hypr/UserConfigs/UserSettings.conf` line 96 . Type in your proper kb_layout. i.e. us . Use command `localectl list-keymaps` . More info from here [`Arch Linux Wiki Keyboard Configuration`](https://wiki.archlinux.org/title/Linux_console/Keyboard_configuration)
 
+#### ⌨️ Keyboard layout switch.
+- pls see this PR [`Pull Request #292`](https://github.com/JaKooLit/Hyprland-Dots/pull/292)
+- a note from author ["If the layout in the waybar does not match the current keyboard layout, run: echo "us" > ~./.cache/kb_layout instead of "us", put the identifier of the current keyboard layout, for example "ru" or "en" or "ua", etc."]
+
 #### 🐢 delayed launching of hyprlock (screen lock) 
 - ~~the weather module on hyprlock gives about 3-5 seconds of delay.~~  fixed on Hyprland-Dots v2.2.11
 - configuration of hyprlock is in `~/.config/hypr/hyprlock.conf`
