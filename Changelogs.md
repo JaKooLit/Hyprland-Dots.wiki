@@ -8,6 +8,8 @@
 - Rofi beats can now play shuffle local music. Thanks to @darkeddie
 - Rofi configs tweaked / cleaned up
 - Change on the wallpaper menu, which can now detect the wallpapers inside wallpapers directory i.e. Dynamic Wallpapers. Animation changes to "any" swww mode instead of just slide
+- switching keyboard layout fixed. Thanks to @vailrahmatulin . Note, the keybind was changed as well. See new keybinds in ~/.config/hypr/UserConfigs/UserKeybinds.conf. Obviously this is only for multiple kb layout users
+
 
 #### v2.2.11
 - small tweak on WindowRules.conf
