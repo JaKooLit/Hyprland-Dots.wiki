@@ -2,12 +2,12 @@
 
 <details>
 <summary>
-<h3 align="center">
 	<img src="https://github.com/JaKooLit/Telegram-Animated-Emojis/blob/main/Travel and Places/Rocket.webp" alt="Sparkles" width="38" height="38" />
 	Waybar Styles 
 	<img src="https://github.com/JaKooLit/Telegram-Animated-Emojis/blob/main/Travel and Places/Rocket.webp" alt="Sparkles" width="38" height="38" />
-</h3>
 </summary>
+
+
 - Plenty layouts to choose and plenty styles that you can mix and match
 ## Styles
 - All shown using [TOP]Default layout
@@ -81,11 +81,9 @@
 
 <details>
 <summary>
-<h3 align="center">
 	<img src="https://github.com/JaKooLit/Telegram-Animated-Emojis/blob/main/Symbols/Cool Button.webp" alt="Sparkles" width="38" height="38" />
 	Waybar Layouts / Styles 
 	<img src="https://github.com/JaKooLit/Telegram-Animated-Emojis/blob/main/Symbols/Cool Button.webp" alt="Sparkles" width="38" height="38" />
-</h3>
 </summary>
 
 - All layouts shown with [Wallust]Chroma Tally style
