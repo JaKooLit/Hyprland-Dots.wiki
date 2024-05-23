@@ -11,7 +11,7 @@
 - switching keyboard layout fixed. Thanks to @vailrahmatulin . Note, the keybind was changed as well. See new keybinds in ~/.config/hypr/UserConfigs/UserKeybinds.conf. Obviously this is only for multiple kb layout users
 - default blur increased to 6 from 5
 - small tweak of AGS Overview. Thanks to @SherLock707 
-
+- added Rofi-Calc - Based on qalculate-gtk. Thanks to @JosephArmas
 
 #### v2.2.11
 - small tweak on WindowRules.conf
