@@ -5,6 +5,7 @@
 - Dwindle Layout is not default
 - some animation changes
 - Waybar configs and styles (some) are tweaked. Added New Config (TOP - Simple) and [Wallust-Bordered] Chroma Simple Style. Added workspace#rw on waybar module bank.
+- Introducing group waybar modules and added power-profiles-daemon. Nope that installation of power-profiles-daemon will be only offered to asus laptops. I cant add to all since it conflicts with TLP, CPU-Auto-frequency etc.
 - Rofi beats can now play shuffle local music. Thanks to @darkeddie
 - Rofi configs tweaked / cleaned up
 - Change on the wallpaper menu, which can now detect the wallpapers inside wallpapers directory i.e. Dynamic Wallpapers. Animation changes to "any" swww mode instead of just slide
@@ -12,6 +13,7 @@
 - default blur increased to 6 from 5
 - small tweak of AGS Overview. Thanks to @SherLock707 
 - added Rofi-Calc - Based on qalculate-gtk. Thanks to @JosephArmas
+- added fastfetch config. Note, Debian / Ubuntu users, you need to download and install from Fastfetch github page
 
 #### v2.2.11
 - small tweak on WindowRules.conf
