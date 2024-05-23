@@ -4,7 +4,7 @@
 - some updates on WindowRules.conf
 - Dwindle Layout is not default
 - some animation changes
-- Waybar configs and styles (some) are tweaked
+- Waybar configs and styles (some) are tweaked. Added New Config (TOP - Simple) and Wallust-Bordered Style. Added workspace#rw on waybar module bank.
 - Rofi beats can now play shuffle local music. Thanks to @darkeddie
 - Rofi configs tweaked / cleaned up
 - Change on the wallpaper menu, which can now detect the wallpapers inside wallpapers directory i.e. Dynamic Wallpapers. Animation changes to "any" swww mode instead of just slide
