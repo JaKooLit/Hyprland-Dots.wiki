@@ -14,6 +14,7 @@
 - small tweak of AGS Overview. Thanks to @SherLock707 
 - added Rofi-Calc - Based on qalculate-gtk. Thanks to @JosephArmas
 - added fastfetch config. Note, Debian / Ubuntu users, you need to download and install from Fastfetch github page
+- added a compact fastfetch config. Thanks to @JohnRTitor. Can invoke the compact config by `fastfetch --config ~/.config/fastfetch/config-compact.jsonc` or  can be `alias cfastfetch="fastfetch --config ~/.config/fastfetch/config-compact.jsonc"` on your ~/.bashrc or ~/.zshrc 
 
 #### v2.2.11
 - small tweak on WindowRules.conf
