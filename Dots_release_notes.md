@@ -40,9 +40,13 @@ Hello its me again, always poking around stuff and so...
 
 as per voting on Discord, I will keep the rainbow borders on by default. :)
 
+
+- Oh I almost forgot, I set a new GTK dark theme (again).. I found that Andromeda GTK theme looks better than brownish-greyish WhiteSur-Dark . Here is the [`LINK`](https://github.com/JaKooLit/GTK-themes-icons) to the new GTK theme
+
 ### UPGRADING / UPDATING DOTS
 - alot of times I have been asked about this. Please see this [`WIKI`](https://github.com/JaKooLit/Hyprland-Dots/wiki/Install_&_Update)
-- If you are using v2.2.11, you can ran the `upgrade.sh` . If you are using v2.2.10 and older, you need to download and rerun the Distro-Hyprland Install scripts again. This is because your dots will not work properly as there are changes especially from v2.2.11 where I moved the color-palette generation from pywal to wallust. Please see the release notes for v2.2.10
+- But the easiest is to re-download the Distro-Hyprland install scripts and re-ran. As this will cover everything..
+- If you are using v2.2.11, you can ran the `upgrade.sh` . and of course install the GTK-themes and icons above If you are using v2.2.10 and older, you need to download and rerun the Distro-Hyprland Install scripts again. This is because your dots will not work properly as there are changes especially from v2.2.11 where I moved the color-palette generation from pywal to wallust. Please see the release notes for v2.2.10
 
 #### Closing notes:
 - Well, just want to say thanks to all. For all the supports. For those who have tested and kept in touch on Discord. Kindly join my Discord for faster communication. 
@@ -62,7 +66,6 @@ Previous Kofi Supports (From 2024) but was not properly sent my thanks via relea
 - Artzi
 - Ger O'M
 - uci
-
 
 
 # v2.2.11-1 Hotfix
