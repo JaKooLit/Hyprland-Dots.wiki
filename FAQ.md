@@ -125,3 +125,4 @@
 
 #### Cant control brightness of monitor on laptop
 - This might work for you especially if you have nvidia [`LINK`](https://github.com/JaKooLit/Arch-Hyprland/issues/82#issuecomment-2129291707)
+or this might help ['Arch Wiki Backlight'](https://wiki.archlinux.org/title/Backlight)
