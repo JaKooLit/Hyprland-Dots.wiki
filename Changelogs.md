@@ -1,6 +1,6 @@
 ## CHANGES
 
-#### v2.2.12 (main branch) - pre-release stage
+#### v2.2.12 
 - some updates on WindowRules.conf
 - Dwindle Layout is now default layout
 - some animation changes
