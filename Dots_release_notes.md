@@ -36,16 +36,17 @@ Hello its me again, always poking around stuff and so...
 > [!NOTE]
 > Even fastfetch is included on the installation, I have not set to add on ~/.zshrc or ~/.bashrc
 
+- You maybe notice in your first boot of course new default waybar style and wallpaper. This will be like a trend I will start. New release new waybar style new wallpaper.. As usual, you can always change it using waybar style & configs menu :)
 
 ### UPGRADING / UPDATING DOTS
 - alot of times I have been asked about this. Please see this [`WIKI`](https://github.com/JaKooLit/Hyprland-Dots/wiki/Install_&_Update)
 - If you are using v2.2.11, you can ran the `upgrade.sh` . If you are using v2.2.10 and older, you need to download and rerun the Distro-Hyprland Install scripts again. This is because your dots will not work properly as there are changes especially from v2.2.11 where I moved the color-palette generation from pywal to wallust. Please see the release notes for v2.2.10
 
 #### Closing notes:
-- Well, just want to say thanks to all. For all the supports
+- Well, just want to say thanks to all. For all the supports. For those who have tested and kept in touch on Discord. Kindly join my Discord for faster communication. 
 
-#### Supports received via Buymecoffee and Kofi.com
-Thank you very much for the following
+#### Here are the beautiful people who express their love by buying me coffee via Buymecoffee and Kofi.com
+Thank you very much. Some I have to mask your name for privacy :)
 - @dfabianus
 - William stil****
 - Coco R***
