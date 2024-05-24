@@ -38,6 +38,8 @@ Hello its me again, always poking around stuff and so...
 
 - You maybe notice in your first boot of course new default waybar style and wallpaper. This will be like a trend I will start. New release new waybar style new wallpaper.. As usual, you can always change it using waybar style & configs menu :)
 
+as per voting on Discord, I will keep the rainbow borders on by default. :)
+
 ### UPGRADING / UPDATING DOTS
 - alot of times I have been asked about this. Please see this [`WIKI`](https://github.com/JaKooLit/Hyprland-Dots/wiki/Install_&_Update)
 - If you are using v2.2.11, you can ran the `upgrade.sh` . If you are using v2.2.10 and older, you need to download and rerun the Distro-Hyprland Install scripts again. This is because your dots will not work properly as there are changes especially from v2.2.11 where I moved the color-palette generation from pywal to wallust. Please see the release notes for v2.2.10
