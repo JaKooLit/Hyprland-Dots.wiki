@@ -1,6 +1,77 @@
 Created this for easy reference rather than clicking each releases
 
-## v2.2.11
+# v2.2.12
+Hello its me again, always poking around stuff and so... 
+- This release is not so much changes as it seems. Mostly are just some bug fixes, tweaking, etc etc..
+- I'd Like to thank @SherLock707 & @JohnRTitor who actively contributing to this project. 
+- I'd like to thank @darkeddie for fixing the Rofi-Beats to play local music and able to shuffle it. And of course for submitting all those beautiful screenshots of the waybar styles. Please check out on the Gallery [`LINK`](https://github.com/JaKooLit/Hyprland-Dots/wiki/Gallery)
+
+## so what changed?
+- Dwindle Layout is now default. Actually as per voting from the Discord, master config is 1 vote higher than dwindle. However, since release of v2.2.11, I start to use dwindle layout. And actually, its not bad... of course you can always change the default layout via `~/.config/hypr/UserConfigs/UserSettings.conf`. Of course the temporary layout of change layout via keybind `CTRL ALT L` is still there.
+
+- Waybar configs and styles (some) are tweaked. Added New Config (TOP - Simple) and [Wallust-Bordered] Chroma Simple Style. Added workspace#rw on waybar module bank.
+
+- Introducing group waybar modules and added power-profiles-daemon. Nope that installation of power-profiles-daemon will be ONLY offered to asus laptops. 
+> [!NOTE]
+> I cant add to all since it conflicts with TLP, CPU-Auto-frequency etc.
+
+- Rofi beats can now play shuffle local music. Thanks to @darkeddie
+
+- Change on the wallpaper menu, which can now detect the wallpapers inside wallpapers directory i.e. Dynamic Wallpapers. Animation changes to "any" swww mode instead of just slide
+
+- some updates on WindowRules.conf
+
+- some hyprland animation and settings changes. default blur increased to 6 from 5
+
+- Rofi configs tweaked / cleaned up
+
+- switching keyboard layout fixed. Thanks to @vailrahmatulin . Note, the keybind was changed as well. See new keybinds in ~/.config/hypr/UserConfigs/UserKeybinds.conf. Obviously this is only for multiple kb layout users
+
+- small tweak of AGS Overview. Goodbye xrandr :) Huge Thanks to @SherLock707 
+
+- added Rofi-Calc - Based on qalculate-gtk. Thanks to @JosephArmas. Note that I moved the keybinds and script to UserConfigs and UserScripts. 
+
+- added fastfetch config. Note, Debian / Ubuntu users, you need to download and install from Fastfetch github page
+- added a compact fastfetch config. Thanks to @JohnRTitor. Can invoke the compact config by `fastfetch --config ~/.config/fastfetch/config-compact.jsonc` or  can be `alias cfastfetch="fastfetch --config ~/.config/fastfetch/config-compact.jsonc"` on your ~/.bashrc or ~/.zshrc 
+> [!NOTE]
+> Even fastfetch is included on the installation, I have not set to add on ~/.zshrc or ~/.bashrc
+
+
+### UPGRADING / UPDATING DOTS
+- alot of times I have been asked about this. Please see this [`WIKI`](https://github.com/JaKooLit/Hyprland-Dots/wiki/Install_&_Update)
+- If you are using v2.2.11, you can ran the `upgrade.sh` . If you are using v2.2.10 and older, you need to download and rerun the Distro-Hyprland Install scripts again. This is because your dots will not work properly as there are changes especially from v2.2.11 where I moved the color-palette generation from pywal to wallust. Please see the release notes for v2.2.10
+
+#### Closing notes:
+- Well, just want to say thanks to all. For all the supports
+
+#### Supports received via Buymecoffee and Kofi.com
+Thank you very much for the following
+- @dfabianus
+- William stil****
+- Coco R***
+- Nathan Le****
+
+Previous Kofi Supports (From 2024) but was not properly sent my thanks via releases or videos
+- Leif Rasmu****
+- Paul@UnitedKingdom
+- @rapaz2044
+- Bobblkabb
+- Artzi
+- Ger O'M
+- uci
+
+
+
+# v2.2.11-1 Hotfix
+This is just basically a small hotfix and quick fix
+
+Adjusted some wallust colors for some waybar styles and swaync
+wallust backends switched to kmeans. It looks alot better
+added in the Keyhints for AGS Overview (Desktop Overview)
+startup for swww is fixed..
+
+
+# v2.2.11
 So after a week of poking around new things, I now present to you v2.2.11 :)
 
 ## Breaking Changes

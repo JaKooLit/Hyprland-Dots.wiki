@@ -2,7 +2,7 @@
 
 #### v2.2.12 (main branch) - pre-release stage
 - some updates on WindowRules.conf
-- Dwindle Layout is not default
+- Dwindle Layout is now default layout
 - some animation changes
 - Waybar configs and styles (some) are tweaked. Added New Config (TOP - Simple) and [Wallust-Bordered] Chroma Simple Style. Added workspace#rw on waybar module bank.
 - Introducing group waybar modules and added power-profiles-daemon. Nope that installation of power-profiles-daemon will be only offered to asus laptops. I cant add to all since it conflicts with TLP, CPU-Auto-frequency etc.
