@@ -2,6 +2,7 @@
 
 #### v2.2.13 (development)
 - some updates on WindowRules.conf
+- updated media keybinds so will still work even lockscreen is enabled
 
 #### v2.2.12 
 - some updates on WindowRules.conf
