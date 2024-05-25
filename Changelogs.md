@@ -1,5 +1,8 @@
 ## CHANGES
 
+#### v2.2.13 (development)
+- some updates on WindowRules.conf
+
 #### v2.2.12 
 - some updates on WindowRules.conf
 - Dwindle Layout is now default layout
