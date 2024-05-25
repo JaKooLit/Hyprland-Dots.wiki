@@ -79,7 +79,7 @@ ln -sf "$HOME/.config/waybar/style/<any waybar style of choice>" "$HOME/.config/
 git clone --depth=1 -b development https://github.com/JaKooLit/Hyprland-Dots.git ~/Hyprland-Dots-development
 cd Hyprland-Dots-development
 chmod +× copy.sh
-./.copy.sh
+./copy.sh
 ```
 
 - The development branch is use for PR, new features, etc, to test before pushing to main branch
