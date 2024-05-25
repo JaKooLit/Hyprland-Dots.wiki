@@ -24,12 +24,14 @@ clone this repo by using git. Change directory, make executable and run the scri
 git clone --depth=1 https://github.com/JaKooLit/Hyprland-Dots.git
 cd Hyprland-Dots
 ```
-to copy from upstream (possible bugs)
+
+After cloning and CD into Hyprland-Dots
+to copy from upstream (pre-release)
 ```bash
 chmod +x copy.sh
 ./copy.sh
 ```
-to copy from releases (more "stable")
+to copy from releases (stable)
 ```bash
 chmod +x release.sh
 ./release.sh
@@ -60,13 +62,8 @@ ln -sf "$HOME/.config/waybar/style/<any waybar style of choice>" "$HOME/.config/
 ```
 - NOTE: for the above commands, you should navigate in waybar configs & styles directories and choose layout and styles of choice. YOu can symlink any of the configs and styles of choice.
 
-- after that initialize pywal with
-```wal -i path/wallpaper```
-
-- then run this 
-```bash
-ln -sf "$HOME/.cache/wal/colors-rofi-dark.rasi" "$HOME/.config/rofi/pywal-color/pywal-theme.rasi"
-```
+- after that initialize wallust with
+```wallust run path/wallpaper```
 
 #### 💔 Updating dots
 >[!NOTE]
@@ -74,3 +71,15 @@ ln -sf "$HOME/.cache/wal/colors-rofi-dark.rasi" "$HOME/.config/rofi/pywal-color/
 
 - at the moment, to update dots is to ran the automatic copy of dots (see above)
 - after copy, log-out/log-in and then restore some settings from the created -backup folders in ~/.config/ . Previous ~/Pictures/wallpapers are also being backed up with file wallpapers-backup
+
+
+### Development Branch
+- If you want to see the what is upcoming or participate in enhancing the dots
+```bash
+git clone --depth=1 -b development https://github.com/JaKooLit/Hyprland-Dots.git ~/Hyprland-Dots-development
+cd Hyprland-Dots-development
+chmod +× copy.sh
+./.copy.sh
+```
+
+- The development branch is use for PR, new features, etc, to test before pushing to main branch
