@@ -3,6 +3,7 @@
 #### v2.2.13 (development)
 - some updates on WindowRules.conf
 - updated media keybinds so will still work even lockscreen is enabled
+- Change backup behaviour of copy.sh to prevent creating multiple backups for wallpapers directory. Will create only 1 backup
 
 #### v2.2.12 
 - some updates on WindowRules.conf
