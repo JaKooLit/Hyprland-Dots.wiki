@@ -107,9 +107,6 @@
       ```
     - look for `K10temp` for AMD CPU and `coretemp` for Intel CPU's
   
-  - Weather.sh (Default weather app in waybar) edit ``~/.config/hypr/UserScripts/Weather.sh` to add your city. Make sure a major city in your Area. Delete rbn folder in ~/.cache and refresh waybar by either pressing SUPER SHIFT W or choose waybar layout SUPER ALT W. If wanted to use Weather.py for weather, edit weather module located in  ~/.config/waybar/modules
-  - Starting from v2.2.10, the python based Weather script (`~/.config/hypr/UserScripts/Weather.py`) needs some tinkering on changing desired city. Explanation on how to add location is on the script
-
   - NOTE!!! some waybars layouts have a separate modules baked into their respective configs (ie Peony, Chrysanthemum, Camelia, etc) and does not get all modules from main waybar modules file. Edit each configs accordingly to your liking (~/.config/waybar/configs)
 
   - plenty waybar hyprland/workspaces to choose from. Circle, Roman Number, pacman, and workspace number and icons. Just assign accordingly on waybar configs. Check `~/.config/waybar/modules` for their modules names
@@ -123,6 +120,14 @@
 
   > [!NOTE]
   > DO NOT edit directly the files `~/.config/waybar/config` and `~/.config/waybar/style.css` These two files are only symlinks to files in `~/.config/waybar/configs/` and `~/.config/waybar/styles/`
+
+
+#### 🏖️ Weather app related for Waybar and Hyprlock
+- By default, Weather.sh is in use for weather module in waybar and so as data for Hyprland.
+- To change between Weather.sh and Weather.py, edit `~/.config/waybar/modules` locate `custom/weather` about line 640. Remove // on `//"exec": "~/.config/hypr/UserScripts/Weather.py",` and put // on line `"exec": "~/.config/hypr/UserScripts/Weather.sh",` . SUPER ALT R to refresh waybar
+- Weather.sh (Default weather app in waybar) edit `~/.config/hypr/UserScripts/Weather.sh` to add your city. Make sure a major city in your Area. Delete rbn folder in ~/.cache and refresh waybar by either pressing SUPER SHIFT W or choose waybar layout SUPER ALT W. If wanted to use Weather.py for weather, edit weather module located in  ~/.config/waybar/modules
+- Starting from v2.2.10, the python based Weather script (`~/.config/hypr/UserScripts/Weather.py`) needs some tinkering on changing desired city. Explanation on how to add location is on the script
+
 
 #### 🎗️ Hyprland configurations
   - *Hyprland* configuration files are in `~/.config/hypr/UserConfigs` with some settings `~/.config/hypr/configs` in  Can view using SUPER E (by default, will be opened with nano. You can edit default editor by editing `~/.config/hypr/scripts/QuickEdit.sh`

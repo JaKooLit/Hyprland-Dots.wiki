@@ -107,9 +107,6 @@
 - configuration of hyprlock is in `~/.config/hypr/hyprlock.conf`
 [`hyprlock link`](https://wiki.hyprland.org/Hypr-Ecosystem/hyprlock/)
 
-#### Wrong weather info on waybar & hyprlock (screen lock)
-- Weather on hyprlock and waybar is based on your settings in `~/.config/hypr/UserScripts/Weather.sh` & `~/.config/hypr/UserScripts/Weather.py` Edit these two scripts for your location. You can only use either but not both.
-- For waybar weather settings, see [`here`](https://github.com/JaKooLit/Hyprland-Dots/wiki/TIPS#%EF%B8%8F-waybar-customizations)
 
 #### Rofi not getting auto focus, or some weird things going on with rofi 
 - Make sure you installed the ROFI-WAYLAND. Rofi will work but you will have some small issues
