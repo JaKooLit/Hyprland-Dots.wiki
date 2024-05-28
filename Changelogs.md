@@ -7,6 +7,8 @@
 - remove WLR_NO_HARDWARE_CURSORS for nvidia (deprecated) - See [`NVIDIA`](https://wiki.hyprland.org/Nvidia/)
 - added cursor section on Hyprland Settings `~/.config/hypr/UserConfigs/UserSettings.conf`
 - added hyprcursor support through cursor section above
+> [!NOTE]
+> cursor and hyprcursor only for Hyprland v0.41.0 and newer
 
 #### v2.2.12 
 - some updates on WindowRules.conf
