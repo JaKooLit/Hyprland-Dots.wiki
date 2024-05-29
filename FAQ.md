@@ -4,7 +4,7 @@
 - Disable auto-login and logout
 - Choose Hyprland on either GDM or SDDM as soon below. If you dont have Hyprland in the option, Hyprland may not be instaled properly. Rerun the install script `./install.sh`
 <p align="center">
-    <img align="center" width="49%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/FAQ/Login-GDM.png" /> <img align="center" width="49%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/FAQ/Login-SDDM.png" />
+    <img align="center" width="49%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/FAQ/Login-GDM.png" /> <img align="center" width="49%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/FAQ/Login-SDDM2.png" />
 </p> 
 
 #### 🖥️ Will it work on a VM, VMware, Virtualbox or any virtualization?
