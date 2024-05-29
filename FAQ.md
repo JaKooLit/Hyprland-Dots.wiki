@@ -1,9 +1,11 @@
-## ❓ Some FAQ on Ja's Hyprland-Dots
+## ❓ Some FAQ on KooL Hyprland-Dots
 
-
-> [!NOTE]
-> All links will be based from v2.2.3 (ls ~/.config/hypr to check which Hyprland-Dots you currently have)
-> If you have less than v2.2.3, please upgrade to v2.2.3 atleast
+#### After installing on Gnome or Plasma, after reboot, it boots in Gnome or Plasma
+- Disable auto-login and logout
+- Choose Hyprland on either GDM or SDDM as soon below. If you dont have Hyprland in the option, Hyprland may not be instaled properly. Rerun the install script `./install.sh`
+<p align="center">
+    <img align="center" width="49%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/FAQ/Login-GDM.png" /> <img align="center" width="49%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/FAQ/Login-SDDM" />
+</p> 
 
 #### 🖥️ Will it work on a VM, VMware, Virtualbox or any virtualization?
 - Most probably. Just ensure 3D acceleration is enabled. However, do take note that Hyprland performance on a VM is crap
@@ -18,31 +20,6 @@
 - However, do note that automatic wallpaper change still in effect by default. See below for disabling the automatic wallpaper change
 - Dark & Light wallpapers are placed in `~/Pictures/wallpapers/Dynamic-Wallpapers/`
 - If you want to change and make it permanent, edit `~.config/hypr/UserConfigs/Startup_Apps.conf`
- 
-
-#### ♨️ Themes are broken when changing dark light or NO THEMES after installing even opted to install GTK Themes
-- Ensure you have Tokyo Night Dark and Light themes installed. Check contents of ~.themes and ~.icons . If no contents, you can download from here [`GTK Themes & Icons Link`](https://github.com/JaKooLit/GTK-themes-icons)
-- Press the dark light button on waybar "" to switch between dark or light and gtk theme to take effect. Or use nwg-look utility to adjust GTK settings.
-- If you opt for GTK themes, Bibata cursor was also downloaded in your system.
-- You can also install your own dark and light themes and icons. Just ensure to rename the themes icons  with -Dark or -Light as this is the reference keyword that script is looking for if you want to utilize the dark / light transition script.
-
-#### ♨️ Adjusting fonts sizes and font scaling including waybar fonts and kitty (terminal)
-- nwg-look is a very good app. Use it to adjust your own preference. 
-- for qt-apps, use qt5ct and/or qt6ct and kvantum
-- HiDPI users, I suggest you do the following to have a better appearance.
-- > adjust scaling according to your taste by editing `~/.config/hypr/UserConfigs/Monitors.conf`
-- > adjust font size using nwg-look (GTK Settings)
-- > You can tweak the fonts scaling in Font tab in nwg-look
-- > Lastly, if desired, adjust waybar fonts sizes in `~/.config/waybar/styles/` . NOT the styles.css since that is only a symlink to the styles in waybar styles folder 
-- to adjust Kitty fonts, edit `~/.config/kitty/kitty.conf`. Utilizing wallust to change your kitty background, kindly change the settings in `~/.config/wallust/templates/kitty.con`
-
-#### ♨️ Keyboard shortcuts or customized Keybinds are broken! 
-- copy over your previous Keybinds.conf from the hypr-backups in `~/.config/hypr/Userconfigs` 
-
-#### ♨️ Wallust color changed on tty or kitty
-- starting Hyprland-Dots v2.2.11, the tty and kitty wallust color change are disabled by default. 
-- by running wallust run /path/wallpaper, it will change the tty immediately. To make it permanent, edit `~/.config/wallust/wallust.toml` . This will overwrite kitty.conf so change the settings or put your kitty configs, along with color palette in `~/.config/wallust/templates/kitty.conf`
-- to change tty colors after wallpaper change, edit the `~/.config/hypr/UserScripts/WallpaperSelect.sh` remove the -s in `wallust run "$wallpaper_path" -s &`  
 
 #### ♨️ Automatic wallpaper change 
 - By default, it is changing wallpaper every 30 mins. If you dont want that, you can edit `~.config/hypr/UserConfigs/Startup_Apps.conf`  with your favorite text editor or SUPER E , choose view Execs.conf . comment by adding # on exec-once = $SwwwRandom $WallpaperPath # random wallpaper switcher every 30 minutes. Reboot to take effect as logout does not work since the initial part of script (timer) is already loaded in system's memory
@@ -68,6 +45,33 @@
 
 #### ♨️ Dont like nano or kitty for Quick Editor or `Super E`? (quick editor)
 - edit ~/.config/hypr/UserScripts/QuickEdit.sh
+
+#### ♨️ Themes are broken when changing dark light or NO THEMES after installing even opted to install GTK Themes
+- Check contents of ~.themes and ~.icons . If no contents, you can download from here [`GTK Themes & Icons Link`](https://github.com/JaKooLit/GTK-themes-icons)
+- Press the dark light button on waybar "" to switch between dark or light and gtk theme to take effect. Or use nwg-look utility to adjust GTK settings.
+- If you opt for GTK themes, Bibata cursor was also downloaded in your system.
+- You can also install your own dark and light themes and icons. Just ensure to rename the themes icons  with -Dark or -Light as this is the reference keyword that script is looking for if you want to utilize the dark / light transition script.
+
+#### ♨️ Adjusting fonts sizes and font scaling including waybar fonts and kitty (terminal)
+- nwg-look is a very good app. Use it to adjust your own preference. 
+- for qt-apps, use qt5ct and/or qt6ct and kvantum
+- HiDPI users, I suggest you do the following to have a better appearance.
+- > adjust scaling according to your taste by editing `~/.config/hypr/UserConfigs/Monitors.conf`
+- > adjust font size using nwg-look (GTK Settings)
+- > You can tweak the fonts scaling in Font tab in nwg-look
+- > Lastly, if desired, adjust waybar fonts sizes in `~/.config/waybar/styles/` . NOT the styles.css since that is only a symlink to the styles in waybar styles folder 
+- to adjust Kitty fonts, edit `~/.config/kitty/kitty.conf`. Utilizing wallust to change your kitty background, kindly change the settings in `~/.config/wallust/templates/kitty.con`
+
+#### ♨️ Keyboard shortcuts or customized Keybinds are broken! 
+- copy over your previous Keybinds.conf from the hypr-backups in `~/.config/hypr/Userconfigs` 
+
+#### ♨️ Wallust color changed on tty or kitty
+- starting Hyprland-Dots v2.2.11, the tty and kitty wallust color change are disabled by default. 
+- by running wallust run /path/wallpaper, it will change the tty immediately. To make it permanent, edit `~/.config/wallust/wallust.toml` . This will overwrite kitty.conf so change the settings or put your kitty configs, along with color palette in `~/.config/wallust/templates/kitty.conf`
+- to change tty colors after wallpaper change, edit the `~/.config/hypr/UserScripts/WallpaperSelect.sh` remove the -s in `wallust run "$wallpaper_path" -s &`  
+
+#### Some packages are opening on a specific workspaces
+- By default, some apps like discord, start and open on workspace 7. etc. You can change this behaviour by editing `~/.config/hypr/UserConfigs/WindowRules.conf` You will find a lines with `# windowrule v2 move to workspace` and `# windowrule v2 move to workspace (silent)` . Edit as per your preference
 
 #### 🔔 swaync no backlight
 - you maybe dont have intel_backlight . Check [`HERE`](https://github.com/JaKooLit/Hyprland-Dots/issues/118)
@@ -123,5 +127,3 @@
 - This might work for you especially if you have nvidia [`LINK`](https://github.com/JaKooLit/Arch-Hyprland/issues/82#issuecomment-2129291707)
 or this might help ['Arch Wiki Backlight'](https://wiki.archlinux.org/title/Backlight)
 
-#### Some packages are opening on a specific workspaces
-- By default, some apps like discord, start and open on workspace 7. etc. You can change this behaviour by editing `~/.config/hypr/UserConfigs/WindowRules.conf` You will find a lines with `# windowrule v2 move to workspace` and `# windowrule v2 move to workspace (silent)` . Edit as per your preference
