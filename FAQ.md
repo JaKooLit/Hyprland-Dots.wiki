@@ -1,8 +1,8 @@
 ## ❓ Some FAQ on KooL Hyprland-Dots
 
-#### After installing on Gnome or Plasma, after reboot, it boots in Gnome or Plasma
+#### After installing on Gnome or Plasma, after reboot, it boots into Gnome or Plasma
 - Disable auto-login and logout
-- Choose Hyprland on either GDM or SDDM as soon below. If you dont have Hyprland in the option, Hyprland may not be instaled properly. Rerun the install script `./install.sh`
+- Choose Hyprland on either GDM or SDDM as shown below. If you dont have Hyprland in the option, Hyprland may not be instaled properly. Rerun the install script `./install.sh` from the Distro-Hyprland install script you used to install Kool's Dots
 <p align="center">
     <img align="center" width="49%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/FAQ/Login-GDM.png" /> <img align="center" width="49%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/FAQ/Login-SDDM2.png" />
 </p> 
