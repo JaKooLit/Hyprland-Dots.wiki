@@ -119,7 +119,9 @@
 - This was disabled a few days ago. (19 May 2024). This was because some users, after they used the Distro-Hyprland scripts with other DE (gnome-wayland or plasma-wayland), if they choose to login into gnome-wayland for example, Hyprland is starting. 
 - to avoid this, I disabled it. You can re-enable again by editing `~/.zprofile` . Remove all the # on the first lines
 
-
 #### Cant control brightness of monitor on laptop
 - This might work for you especially if you have nvidia [`LINK`](https://github.com/JaKooLit/Arch-Hyprland/issues/82#issuecomment-2129291707)
 or this might help ['Arch Wiki Backlight'](https://wiki.archlinux.org/title/Backlight)
+
+#### Some packages are opening on a specific workspaces
+- By default, some apps like discord, start and open on workspace 7. etc. You can change this behaviour by editing `~/.config/hypr/UserConfigs/WindowRules.conf` You will find a lines with `# windowrule v2 move to workspace` and `# windowrule v2 move to workspace (silent)` . Edit as per your preference
