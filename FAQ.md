@@ -35,7 +35,8 @@
 - You can also edit `~/.config/hypr/UserConfigs/UserSettings.conf` and delete `animation = borderangle...`
 
 #### ♨️ colorful borders and just one simple border colors?
-- edit `~/.config/hypr/UserConfigs/UserSettings.conf` . Note that by default is sourcing colors from wallust. around line 8 delete or put # on `source = $HOME/.config/hypr/wallust/wallust-hyprland.conf`
+- edit `~/.config/hypr/UserConfigs/UserSettings.conf` . on line `col.active_border = $color0 $color2 $color9 $color12 $color15 90deg` Put any color you want .
+- Note that by default is sourcing colors from wallust. If you dont want the wallust color, around line 8 delete or put # on `source = $HOME/.config/hypr/wallust/wallust-hyprland.conf` . 
 - all the one with $color0-15 are from wallust-colors. Set colors how ever you want. [`Hyprland WIKI`](https://wiki.hyprland.org/Configuring/Variables)
 
 #### ♨️ Don't like pokemon-colorscripts?
