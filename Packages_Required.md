@@ -11,7 +11,7 @@
 - **Lock Screen** --- hyprlock
 - **gtk-settings** --- nwg-look
 - **qt-apps theming** --- qt5ct & kvantum
-- **Color Pallete Generator** --- pywal (from v2.2.11 - Wallust)
+- **Color Pallete Generator** --- wallust (make sure v3 or dev . old version wont work)
 - **Polkit** --- polkit-gnome or polkit-kde. (but preferred polkit-gnome as kde pull lots of plasma stuff)
 - **Logout/Powermenu** --- wlogout
 
@@ -20,7 +20,6 @@
 - playerctl
 - pavucontrol
 - hypridle
-- wlsunset
 
 ## Additional packages / apps 
 - pyprland (Plugins)
@@ -29,7 +28,7 @@
 ### Optional
 - **File Manager** - Thunar
 - **Shell** --- zsh + oh-my-zsh
-- **Theme** --- Tokyo-Night GTK Themes and icons + Bibata Modern Cursor
+- **Theme** --- GTK Themes and icons + Bibata Modern Cursor
 - **Bluetooth** --- Bluez, blueman
 - **misc** --- pokemon-colorscripts
 
@@ -42,6 +41,8 @@
 - [Fedora-Linux](https://github.com/JaKooLit/Fedora-Hyprland)
 
 - [Debian/Ubuntu-Linux](https://github.com/JaKooLit/Debian-Hyprland)
+
+- [Ubuntu 24.04 LTS Linux](https://github.com/JaKooLit/Debian-Hyprland/tree/Ubuntu-24.04-LTS)
 
 - [Arch-Linux](https://github.com/JaKooLit/Arch-Hyprland)
 
