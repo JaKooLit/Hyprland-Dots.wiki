@@ -9,6 +9,7 @@
 - added hyprcursor support through cursor section above
 > [!NOTE]
 > cursor and hyprcursor only for Hyprland v0.41.0 and newer
+- added GDK_scale on ENVariables.conf (disabled by default. Useful for those who use monitor-scaling)
 
 #### v2.2.12 
 - some updates on WindowRules.conf
