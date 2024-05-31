@@ -2,7 +2,7 @@
 
 #### v2.2.13 (development)
 - some updates on WindowRules.conf
-- updated media keybinds so will still work even lockscreen is enabled
+- updated media keybinds so will still work even lockscreen is active
 - Change backup behaviour of copy.sh to prevent creating multiple backups for wallpapers directory. Will create only 1 backup
 - remove WLR_NO_HARDWARE_CURSORS for nvidia (deprecated) - See [`NVIDIA`](https://wiki.hyprland.org/Nvidia/)
 - added cursor section on Hyprland Settings `~/.config/hypr/UserConfigs/UserSettings.conf`
@@ -10,6 +10,8 @@
 > [!NOTE]
 > cursor and hyprcursor only for Hyprland v0.41.0 and newer
 - added GDK_scale on ENVariables.conf (disabled by default. Useful for those who use monitor-scaling)
+- added waybar style - Wallust Box style
+- corrected waybar module hyprland/workspaces#rw to not show special
 
 #### v2.2.12 
 - some updates on WindowRules.conf
