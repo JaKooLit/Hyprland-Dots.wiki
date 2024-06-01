@@ -1,4 +1,5 @@
-#### 🌐 Released version of this Hyprland-Dots are being pulled by these Hyprland-Install Scripts
+> [!TIP]
+> 🌐 Released version of this Hyprland-Dots are being pulled by these Hyprland-Install Scripts
 
 - [Fedora-Linux](https://github.com/JaKooLit/Fedora-Hyprland)
 
@@ -14,11 +15,15 @@
 > Ubuntu 24.04 LTS Project
 - Just a small note regarding Ubuntu 24.04 - Hyprland project. This may not be updated as often as the Debian-Hyprland because history, LTS released version wont get much update on Hyprland depencies.
 
-
-#### 🔁 It is highly recommend, that in order to update to newer dot files (Hyprland-Dots), re-download and re-run the <distro>-Hyprland scripts above.
+### 🔁 It is highly recommend, that in order to update to newer dot files (Hyprland-Dots), re-download and re-run the <distro>-Hyprland scripts above.
 - This is because to ensure that apps / packages are properly installed. You will get the latest released version of the dotfiles.
 
-#### 🔔 Automatic copy of configurations
+
+> [!TIP]
+> 🔣 Hyprland-Dots Related
+> Below are for copying, and upgrading of KooL's dotfiles / configurations
+
+## 🔔 Automatic copy of dotfiles / configurations
 clone this repo by using git. Change directory, make executable and run the script
 ```bash
 git clone --depth=1 https://github.com/JaKooLit/Hyprland-Dots.git
@@ -65,7 +70,7 @@ ln -sf "$HOME/.config/waybar/style/<any waybar style of choice>" "$HOME/.config/
 - after that initialize wallust with
 ```wallust run path/wallpaper```
 
-#### 💔 Updating dots
+### 💔 Updating dots
 >[!NOTE]
 > Be sure to check the created the backup folders in ~/Pictures and ~/.config and delete as required. Hyprland-Dots v2.2 creates a backup whenever you ran either copy.sh or release.sh or even the distro-Hyprland install scripts 
 
