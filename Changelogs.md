@@ -12,6 +12,7 @@
 - added GDK_scale on ENVariables.conf (disabled by default. Useful for those who use monitor-scaling)
 - added waybar style - Wallust Box style
 - corrected waybar module hyprland/workspaces#rw to not show special
+- copy.sh; wallpaper wont be backup anymore but rather just overwrite existing wallpapers
 
 #### v2.2.12 
 - some updates on WindowRules.conf
