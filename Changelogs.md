@@ -13,6 +13,7 @@
 - added waybar style - Wallust Box style
 - corrected waybar module hyprland/workspaces#rw to not show special
 - copy.sh; wallpaper wont be backup anymore but rather just overwrite existing wallpapers
+- added error sound if screenshot is not saved
 
 #### v2.2.12 
 - some updates on WindowRules.conf

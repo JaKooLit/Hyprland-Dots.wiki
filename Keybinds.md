@@ -83,6 +83,7 @@ Workspaces, Window related
 | <kbd>Super</kbd> + <kbd>Shift</kbd> + <kbd>←</kbd><kbd>→</kbd><kbd>↑</kbd><kbd>↓</kbd> | Resize Active Window |
 | <kbd>Super</kbd> + <kbd>CTRL</kbd> + <kbd>←</kbd><kbd>→</kbd><kbd>↑</kbd><kbd>↓</kbd> | Move Active Window |
 | <kbd>Super</kbd> + <kbd>←</kbd><kbd>→</kbd><kbd>↑</kbd><kbd>↓</kbd> | Change Focus Window |
+| <kbd>Alt</kbd> + <kbd>tab</kbd> | Change Focus Window |
 | <kbd>Super</kbd> + <kbd>Tab</kbd> | Workspace +1 |
 | <kbd>Super</kbd> + <kbd>Shift</kbd> + <kbd>Tab</kbd> | Workspace -1 |
 | <kbd>Super</kbd> + <kbd>[0-9]</kbd> | Change to workspace |
@@ -93,8 +94,8 @@ Workspaces, Window related
 </div>
 
 
-All multimedia keys, Brightness controls, Airplane mode, should work OOB
-`SUPER E` to view Additional Keybinds / View Hyprland Settings
+- All multimedia keys, Brightness controls, Airplane mode, should work OOB
+- `SUPER E` to view Additional Keybinds / View Hyprland Settings
 
 <div align="right">
   <br>
