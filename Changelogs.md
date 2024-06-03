@@ -1,6 +1,6 @@
 ## CHANGES
 
-#### v2.2.13 (development)
+#### v2.2.13 (main - unreleased)
 - some updates on WindowRules.conf
 - updated media keybinds so will still work even lockscreen is active
 - Change backup behaviour of copy.sh to prevent creating multiple backups for wallpapers directory. Will create only 1 backup
@@ -14,6 +14,10 @@
 - corrected waybar module hyprland/workspaces#rw to not show special
 - copy.sh; wallpaper wont be backup anymore but rather just overwrite existing wallpapers
 - added error sound if screenshot is not saved
+- Added wallpaper effects. Inspired from ML4W - Super Shift W keybind. Below are some samples
+<p align="center">
+    <img align="center" width="49%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Changelogs-Screenshots/v2.2.13/Effects.png" /> <img align="center" width="49%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Changelogs-Screenshots/v2.2.13/Effects1.png" />   
+    <img align="center" width="49%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Changelogs-Screenshots/v2.2.13/Effects2.png" /> <img align="center" width="49%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Changelogs-Screenshots/v2.2.13/Effects3.png" />
 
 #### v2.2.12 
 - some updates on WindowRules.conf
