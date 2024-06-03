@@ -4,7 +4,7 @@
 - some updates on WindowRules.conf
 - updated media keybinds so will still work even lockscreen is active
 - Change backup behaviour of copy.sh to prevent creating multiple backups for wallpapers directory. Will create only 1 backup
-- remove WLR_NO_HARDWARE_CURSORS for nvidia (deprecated) - See [`NVIDIA`](https://wiki.hyprland.org/Nvidia/)
+- remove WLR_NO_HARDWARE_CURSORS for nvidia (deprecated) - See [`NVIDIA`](https://wiki.hyprland.org/Nvidia/) - option still there and will activate if VM detected.
 - added cursor section on Hyprland Settings `~/.config/hypr/UserConfigs/UserSettings.conf`
 - added hyprcursor support through cursor section above
 > [!NOTE]
