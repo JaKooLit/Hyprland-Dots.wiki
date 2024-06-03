@@ -1,5 +1,43 @@
 Created this for easy reference rather than clicking each releases
 
+# v2.2.13
+And so the tweaking never ends :)
+
+- On this release, its mostly tweaking with a great addition called Wallpaper Effects which I will mention at the end.
+
+#### Here are the changelogs
+- some updates on WindowRules.conf
+- updated media keybinds so will still work even lockscreen is active
+- Change backup behaviour of copy.sh to prevent creating multiple backups for wallpapers. Right now will just overwrite ~/Pictures/wallpapers. Huge thanks to @Ddubs for this heads up.
+- remove WLR_NO_HARDWARE_CURSORS for nvidia (deprecated) - See [`NVIDIA`](https://wiki.hyprland.org/Nvidia/) - option still there and will activate if VM detected.
+- added cursor section on Hyprland Settings `~/.config/hypr/UserConfigs/UserSettings.conf`
+- added hyprcursor support through cursor section above
+> [!NOTE]
+> cursor and hyprcursor only for Hyprland v0.41.0 and newer
+- added GDK_scale on ENVariables.conf (disabled by default. Useful for those who use monitor-scaling)
+- added waybar style - Wallust Box style
+- corrected waybar module hyprland/workspaces#rw to not show special
+- copy.sh; wallpaper wont be backup anymore but rather just overwrite existing wallpapers
+- added error sound if screenshot is not saved
+- Added wallpaper effects. Inspired from ML4W - Super Shift W keybind. Below are some samples.
+- More wallpaper effects contributed. Thanks to @S4NKALP
+
+#### So wallpaper effects 👀
+- Inspiration comes from Stephan Raabe (ML4W) on his recent hyprland video release. So quickly peak into his dots, have gone through on Imagemagick command line tools, and implemented it
+- Oh and the initial wallpaper was one of the effects :) (Edge Detect) 
+- To launch the wallpaper effects options (SUPER Shift W)
+
+##### Closing Thoughts
+- As always, I would like to thank all those who have tested and contributed.
+- Take care always. Love from 🇰🇷 & 🇵🇭 :)
+
+#### Here are the beautiful people who express their love by buying me coffee via Buymecoffee and Kofi.com,Github sponsorship and Youtube
+Thank you very much. 
+- @gallodelfierro
+- @gwicho38
+- @gustavosicardi8855
+
+
 # v2.2.12
 Hello its me again, always poking around stuff and so... 
 - This release is not so much changes as it seems. Mostly are just some bug fixes, tweaking, etc etc..

@@ -62,6 +62,7 @@ Wallpaper related
 | Keys | Action |
 | :--- | :--- |
 | <kbd>Super</kbd> + <kbd>W</kbd> | Toggle Wallpaper Menu (rofi) |
+| <kbd>Super</kbd> + <kbd>Shift</kbd> + <kbd>W</kbd> | Toggle Wallpaper Effects Menu (rofi) |
 | <kbd>CTRLr</kbd> + <kbd>ALT</kbd> + <kbd>W</kbd> | random wallpaper (swww) |
 </div>
 

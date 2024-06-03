@@ -14,6 +14,7 @@
 - **Color Pallete Generator** --- wallust (make sure v3 or dev . old version wont work)
 - **Polkit** --- polkit-gnome or polkit-kde. (but preferred polkit-gnome as kde pull lots of plasma stuff)
 - **Logout/Powermenu** --- wlogout
+- **Image Manipulation** --- imagemagick
 
 ## Additional packages / apps 
 - brightnessctl
