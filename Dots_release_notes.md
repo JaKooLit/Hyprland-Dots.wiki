@@ -3,7 +3,7 @@ Created this for easy reference rather than clicking each releases
 # v2.2.13
 And so the tweaking never ends :)
 
-- On this release, its mostly tweaking with a great addition called Wallpaper Effects which I will mention at the end.
+- On this release, its mostly tweaking with a great addition called Wallpaper Effects which I will mention at the end. You need to Imagemagick v7 or newer
 
 #### Here are the changelogs
 - some updates on WindowRules.conf
@@ -26,6 +26,10 @@ And so the tweaking never ends :)
 - Inspiration comes from Stephan Raabe (ML4W) on his recent hyprland video release. So quickly peak into his dots, have gone through on Imagemagick command line tools, and implemented it
 - Oh and the initial wallpaper was one of the effects :) (Edge Detect) 
 - To launch the wallpaper effects options (SUPER Shift W)
+- This cool effects requires Imagemagick 7. Debian and Ubuntu users, you need to update your ImageMagick software. I have already edited the Debian-Hyprland and Ubuntu-Hyprland so you just need to download and install using this procedure
+- After updating repo. cd Debian or Ubuntu - Hyprland. execute this command `./install-scripts/imagemagick.sh` . Again DO NOT CD in install-scripts. You can also just ran the ./install.sh instead once Debian and Ubuntu Hyprland folders are updated.
+
+
 
 ##### Closing Thoughts
 - As always, I would like to thank all those who have tested and contributed.
