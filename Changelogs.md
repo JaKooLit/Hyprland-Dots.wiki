@@ -14,7 +14,8 @@
 - corrected waybar module hyprland/workspaces#rw to not show special
 - copy.sh; wallpaper wont be backup anymore but rather just overwrite existing wallpapers
 - added error sound if screenshot is not saved
-- Added wallpaper effects. Inspired from ML4W - Super Shift W keybind. Below are some samples
+- Added wallpaper effects. Inspired from ML4W - Super Shift W keybind. Below are some samples.
+- More wallpaper effects contributed. Thanks to @S4NKALP
 <p align="center">
     <img align="center" width="49%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Changelogs-Screenshots/v2.2.13/Effects.png" /> <img align="center" width="49%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Changelogs-Screenshots/v2.2.13/Effects1.png" />   
     <img align="center" width="49%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Changelogs-Screenshots/v2.2.13/Effects2.png" /> <img align="center" width="49%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Changelogs-Screenshots/v2.2.13/Effects3.png" />
