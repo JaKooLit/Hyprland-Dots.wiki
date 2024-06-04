@@ -1,6 +1,9 @@
 ## CHANGES
 
-#### v2.2.13 (main - unreleased)
+#### v2.2.14
+- Added mp4 support for Rofi Beats
+
+#### v2.2.13 
 - some updates on WindowRules.conf
 - updated media keybinds so will still work even lockscreen is active
 - Change backup behaviour of copy.sh to prevent creating multiple backups for wallpapers directory. Will create only 1 backup
