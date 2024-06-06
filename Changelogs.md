@@ -1,7 +1,8 @@
 ## CHANGES
 
-#### v2.2.14
+#### v2.2.14 (development)
 - Added mp4 support for Rofi Beats
+- waybar style tweaks
 
 #### v2.2.13 
 - some updates on WindowRules.conf
