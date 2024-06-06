@@ -72,7 +72,7 @@
 - by running wallust run /path/wallpaper, it will change the tty immediately. To make it permanent, edit `~/.config/wallust/wallust.toml` . This will overwrite kitty.conf so change the settings or put your kitty configs, along with color palette in `~/.config/wallust/templates/kitty.conf`
 - to change tty colors after wallpaper change, edit the `~/.config/hypr/UserScripts/WallpaperSelect.sh` remove the -s in `wallust run "$wallpaper_path" -s &`  
 
-#### Some packages are opening on a specific workspaces
+#### ❔ Some packages are opening on a specific workspaces
 - By default, some apps like discord, start and open on workspace 7. etc. You can change this behaviour by editing `~/.config/hypr/UserConfigs/WindowRules.conf` You will find a lines with `# windowrule v2 move to workspace` and `# windowrule v2 move to workspace (silent)` . Edit as per your preference
 
 #### 🔔 swaync no backlight
