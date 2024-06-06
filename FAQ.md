@@ -30,9 +30,10 @@
 - If you want to change and make it permanent, edit `~.config/hypr/UserConfigs/Startup_Apps.conf`
 
 #### ♨️ Automatic wallpaper change 
+- Disabled by default from v2.2.13-1. You can re-enable by editing as stated below
 - By default, it is changing wallpaper every 30 mins. If you dont want that, you can edit `~.config/hypr/UserConfigs/Startup_Apps.conf`  with your favorite text editor or SUPER E , choose view Execs.conf . comment by adding # on exec-once = $SwwwRandom $WallpaperPath # random wallpaper switcher every 30 minutes. Reboot to take effect as logout does not work since the initial part of script (timer) is already loaded in system's memory
 - From Hyprland-Dots v2.2, the Automatic wallpaper script will not refresh waybar anymore. Means the wallust colors on waybars wont take effect. To quickly apply the wallust colors on waybar, you can press `SUPER ALT R` to refresh it.
-- Disabled by default from v2.2.13-1. You can re-enable by editing as stated above
+
 
 #### ♨️ Waybar modules are missing on some waybar layouts.
 - Every waybar layouts are unique. You need to add manually or reorganize the waybar modules according to your preference.
@@ -49,7 +50,7 @@
 - all the one with $color0-15 are from wallust-colors. Set colors how ever you want. [`Hyprland WIKI`](https://wiki.hyprland.org/Configuring/Variables)
 
 #### ♨️ Don't like pokemon-colorscripts?
-- you can uninstall it. For arch - sudo pacman -Rns pokemon-colorscripts-git & edit ~/.zshrc
+- you can uninstall it. For arch - `sudo pacman -Rns pokemon-colorscripts-git` & edit `~/.zshrc`
 - other distro. Navigate to your downloaded <distro>-Hyprland folder. look for pokemon-colorscripts. cd into it. chmod +x uninstall.sh , then ./uninstall.sh
 - or if you just want to disable it, edit your ~/.zshrc . Comment out (#) the pokemon part.
 
@@ -58,7 +59,7 @@
 
 #### ♨️ Themes are broken when changing dark light or NO THEMES after installing even opted to install GTK Themes
 - Check contents of ~.themes and ~.icons . If no contents, you can download from here [`GTK Themes & Icons Link`](https://github.com/JaKooLit/GTK-themes-icons)
-- Press the dark light button on waybar "" to switch between dark or light and gtk theme to take effect. Or use nwg-look utility to adjust GTK settings.
+- Press the dark light button on waybar "󰔎" to switch between dark or light and gtk theme to take effect. Or use nwg-look utility to adjust GTK settings.
 - If you opt for GTK themes, Bibata cursor was also downloaded in your system.
 - You can also install your own dark and light themes and icons. Just ensure to rename the themes icons  with -Dark or -Light as this is the reference keyword that script is looking for if you want to utilize the dark / light transition script.
 
@@ -70,7 +71,7 @@
 - > adjust font size using nwg-look (GTK Settings)
 - > You can tweak the fonts scaling in Font tab in nwg-look
 - > Lastly, if desired, adjust waybar fonts sizes in `~/.config/waybar/styles/` . NOT the styles.css since that is only a symlink to the styles in waybar styles folder 
-- to adjust Kitty fonts, edit `~/.config/kitty/kitty.conf`. Utilizing wallust to change your kitty background, kindly change the settings in `~/.config/wallust/templates/kitty.con`
+- to adjust Kitty fonts, edit `~/.config/kitty/kitty.conf`. If you are using wallust to change your kitty background, change the settings in `~/.config/wallust/templates/kitty.conf`
 
 #### ♨️ Keyboard shortcuts or customized Keybinds are broken! 
 - copy over your previous Keybinds.conf from the hypr-backups in `~/.config/hypr/Userconfigs` 
