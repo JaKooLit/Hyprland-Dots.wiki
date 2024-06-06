@@ -1,6 +1,14 @@
 ## ❓ Some FAQ on KooL Hyprland-Dots
 
-#### After installing on Gnome or Plasma, after reboot, it boots into Gnome or Plasma
+#### 🙋 How to uninstall this 
+- As stated on each readme on Distro-hyprland install scripts
+> [!IMPORTANT]
+> install a backup tool like `snapper` or `timeshift`. and Backup your system before installing hyprland using this script. This script does NOT include uninstallation of packages
+
+> [!NOTE]
+> Main reason why I have not included an uninstallation script is simple. Some packages maybe already installed on your system by default. If I create an uninstall script with packages that I have set to install, you may end up a unrecoverable system. 
+
+#### ⁉️ After installing on Gnome or Plasma, after reboot, it boots into Gnome or Plasma
 - Disable auto-login and logout
 - Choose Hyprland on either GDM or SDDM as shown below. If you dont have Hyprland in the option, Hyprland may not be instaled properly. Rerun the install script `./install.sh` from the Distro-Hyprland install script you used to install Kool's Dots
 <p align="center">

@@ -1,5 +1,12 @@
 Created this for easy reference rather than clicking each releases
 
+# v2.2.13-1
+v2.2.13-1 HOTFIX!
+
+-automatic wallpaper now disabled by default. you can still enable it by editing ~/.config/hypr/UserConfigs/Startup_Apps.conf
+-added mp4 for rofi-beats
+-return of env = WLR_NO_HARDWARE_CURSORS,1 for nvidia as it seems to only applied to hyprland-git or newer than hyprland v0.40.0
+
 # v2.2.13
 And so the tweaking never ends :)
 
