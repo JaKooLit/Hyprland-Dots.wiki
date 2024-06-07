@@ -3,6 +3,7 @@
 #### v2.2.14 (development)
 - Added mp4 support for Rofi Beats
 - waybar style tweaks
+- Added a kill PID (SUPER SHIFT Q) - this kills the active window
 
 #### v2.2.13 
 - some updates on WindowRules.conf
