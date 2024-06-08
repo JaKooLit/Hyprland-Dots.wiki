@@ -7,6 +7,7 @@
 - Added a variable for the QuickEdit.sh (SUPER E) to easily change a default editor. By default still nano
 - Kitty terminal background is now included in the dark-light theme switcher. (need to close and open kitty to take effect)
 - copy.sh behaviour change. More robust for (unset) keyboard layout. NixOS set up properly (Polkit) :)
+- Updated Touchpad disabling script and configs
 
 #### v2.2.13 
 - some updates on WindowRules.conf
