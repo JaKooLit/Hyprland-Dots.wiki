@@ -8,6 +8,7 @@
 - Kitty terminal background is now included in the dark-light theme switcher. (need to close and open kitty to take effect)
 - copy.sh behaviour change. More robust for (unset) keyboard layout. NixOS set up properly (Polkit) :)
 - Updated Touchpad disabling script and configs
+- Update rofi beats to select user's choice thanks to @dazWiLLiE
 
 #### v2.2.13 
 - some updates on WindowRules.conf
