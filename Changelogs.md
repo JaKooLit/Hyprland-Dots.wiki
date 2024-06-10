@@ -9,6 +9,7 @@
 - copy.sh behaviour change. More robust for (unset) keyboard layout. NixOS set up properly (Polkit) :)
 - Updated Touchpad disabling script and configs
 - Update rofi beats to select user's choice thanks to @dazWiLLiE
+- Disable pyprland for Debian/ubuntu. This is via checking if dpkg is present
 
 #### v2.2.13 
 - some updates on WindowRules.conf
