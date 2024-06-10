@@ -1,6 +1,6 @@
 ## CHANGES
 
-#### v2.2.14 (development)
+#### v2.2.14
 - Added mp4 support for Rofi Beats
 - waybar style tweaks
 - Added a kill PID (SUPER SHIFT Q) - this kills the active window

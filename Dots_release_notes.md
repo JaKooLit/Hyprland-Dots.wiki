@@ -1,7 +1,39 @@
 Created this for easy reference rather than clicking each releases
 
 # v2.2.14
+#### With the release of much awaited Hyprland v0.41.0, I am releasing this version for just two main reasons
+- 1. This version will serve as latest compatible Hyprland Dots / configurations for Ubuntu 24.04, so this might be the end of it for Ubuntu 24.04
+- 2. This version will serve as "rest area" Dots for Debian Trixie.
+Explanation will be below
 
+
+- With the release of Hyprland v0.41.0, there are lots of changes in the settings in which older Hyprland versions are not compatible. ie, nvidia dropping env's for cursor, settings on hyprcursor etc etc etc
+- For Ubuntu, this will be a likely event because Ubuntu Repo has old version of wayland-protocols in which Hyprland >v0.39 wont build
+- a "rest area" for Debian Trixie because Hyprland V0.41.0 requires xcb-errors and xcb-errors are only available in Debian SID. I maybe create a separate branch on Debian-Hyprland repo for Debian SID but this is just my plan for now...
+- By the way, I am also disabling Pyprland for Debian and Ubuntu - It just not working well. Pyprland still installed by default but I just disabled through Startup_Apps.conf
+
+Anyway, Diving to changes
+#### Changes:
+- not much, this is just more like a "tweaks" release
+
+##### Changelogs:
+- Added mp4 support for Rofi Beats
+- waybar style tweaks
+- Added a kill PID (SUPER SHIFT Q) - this kills the active window
+- Added a variable for the QuickEdit.sh (SUPER E) to easily change a default editor. By default still nano
+- Kitty terminal background is now included in the dark-light theme switcher. (need to close and open kitty to take effect)
+- copy.sh behaviour change. More robust for (unset) keyboard layout. NixOS set up properly (Polkit) :)
+- Updated Touchpad disabling script and configs
+- Update rofi beats to select user's choice thanks to @dazWiLLiE
+- Disable pyprland for Debian/ubuntu. This is via checking if dpkg is present
+
+##### Closing Thoughts
+- On Next release, I will concentrate on tweaking the Hyprland Settings. So this could be the end of version 2 of KooL's Hyprland-Dots.
+- And as always, take care always. Love from 🇰🇷 & 🇵🇭 :)
+
+#### Here are the beautiful people who express their love by buying me coffee via Buymecoffee and Kofi.com,Github sponsorship and Youtube
+Thank you very much. 
+- @asimov56 
 
 # v2.2.13-1
 v2.2.13-1 HOTFIX!
