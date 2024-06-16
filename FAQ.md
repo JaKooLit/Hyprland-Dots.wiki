@@ -123,18 +123,27 @@
 [`hyprlock link`](https://wiki.hyprland.org/Hypr-Ecosystem/hyprlock/)
 
 
-#### Rofi not getting auto focus, or some weird things going on with rofi 
+#### 🆕 Rofi not getting auto focus, or some weird things going on with rofi 
 - Make sure you installed the ROFI-WAYLAND. Rofi will work but you will have some small issues
 - ROFI-wayland [`LINK`](https://github.com/lbonn/rofi)
 
-#### Flatpak apps not showing in rofi
+#### 🫓 Flatpak apps not showing in rofi
 - [`THIS`](https://github.com/JaKooLit/Debian-Hyprland/issues/72#issuecomment-2118682548)  might help
 
-#### installed zsh but no autostart of Hyprland after login
+#### 🔑 installed zsh but no autostart of Hyprland after login
 - This was disabled a few days ago. (19 May 2024). This was because some users, after they used the Distro-Hyprland scripts with other DE (gnome-wayland or plasma-wayland), if they choose to login into gnome-wayland for example, Hyprland is starting. 
 - to avoid this, I disabled it. You can re-enable again by editing `~/.zprofile` . Remove all the # on the first lines
 
-#### Cant control brightness of monitor on laptop
+#### ☀️ Cant control brightness of monitor on laptop
 - This might work for you especially if you have nvidia [`LINK`](https://github.com/JaKooLit/Arch-Hyprland/issues/82#issuecomment-2129291707)
 or this might help ['Arch Wiki Backlight'](https://wiki.archlinux.org/title/Backlight)
 
+#### 🔣 waybar-cava broken
+<p align="center">
+    <img align="center" width="49%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Errors/waybar-caba.png" />
+
+- This is because LANG on locale was not set. You can set your system locale by
+```
+sudo localectl set-locale LANG=en_US.UTF-8
+```
+- set the `LANG=en_US.UTF-8` according to your locale. See this [`Arch Wiki`](https://wiki.archlinux.org/title/Locale#Setting_the_system_locale) . Note this wiki is applicable for any systemd distros
