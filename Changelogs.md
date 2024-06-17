@@ -1,5 +1,11 @@
 ## CHANGES
 
+#### v.3 (development)
+- Quick edit (SUPER E) - change view to edit
+- new_status=master adding on Hyprland settings
+- cursor section added on UserSettings.conf
+
+
 #### v2.2.14
 - Added mp4 support for Rofi Beats
 - waybar style tweaks
