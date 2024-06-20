@@ -24,4 +24,4 @@
 - [`Changelogs`](https://github.com/JaKooLit/Hyprland-Dots/wiki/Changelogs)
 
 
-#### 🔥 If you have additional questions or you cant find information anywhere within this WIKI including the subpages, that concerns these dotfiles or configurations, you can submit an issue on my github. Or you can reach me in or join my Discord Server - link https://discord.gg/V2SJ92vbEN  
+#### 🔥 If you have additional questions or you cant find information anywhere within this WIKI including the subpages, that concerns these dotfiles or configurations, you can submit an issue on my github. Or you can reach me in or join my Discord Server - link https://discord.gg/9JEgZsfhex  
