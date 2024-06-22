@@ -109,8 +109,6 @@
   
   - NOTE!!! some waybars layouts have a separate modules baked into their respective configs (ie Peony, Chrysanthemum, Camelia, etc) and does not get all modules from main waybar modules file. Edit each configs accordingly to your liking (~/.config/waybar/configs)
 
-  - plenty waybar hyprland/workspaces to choose from. Circle, Roman Number, pacman, and workspace number and icons. Just assign accordingly on waybar configs. Check `~/.config/waybar/modules` for their modules names
-
   - Regarding the waybar keyboard module, If you want to add in different waybar layout, the module name is custom/keyboard. Kindly NOTE that this will read your kb_layout in your Settings.conf. to change kb_layout, add in your Settings.conf .... i.e. kb_layout=us,es,ru and then refresh waybar (SUPER ALT R), then you can change keyboard by left clicking the keyboard module.
 
   - unwanted waybar module:
@@ -121,6 +119,8 @@
   > [!NOTE]
   > DO NOT edit directly the files `~/.config/waybar/config` and `~/.config/waybar/style.css` These two files are only symlinks to files in `~/.config/waybar/configs/` and `~/.config/waybar/styles/`
 
+#### ➰ waybar customizations (Hyprland Workspaces)
+  - plenty waybar hyprland/workspaces to choose from. Circle, Roman Number, Kanji pacman, and workspace number and icons. Assign accordingly on waybar configs of choice as per above. Check `~/.config/waybar/modules` for their modules names . i.e. `hyprland/workspaces#kanji`
 
 #### 🏖️ Weather app related for Waybar and Hyprlock
 - By default, Weather.sh is in use for weather module in waybar and so as data for hyprlock (lockscreen).
