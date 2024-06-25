@@ -6,7 +6,8 @@
 - cursor section added on UserSettings.conf
 - Some adjustment for cursor section. Same time copy.sh was adjusted
 - added Libva ENV for nvidia
-- updated fastfetch 
+- updated fastfetch config 
+- updated waybar module network speed to bytes/s from bits/s
 
 #### v2.2.14
 - Added mp4 support for Rofi Beats
