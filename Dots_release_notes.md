@@ -1,5 +1,18 @@
 Created this for easy reference rather than clicking each releases
 
+# v2.3
+Since Vaxry released new Hyprland version, v0.41.2
+
+I am bumping the released version as well.
+
+Ideally, a new version bump higher would indicate a huge changes. But, due to that fact that Hyprland >v0.40 have huge changes, I think it is also right to follow through
+
+I can see Arch and Fedora have now updated their hyprland, only thing left now is OpenSuse TW. However, I believe it will follow soon
+
+Anyway, most of the changes is just for new Hyprland v0.41.2 . Nothing really major changes here
+I have been busy as well for the past almost 3 weeks already so only small tweaks have made
+
+
 # v2.2.14
 #### With the release of much awaited Hyprland v0.41.0, I am releasing this version for just two main reasons
 - 1. This version will serve as latest compatible Hyprland Dots / configurations for Ubuntu 24.04, so this might be the end of it for Ubuntu 24.04
