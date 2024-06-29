@@ -147,3 +147,8 @@ or this might help ['Arch Wiki Backlight'](https://wiki.archlinux.org/title/Back
 sudo localectl set-locale LANG=en_US.UTF-8
 ```
 - set the `LANG=en_US.UTF-8` according to your locale. See this [`Arch Wiki`](https://wiki.archlinux.org/title/Locale#Setting_the_system_locale) . Note this wiki is applicable for any systemd distros
+
+
+#### waybar idle-inhibitor
+![rn_image_picker_lib_temp_000f4ae7-1398-4092-91a5-781831d30045](https://github.com/JaKooLit/Hyprland-Dots/assets/85185940/c4ff2f7f-bd37-4d66-83fa-383dfbb8d0a1)
+- this is idle-inbitor ['LINK'](https://github.com/Alexays/Waybar/wiki/Module:-Idle-Inhibitor)
