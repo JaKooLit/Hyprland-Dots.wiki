@@ -150,8 +150,7 @@ sudo localectl set-locale LANG=en_US.UTF-8
 
 
 #### 🫢 waybar idle-inhibitor
-- this one is mostly ask.
+- this one is mostly ask. [`LINK`](https://github.com/Alexays/Waybar/wiki/Module:-Idle-Inhibitor)
 <p align="center">
     <img align="center" width="49%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/FAQ/idle-inhibit.png" />
 </p>
-- [`LINK`](https://github.com/Alexays/Waybar/wiki/Module:-Idle-Inhibitor)
