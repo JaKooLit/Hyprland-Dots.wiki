@@ -41,7 +41,7 @@
 
 #### ♨️ Dont like Rainbow borders?
 - Simplest way is to delete `~/.config/hypr/UserScripts/RainbowBorders.sh`
-- if not, edit `~/.config/hypr/UserConfigs/Startup_Apps.conf` (Comment by adding # exec-once = $ScriptsDir/RainbowBorders.sh)
+- if not, edit `~/.config/hypr/UserConfigs/Startup_Apps.conf` (Comment by adding # exec-once = $ScriptsDir/RainbowBorders.sh) & edit as well `~/.config/hypr/scripts/Refresh.sh` as well as `~/.config/hypr/scripts/RefreshNoWaybar.sh`
 - You can also edit `~/.config/hypr/UserConfigs/UserSettings.conf` and delete `animation = borderangle...`
 
 #### ♨️ colorful borders and just one simple border colors?
