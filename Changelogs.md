@@ -1,6 +1,12 @@
 ## CHANGES
 
-#### v.3
+#### v2.3.1 (development)
+- Rofi beats improvement thanks to @LamidoKing
+- small adjustment on Gamemode.sh (swww breaking wallpaper)
+- Small improvement to Brightness.sh (backlight) thanks to @Eccys
+- added thorium browser in WindowRules.conf
+
+#### v2.3
 - Quick edit (SUPER E) - change view to edit
 - new_status=master added on Hyprland settings
 - cursor section added on UserSettings.conf
