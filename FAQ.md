@@ -148,9 +148,10 @@ sudo localectl set-locale LANG=en_US.UTF-8
 ```
 - set the `LANG=en_US.UTF-8` according to your locale. See this [`Arch Wiki`](https://wiki.archlinux.org/title/Locale#Setting_the_system_locale) . Note this wiki is applicable for any systemd distros
 
-
 #### 🫢 waybar idle-inhibitor
 - this one is mostly ask. [`LINK`](https://github.com/Alexays/Waybar/wiki/Module:-Idle-Inhibitor)
 <p align="center">
     <img align="center" width="49%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/FAQ/idle-inhibit.png" />
 </p>
+
+#### 🪫 Using much resources
