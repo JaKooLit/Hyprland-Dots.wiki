@@ -153,5 +153,3 @@ sudo localectl set-locale LANG=en_US.UTF-8
 <p align="center">
     <img align="center" width="49%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/FAQ/idle-inhibit.png" />
 </p>
-
-#### 🪫 Using much resources
