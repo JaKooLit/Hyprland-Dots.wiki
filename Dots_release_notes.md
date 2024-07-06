@@ -1,5 +1,16 @@
 Created this for easy reference rather than clicking each releases
 
+# v2.3.1
+This is just a small improvement. more like a "tweaks" release.
+
+- Rofi beats improvement thanks to @LamidoKing
+- small adjustment on Gamemode.sh (swww breaking wallpaper)
+- Small improvement to Brightness.sh (backlight) thanks to @Eccys
+- Added a image preview on random for wallpaper script. thanks to @Eccys
+- added thorium browser in WindowRules.conf
+- copy.sh adjustment. To highlight keyboard layout and to disable Rainbow Borders or not.
+- updated rofi-beats stations
+
 # v2.3
 Since Vaxry released new Hyprland version, v0.41.2
 
