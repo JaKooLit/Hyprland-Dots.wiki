@@ -1,13 +1,13 @@
 ## CHANGES
 
-#### v2.3.1 (development)
+#### v2.3.1
 - Rofi beats improvement thanks to @LamidoKing
 - small adjustment on Gamemode.sh (swww breaking wallpaper)
 - Small improvement to Brightness.sh (backlight) thanks to @Eccys
 - Added a image preview on random for wallpaper script. thanks to @Eccys
 - added thorium browser in WindowRules.conf
 - copy.sh adjustment. To highlight keyboard layout and to disable Rainbow Borders or not.
-- updated rofi-beats
+- updated rofi-beats stations
 
 #### v2.3
 - Quick edit (SUPER E) - change view to edit
