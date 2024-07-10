@@ -3,6 +3,7 @@
 #### v2.3.2 (development)
 - small fix waybar update integration for Arch. Thanks to @ElectroPerf 
 - Added some neovim configuration. Thanks to @Fernu292
+- Monitors.conf documentation update. Thanks to @AstralCookie 
 
 #### v2.3.1 + v2.3.1-1
 - Rofi beats improvement thanks to @LamidoKing
