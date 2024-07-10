@@ -4,14 +4,18 @@ Other Distros:
 - See there [`Copy and Update Wiki`](https://github.com/JaKooLit/Hyprland-Dots/wiki/Install_&_Update)
 
 ### 💨 Will this work on NixOS?
-- Yes. Make sure you have `services.envfs.enable = true` on your configuration.nix else most scripts wont work.
+- Make sure to install / configure NixOS accordingly. List of the apps required are stated on this wiki [`LINK`](https://github.com/JaKooLit/Hyprland-Dots/wiki/Packages_Required)
+- my NixOS configs [`LINK`](https://github.com/JaKooLit/NixOS-configs)
+- Make sure you have `services.envfs.enable = true` on your configuration.nix else most scripts wont work.
 - If you dont like to add that, change all the scripts in `~/.config/hypr/scripts` shebangs to `#!/usr/bin/env bash` from `#!/bin/bash`
 - I highly recommend to use unstable channel. Stable channel have old packages
-- my NixOS configs [`LINK`](https://github.com/JaKooLit/NixOS-configs)
-- Polkit setup was abit pain to setup in NixOS. If you use this dots, you can add in your configuration.nix and then edit `~/.config/hypr/UserConfigs/Startup_Apps.conf` . On the bottom part, uncomment `exec-once = $scriptsDir/Polkit-NixOS.sh` to have Polkit on startup
-<img align="center" width="100%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Hyprland-ScreenShots/NixOS/NixOS.png" />
+- Polkit setup was abit pain to setup in NixOS. However, a recommended Polkit to install is `polkit_gnome`. Copy.sh will detect if you are running NixOS and will edit `~/.config/hypr/UserConfigs/Startup_Apps.conf` accordingly.
+- You need to setup flakes as well as certain packages like `wallust-dev` are required to install via flakes. YOu can see on my NixOS config above
 
-### 💨 Will this work on Gentoo?
+<img align="center" width="100%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Hyprland-ScreenShots/NixOS/NixOS-Jul2024.png" />
+
+### 🧞 Will this work on Gentoo?
 - Yes. I am using same configs on my Gentoo (systemd). Install the packages-required stated on this wiki.
-- pamixer from overlays (zugaina), broke the volume increase function. It does not accept limiting volume to 150%. Suggest you install pamixer from source
+- pamixer from overlays (zugaina), broke the volume increase function. It does not accept limiting volume to 150%. Suggest you install pamixer from [`SOURCE`](https://github.com/cdemoulins/pamixer)
+
 <img align="center" width="100%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Hyprland-ScreenShots/Gentoo/Gentoo.png" />
