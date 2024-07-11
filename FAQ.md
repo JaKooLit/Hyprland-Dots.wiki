@@ -24,7 +24,7 @@
 
 #### ♨️ How to change wallpaper
 - Just add your wallpaper in ~/Pictures/wallpapers and choose it with SUPER W.
-- ~~~NOTE: wallpaper file name should not contain any space. you could use - or _ as spacers`~~~ Fixed on Hyprland-Dots v2.3.2
+- NOTE: wallpaper file name should not contain any space. you could use - or _ as spacers` This is Fixed on Hyprland-Dots v2.3.2
 - However, do note that automatic wallpaper change still in effect by default. See below for disabling the automatic wallpaper change
 - Dark & Light wallpapers are placed in `~/Pictures/wallpapers/Dynamic-Wallpapers/`
 - If you want to change and make it permanent, edit `~.config/hypr/UserConfigs/Startup_Apps.conf`
