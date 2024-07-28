@@ -21,7 +21,7 @@
   - > Super         T		  *file manager* (`thunar`) - if you chose to install
     
 - container layout
-  - > uper   Shift   F           *toggle tiling/floating mode*
+  - > Super   Shift   F           *toggle tiling/floating mode*
   - > Super  Alt     F           *toggle all windows in float mode*
   - > Super  left mouse button   *move window*
   - > Super  right mouse button  *resize window* (note! only in float mode)
