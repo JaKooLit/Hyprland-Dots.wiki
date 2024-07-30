@@ -162,3 +162,9 @@ sudo localectl set-locale LANG=en_US.UTF-8
 <p align="center">
     <img align="center" width="49%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/FAQ/idle-inhibit.png" />
 </p>
+
+#### ©️ Force starting of xdg-desktop-portal-hyprland
+- By default, it should be automatically started when needed.
+- You can force start when starting your system
+- `SUPER E` choose edit startup_apps
+- uncomment the last part of that file (remove #) `exec-once = $scriptsDir/PortalHyprland.sh`
