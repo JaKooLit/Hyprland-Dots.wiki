@@ -125,8 +125,8 @@
 [`hyprlock link`](https://wiki.hyprland.org/Hypr-Ecosystem/hyprlock/)
 
 #### 💻 Changing hyprlock default background
-- By default, default background is taking the wallpaper effects pre-shipped background.
-- To change hyprlock background, set a preferred wallpaper `SUPER W` . Once wallpaper change, `SUPER SHIFT W` . Choose desired wallpaper effects.
+- By default, hyprlock background is taking from the wallpaper effects.
+- To change hyprlock background, set a preferred wallpaper using `SUPER W` . Once wallpaper change, `SUPER SHIFT W` . Choose desired wallpaper effects.
 - To set another wallpaper, edit `~/.config/hypr/hyprlock.conf` . Look for path under background. Edit as desired. [`LINK for Configuring Hyprlock`](https://wiki.hyprland.org/Hypr-Ecosystem/hyprlock/)
 
 
