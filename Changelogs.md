@@ -4,7 +4,14 @@
 - small fix waybar update integration for Arch. Thanks to @ElectroPerf 
 - Added some neovim configuration. Thanks to @Fernu292
 - Monitors.conf documentation update. Thanks to @AstralCookie
-- updated and added some wallpaper effects 
+- updated and added some wallpaper effects
+- Some script/code cleanups
+- Hyprlock fix for Debian
+- Update WallpaperSelect.sh to handle file name spaces
+- Fix bug Weather.py reversed min/max temps. Thanks to @alzalia1
+- Updated Quick Edit to use $EDITOR. Thanks to @ningen
+- Some windowsrules addition and clean up. Thanks to @JohnRTitor
+
 
 #### v2.3.1 + v2.3.1-1
 - Rofi beats improvement thanks to @LamidoKing
