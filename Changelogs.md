@@ -11,7 +11,7 @@
 - Fix bug Weather.py reversed min/max temps. Thanks to @alzalia1
 - Updated Quick Edit to use $EDITOR. Thanks to @ningen
 - Some windowsrules addition and clean up. Thanks to @JohnRTitor
-
+- setting up no hardware cursors if nvidia detected
 
 #### v2.3.1 + v2.3.1-1
 - Rofi beats improvement thanks to @LamidoKing
