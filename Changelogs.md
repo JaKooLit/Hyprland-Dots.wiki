@@ -13,6 +13,7 @@
 - Some windowsrules addition and clean up. Thanks to @JohnRTitor
 - setting up no hardware cursors if nvidia detected
 - reduced font size for kitty if user chose <1080p resolution during installation
+- windowrules config cleanup
 
 #### v2.3.1 + v2.3.1-1
 - Rofi beats improvement thanks to @LamidoKing
