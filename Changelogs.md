@@ -10,7 +10,7 @@
 - windowrules config cleanup
 
 > fixes from issues:
-- updated PortalHyprland.sh [393](https://github.com/JaKooLit/Hyprland-Dots/issues/393)
+- updated PortalHyprland.sh [issue #393](https://github.com/JaKooLit/Hyprland-Dots/issues/393)
 - Hyprlock fix for Debian [Commit](https://github.com/JaKooLit/Hyprland-Dots/commit/6b29fc5d1e802563a036da9eab187b27c0f17db5)
 
 
