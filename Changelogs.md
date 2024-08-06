@@ -1,6 +1,7 @@
 ## CHANGES
 
 #### v2.3.2 (development)
+> Changes / Updates:
 - updated and added some wallpaper effects
 - Some script/code cleanups
 - Update WallpaperSelect.sh to handle file name spaces
@@ -8,7 +9,7 @@
 - reduced font size for kitty if user chose <1080p resolution during installation
 - windowrules config cleanup
 
-> fixes from issues
+> fixes from issues:
 - updated PortalHyprland.sh [393](https://github.com/JaKooLit/Hyprland-Dots/issues/393)
 - Hyprlock fix for Debian [Commit](https://github.com/JaKooLit/Hyprland-Dots/commit/6b29fc5d1e802563a036da9eab187b27c0f17db5)
 
@@ -20,6 +21,10 @@
 - Added some neovim configuration. Thanks to @Fernu292 [380](https://github.com/JaKooLit/Hyprland-Dots/pull/380)
 - small fix waybar update integration for Arch. Thanks to @ElectroPerf [377](https://github.com/JaKooLit/Hyprland-Dots/pull/377)
 - Monitors.conf documentation update. Thanks to @AstralCookie [381](https://github.com/JaKooLit/Hyprland-Dots/pull/381)
+
+> Thanks to these beautiful people for sponsoring
+- @milankozlovic
+- @Spuxy
 
 
 #### v2.3.1 + v2.3.1-1
