@@ -14,13 +14,13 @@
 - Hyprlock fix for Debian [Commit](https://github.com/JaKooLit/Hyprland-Dots/commit/6b29fc5d1e802563a036da9eab187b27c0f17db5)
 
 
-> PR's
-- Fix bug Weather.py reversed min/max temps. Thanks to @alzalia1 [383](https://github.com/JaKooLit/Hyprland-Dots/pull/383)
-- Updated Quick Edit to use $EDITOR. Thanks to @ningen [386](https://github.com/JaKooLit/Hyprland-Dots/pull/386)
-- Some windowsrules addition and clean up. Thanks to @JohnRTitor [389](https://github.com/JaKooLit/Hyprland-Dots/pull/389)
-- Added some neovim configuration. Thanks to @Fernu292 [380](https://github.com/JaKooLit/Hyprland-Dots/pull/380)
-- small fix waybar update integration for Arch. Thanks to @ElectroPerf [377](https://github.com/JaKooLit/Hyprland-Dots/pull/377)
-- Monitors.conf documentation update. Thanks to @AstralCookie [381](https://github.com/JaKooLit/Hyprland-Dots/pull/381)
+> MR
+- Fix bug Weather.py reversed min/max temps. Thanks to @alzalia1 [#383](https://github.com/JaKooLit/Hyprland-Dots/pull/383)
+- Updated Quick Edit to use $EDITOR. Thanks to @ningen [#386](https://github.com/JaKooLit/Hyprland-Dots/pull/386)
+- Some windowsrules addition and clean up. Thanks to @JohnRTitor [#389](https://github.com/JaKooLit/Hyprland-Dots/pull/389)
+- Added some neovim configuration. Thanks to @Fernu292 [#380](https://github.com/JaKooLit/Hyprland-Dots/pull/380)
+- small fix waybar update integration for Arch. Thanks to @ElectroPerf [#377](https://github.com/JaKooLit/Hyprland-Dots/pull/377)
+- Monitors.conf documentation update. Thanks to @AstralCookie [#381](https://github.com/JaKooLit/Hyprland-Dots/pull/381)
 
 > Thanks to these beautiful people for sponsoring
 - @milankozlovic
