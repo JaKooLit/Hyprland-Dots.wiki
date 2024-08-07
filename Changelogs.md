@@ -8,6 +8,7 @@
 - setting up no hardware cursors if nvidia detected
 - reduced font size for kitty if user chose <1080p resolution during installation
 - windowrules config cleanup
+- disabled no_direct_scanout [commit](https://github.com/hyprwm/Hyprland/commit/640d1618519d42dd592f7af5e9984ad52eb8b820)
 
 > fixes from issues:
 - updated PortalHyprland.sh [issue #393](https://github.com/JaKooLit/Hyprland-Dots/issues/393)
