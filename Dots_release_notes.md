@@ -1,7 +1,7 @@
 Created this for easy reference rather than clicking each releases
 
 # v2.3.2 (Pre-release notes)
-### Changes / Updates:
+#### Changes / Updates:
 
 - updated and added some wallpaper effects
 - Some script/code cleanups
@@ -11,12 +11,12 @@ Created this for easy reference rather than clicking each releases
 - windowrules config cleanup
 - disabled no_direct_scanout [commit](https://github.com/hyprwm/Hyprland/commit/640d1618519d42dd592f7af5e9984ad52eb8b820)
 
-### fixes from issues:
+#### fixes from issues:
 
 - updated PortalHyprland.sh [issue #393](https://github.com/JaKooLit/Hyprland-Dots/issues/393)
 - Hyprlock fix for Debian [Commit](https://github.com/JaKooLit/Hyprland-Dots/commit/6b29fc5d1e802563a036da9eab187b27c0f17db5)
 
-### MR's
+#### MR's
 
 - Fix bug Weather.py reversed min/max temps. Thanks to @alzalia1 [#383](https://github.com/JaKooLit/Hyprland-Dots/pull/383)
 - Updated Quick Edit to use $EDITOR. Thanks to @ningen [#386](https://github.com/JaKooLit/Hyprland-Dots/pull/386)
@@ -24,6 +24,8 @@ Created this for easy reference rather than clicking each releases
 - Added some neovim configuration. Thanks to @Fernu292 [#380](https://github.com/JaKooLit/Hyprland-Dots/pull/380)
 - small fix waybar update integration for Arch. Thanks to @ElectroPerf [#377](https://github.com/JaKooLit/Hyprland-Dots/pull/377)
 - Monitors.conf documentation update. Thanks to @AstralCookie [#381](https://github.com/JaKooLit/Hyprland-Dots/pull/381)
+
+
 
 # v2.3.1
 This is just a small improvement. more like a "tweaks" release.
