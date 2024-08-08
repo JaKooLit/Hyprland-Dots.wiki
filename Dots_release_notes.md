@@ -2,7 +2,7 @@ Created this for easy reference rather than clicking each releases
 
 # v2.3.2 (Pre-release notes)
 #### Changes / Updates:
-
+- adjusted Variables on UserSettings.conf to align for Hyprland v0.42.0 release
 - updated and added some wallpaper effects
 - Some script/code cleanups
 - Update WallpaperSelect.sh to handle file name spaces
