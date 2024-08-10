@@ -10,7 +10,7 @@
 - windowrules config cleanup
 - disabled no_direct_scanout [commit](https://github.com/hyprwm/Hyprland/commit/640d1618519d42dd592f7af5e9984ad52eb8b820)
 - added env LIBGL_ALWAYS_SOFTWARE for software Mesa rendering and will be automatically activated if attempts to install on a VM
-- added hyprlock config for => 1080p resolutions
+- added hyprlock config for =< 1080p resolutions
 - adjusted wallust.toml for changes on wallust 3.0
 
 > fixes from issues:
