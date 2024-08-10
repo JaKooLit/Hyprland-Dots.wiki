@@ -21,7 +21,7 @@
 - If you want to try on virtual, recommend it to try on QEMU with Libvirt. 
 - Here are the list of libvirt clients which manages QEMU virtualization [Arch Wiki link](https://wiki.archlinux.org/title/Libvirt#Client) 
 
-#### 🖥️ It goes back to log-in Manager after install
+#### 🖥️ It goes back to log-in Manager after trying to Log in
 - Check logs. Probably Hyprland or any other packages was not installed properly. Or if you are using a VM, See above
 - You can also try to ran Hyprland manually. CTRL ALT F2 or F3, login as user. Once logged in, type Hyprland. If command not found, check installation log or you can re-ran script
 
