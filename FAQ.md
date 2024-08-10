@@ -18,7 +18,7 @@
 #### 🖥️ Will it work on a VM, VMware, Virtualbox or any virtualization?
 - Its a Hit and Miss. However, if you decided to try, make sure you have 3D Acceleration enabled
 - NOTE!!! vmware and virtualbox have poor 3D acceleration support. For the past few months, alot of users have failed to make hyprland work on it.
-- If you want to try on on virtual, recommend it to try on QEMU with Libvirt. 
+- If you want to try on virtual, recommend it to try on QEMU with Libvirt. 
 - Here are the list of libvirt clients which manages QEMU virtualization [Arch Wiki link](https://wiki.archlinux.org/title/Libvirt#Client) 
 
 #### 🖥️ It goes back to log-in Manager after install
