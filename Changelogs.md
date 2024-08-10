@@ -9,6 +9,9 @@
 - reduced font size for kitty if user chose <1080p resolution during installation
 - windowrules config cleanup
 - disabled no_direct_scanout [commit](https://github.com/hyprwm/Hyprland/commit/640d1618519d42dd592f7af5e9984ad52eb8b820)
+- added env LIBGL_ALWAYS_SOFTWARE for software Mesa rendering and will be automatically activated if attempts to install on a VM
+- added hyprlock config for => 1080p resolutions
+- adjusted wallust.toml for changes on wallust 3.0
 
 > fixes from issues:
 - updated PortalHyprland.sh [issue #393](https://github.com/JaKooLit/Hyprland-Dots/issues/393)
@@ -24,7 +27,7 @@
 - small fix waybar update integration for Arch. Thanks to @ElectroPerf [#377](https://github.com/JaKooLit/Hyprland-Dots/pull/377)
 - Monitors.conf documentation update. Thanks to @AstralCookie [#381](https://github.com/JaKooLit/Hyprland-Dots/pull/381)
 
-> Thanks to these beautiful people for sponsoring
+> Thanks to these beautiful people for donating / sponsoring
 - @milankozlovic
 - @Spuxy
 
