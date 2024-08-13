@@ -1,6 +1,6 @@
 ## CHANGES
 
-#### v2.3.2 (development)
+#### v2.3.2
 > Changes / Updates:
 - updated and added some wallpaper effects
 - Some script/code cleanups
