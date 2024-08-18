@@ -171,3 +171,8 @@ sudo localectl set-locale LANG=en_US.UTF-8
 - You can force start when starting your system
 - `SUPER E` choose edit startup_apps
 - uncomment the last part of that file (remove #) `exec-once = $scriptsDir/PortalHyprland.sh`
+
+#### Dont like opacity? 
+- start from Hyprland-Dots v2.3.2
+- You can disable the opacity via editing opacity on window rules `~/.config/hypr/UserConfigs/WindowRules.conf` or(`SUPER E - edit Window-Rules`)
+- Or you can disable TEMPORARY the opacity of the active window with `SUPER ALT O`. Note that it is just temporary. Once your exit Hyprland with reboot or logout, window rule will take over over.
