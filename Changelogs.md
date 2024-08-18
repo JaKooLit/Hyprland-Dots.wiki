@@ -4,6 +4,7 @@
 > Changes / Updates:
 - disable background opacity on kitty config and let hyprland deal with background opacity via window rules
 - added SUPER ALT O to disable opacity to an active window
+- UserSettings.conf adjust for -git version? general: sensitivity and apply_sens_to_raw (to be verified) 18-Aug-2024
 
 #### v2.3.2
 > Changes / Updates:
