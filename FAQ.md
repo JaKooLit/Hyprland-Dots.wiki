@@ -32,6 +32,12 @@
 - Dark & Light wallpapers are placed in `~/Pictures/wallpapers/Dynamic-Wallpapers/`
 - If you want to change and make it permanent, edit `~.config/hypr/UserConfigs/Startup_Apps.conf`
 
+#### 💻 Changing hyprlock default background
+- By default, hyprlock background will NOT follow current wallpaper.
+- To change hyprlock background, set a preferred wallpaper using `SUPER W` . Once wallpaper change, `SUPER SHIFT W` . Choose desired wallpaper effects.
+- To set another wallpaper, edit `~/.config/hypr/hyprlock.conf` . Look for path under background. Edit as desired. [`LINK for Configuring Hyprlock`](https://wiki.hyprland.org/Hypr-Ecosystem/hyprlock/)
+- if you want to change the hyprlock background to follow current wallpaper, edit `~/.config/hypr/hyprlock.conf` change the line `path = $HOME/.config/hypr/wallpaper_effects/.wallpaper_modified` to `path = $HOME/.config/hypr/wallpaper_effects/.wallpaper_current` (this line will be added to v2.3.3)
+
 #### ♨️ Automatic wallpaper change 
 - Disabled by default from v2.2.13-1. You can re-enable by editing as stated below
 - By default, it is changing wallpaper every 30 mins. If you dont want that, you can edit `~.config/hypr/UserConfigs/Startup_Apps.conf`  with your favorite text editor or SUPER E , choose view Execs.conf . comment by adding # on exec-once = $SwwwRandom $WallpaperPath # random wallpaper switcher every 30 minutes. Reboot to take effect as logout does not work since the initial part of script (timer) is already loaded in system's memory
@@ -126,11 +132,6 @@
 - ~~the weather module on hyprlock gives about 3-5 seconds of delay.~~  fixed on Hyprland-Dots v2.2.11
 - configuration of hyprlock is in `~/.config/hypr/hyprlock.conf`
 [`hyprlock link`](https://wiki.hyprland.org/Hypr-Ecosystem/hyprlock/)
-
-#### 💻 Changing hyprlock default background
-- By default, hyprlock background is taking from the wallpaper effects.
-- To change hyprlock background, set a preferred wallpaper using `SUPER W` . Once wallpaper change, `SUPER SHIFT W` . Choose desired wallpaper effects.
-- To set another wallpaper, edit `~/.config/hypr/hyprlock.conf` . Look for path under background. Edit as desired. [`LINK for Configuring Hyprlock`](https://wiki.hyprland.org/Hypr-Ecosystem/hyprlock/)
 
 
 #### 🆕 Rofi not getting auto focus, or some weird things going on with rofi 
