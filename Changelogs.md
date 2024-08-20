@@ -6,6 +6,7 @@
 - added SUPER ALT O to disable opacity to an active window
 - UserSettings.conf adjust for -git version? general: sensitivity and apply_sens_to_raw (to be verified) 18-Aug-2024
 - added line for hyprlock config to choose current wallpaper option.
+- updated windowrule for ROG Control Center
 
 
 > MR
