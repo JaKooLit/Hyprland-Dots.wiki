@@ -1,5 +1,8 @@
 ## Keybindings
 
+>[!NOTE]
+> Super Key = Windows Key
+
 Some Default Keybinds
 <div align="left">
 
