@@ -1,7 +1,9 @@
 ## CHANGES
 
 #### v2.3.4 (development)
-
+> Changes / Updates:
+- animations: - Smoother animation
+- Decoration and Animations are on different file (UserDecorAnimations.conf)
 
 #### v2.3.3
 > Changes / Updates:
