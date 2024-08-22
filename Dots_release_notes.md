@@ -1,4 +1,18 @@
 Created this for easy reference rather than clicking each releases
+# v2.3.3
+This is actually more a HOTFIX than major release
+
+> Changes / Updates:
+- disabled background opacity on kitty config and let hyprland deal with background opacity via window rules
+- added SUPER ALT O to disable opacity to an active window
+- UserSettings.conf adjust for -git version? general: sensitivity and apply_sens_to_raw (to be verified) 18-Aug-2024
+- added line for hyprlock config to choose current wallpaper option.
+- updated windowrule for ROG Control Center
+
+
+> MR
+- added kitty-dropterm in waybar taskbar ignored list Thanks to @asunekants [#407](https://github.com/JaKooLit/Hyprland-Dots/pull/407)
+- nvim config double synchornization. Thanks to @MID3EE-ARCH [#386](https://github.com/JaKooLit/Hyprland-Dots/pull/408)
 
 # v2.3.2
 #### Changes / Updates:

@@ -1,6 +1,9 @@
 ## CHANGES
 
-#### v2.3.3 (development)
+#### v2.3.4 (development)
+
+
+#### v2.3.3
 > Changes / Updates:
 - disabled background opacity on kitty config and let hyprland deal with background opacity via window rules
 - added SUPER ALT O to disable opacity to an active window
