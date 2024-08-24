@@ -4,6 +4,7 @@
 > Changes / Updates:
 - animations: - Smoother animation
 - Decoration and Animations are on different file (UserDecorAnimations.conf)
+- fix cycle window when on group mode
 
 #### v2.3.3
 > Changes / Updates:
