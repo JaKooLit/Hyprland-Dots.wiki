@@ -6,6 +6,9 @@
 - Decoration and Animations are on different file (UserDecorAnimations.conf)
 - fix cycle window when on group mode
 
+> Thanks to these beautiful people for donating / sponsoring
+- Pain (Ko-Fi)
+
 #### v2.3.3
 > Changes / Updates:
 - disabled background opacity on kitty config and let hyprland deal with background opacity via window rules
