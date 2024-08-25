@@ -5,6 +5,7 @@
 - animations: - Smoother animation
 - Decoration and Animations are on different file (UserDecorAnimations.conf)
 - fix cycle window when on group mode
+- disabled rainbow colors in inactive window. Rainbow colors only appears on active or focused window
 
 > Thanks to these beautiful people for donating / sponsoring
 - Pain (Ko-Fi)

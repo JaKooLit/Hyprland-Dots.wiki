@@ -49,6 +49,7 @@
 - Make sure that once you do the changes, to rename the configs and styles. So you can easily copy over whenever there is an update.
 
 #### ♨️ Dont like Rainbow borders?
+- KooL's Dots v2.3.4, rainbow colors will only be on active or focused window. If you wanted rainbow colors in all window as before, edit `~/.config/hypr/UserScripts/RainbowBorders.sh`
 - KooL's Dots v2.3.1, will be offered as optional during copy / installation.
 - Simplest way is to delete `~/.config/hypr/UserScripts/RainbowBorders.sh`
 - if not, edit `~/.config/hypr/UserConfigs/Startup_Apps.conf` (Comment by adding # exec-once = $ScriptsDir/RainbowBorders.sh) & edit as well `~/.config/hypr/scripts/Refresh.sh` as well as `~/.config/hypr/scripts/RefreshNoWaybar.sh` 
