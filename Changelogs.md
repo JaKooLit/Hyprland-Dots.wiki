@@ -7,6 +7,9 @@
 - fix cycle window when on group mode
 - disabled rainbow colors in inactive window. Rainbow colors only appears on active or focused window
 
+> fixes from issues:
+- Laptop.conf mistypo fix [issue #412](https://github.com/JaKooLit/Hyprland-Dots/issues/412)
+
 > Thanks to these beautiful people for donating / sponsoring
 - Pain (Ko-Fi)
 
