@@ -1,9 +1,9 @@
 
-# <h3 align="center">
-#	<img src="https://github.com/JaKooLit/Telegram-Animated-Emojis/blob/main/Activity/Sparkles.webp" alt="Sparkles" width="38" height="38" />
-#	$${\color{red}Welcome \space \color{lightblue}to \space \color{orange}KooL's\space Hyprland-Dots\space wiki!}$$
-#	<img src="https://github.com/JaKooLit/Telegram-Animated-Emojis/blob/main/Activity/Sparkles.webp" alt="Sparkles" width="38" height="38" />
-# </h3>
+ <h3 align="center">
+	<img src="https://github.com/JaKooLit/Telegram-Animated-Emojis/blob/main/Activity/Sparkles.webp" alt="Sparkles" width="38" height="50" />
+    $${\color{red}Welcome \space \color{lightblue}to \space \color{orange}KooL's\space Hyprland-Dots\space wiki!}$$
+	<img src="https://github.com/JaKooLit/Telegram-Animated-Emojis/blob/main/Activity/Sparkles.webp" alt="Sparkles" width="38" height="50" />
+ </h3>
 
 ### 👉 This dots (released version) are being pulled by this Hyprland-Install Scripts
 
