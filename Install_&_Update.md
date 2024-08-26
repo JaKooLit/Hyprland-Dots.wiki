@@ -9,11 +9,11 @@
 
 - [Debian Trixie Linux](https://github.com/JaKooLit/Debian-Hyprland)
 
-- [Ubuntu 24.04 LTS Linux](https://github.com/JaKooLit/Debian-Hyprland/tree/Ubuntu-24.04-LTS)
+- [Ubuntu Linux](https://github.com/JaKooLit/Ubuntu-Hyprland)
 
 > [!NOTE]
-> Ubuntu 24.04 LTS Project
-- Just a small note regarding Ubuntu 24.04 - Hyprland project. This may not be updated as often as the Debian-Hyprland because history, LTS released version wont get much update on Hyprland depencies.
+> Ubuntu - Hyprland Project
+- Just a small note regarding Ubuntu Hyprland Github Project. Branches contains and as per Ubuntu Versions. Refer to branches Readme for installations
 
 ### 🔁 It is highly recommend, that in order to update to newer dot files (Hyprland-Dots), re-download and re-run the <distro>-Hyprland scripts above.
 - This is because to ensure that apps / packages are properly installed. You will get the latest released version of the dotfiles.

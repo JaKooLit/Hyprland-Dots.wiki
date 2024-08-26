@@ -1,4 +1,11 @@
-# $${\color{red}Welcome \space \color{lightblue}to \space \color{orange}KooL's\space Hyprland-Dots\space wiki!}$$
+<h3 align="center">
+	<img src="https://github.com/JaKooLit/Telegram-Animated-Emojis/blob/main/Activity/Sparkles.webp" alt="Sparkles" width="38" height="38" />
+	# $${\color{red}Welcome \space \color{lightblue}to \space \color{orange}KooL's\space Hyprland-Dots\space wiki!}$$
+	<img src="https://github.com/JaKooLit/Telegram-Animated-Emojis/blob/main/Activity/Sparkles.webp" alt="Sparkles" width="38" height="38" />
+</h3>
+
+<div align="center">
+
 
 ### 👉 This dots (released version) are being pulled by this Hyprland-Install Scripts
 
@@ -10,18 +17,18 @@
 
 - [Debian Trixie Linux](https://github.com/JaKooLit/Debian-Hyprland)
 
-- [Ubuntu 24.04 LTS Linux](https://github.com/JaKooLit/Debian-Hyprland/tree/Ubuntu-24.04-LTS)
+- [Ubuntu Linux](https://github.com/JaKooLit/Ubuntu-Hyprland)
 
 > [!NOTE]
-> Ubuntu 24.04 LTS Project
-- Just a small note regarding Ubuntu 24.04 - Hyprland project. This may not be updated as often as the Debian-Hyprland because history, LTS released version wont get much update on Hyprland depencies.  
+> Ubuntu - Hyprland Project
+- Just a small note regarding Ubuntu Hyprland Github Project. Branches contains and as per Ubuntu Versions. Refer to branches Readme for installations
 
 ### 👉 Most of the notable updates are posted on my youtube Channel. Please subscribe 😎
 - [LINK](https://www.youtube.com/@Ja.Koolit)
 
 
-#### 💥 Updates and changes, are posted on the changelog section
+### 💥 Updates and changes, are posted on the changelog section
 - [`Changelogs`](https://github.com/JaKooLit/Hyprland-Dots/wiki/Changelogs)
 
 
-#### 🔥 If you have additional questions or you cant find information anywhere within this WIKI including the subpages, that concerns these dotfiles or configurations, you can submit an issue on my github. Or you can reach me in or join my Discord Server - link https://discord.gg/9JEgZsfhex  
+### 🔥 If you have additional questions or you cant find information anywhere within this WIKI including the subpages, that concerns these dotfiles or configurations, you can submit an issue on my github. Or you can reach me in or join my Discord Server - link https://discord.gg/9JEgZsfhex  
