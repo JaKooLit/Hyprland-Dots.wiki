@@ -1,37 +1,27 @@
-#### [Home](Home)
+### [Home](Home)
 
-#### Installation and Update
+### Installation
 - **[Installation Copy & Update](./Install_&_Update)**
-
-#### Frequenctly Ask Questions
-- **[FAQ](./FAQ)**
-
-#### Additional Tips
-- **[TIPS](./TIPS)**
-
-#### Packages Required
 - **[Packages Required](./Packages_Required)**
 
-#### Keybinds
+### FAQ & TIPS
+- **[FAQ](./FAQ)**
+- **[TIPS](./TIPS)**
+
+### Keybinds
 - **[Keybinds](./Keybinds)**
 
-#### Known Issues
+### Known Issues & Notes to remember
 - **[Known Issues](./Known_Issues)**
-
-#### Changelogs
-- **[Changelogs](./Changelogs)**
-
-#### Release Notes
-- **[Release Notes](./Dots_release_notes)**
-
-#### Some Notes to remember
 - **[NOTES to remember](./Notes_to_remember)**
 
-#### Other Distros
+### Changelogs & Release Notes
+- **[Changelogs](./Changelogs)**
+- **[Release Notes](./Dots_release_notes)**
+
+### Other Distros
 - **[Other Distros](./Other_Distros)**
 
-#### Gallery
+### Gallery & Youtube Videos
 - **[Gallery](./Gallery)**
-
-#### Youtube Videos
 - **[Youtube Videos](./Youtube_Videos)**
