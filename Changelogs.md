@@ -6,6 +6,7 @@
 - Decoration and Animations are on different file (UserDecorAnimations.conf)
 - fix cycle window when on group mode
 - disabled rainbow colors in inactive window. Rainbow colors only appears on active or focused window
+- small addition to ENVariables.conf. Adding default editor (note: disabled by default)
 
 > fixes from issues:
 - Laptop.conf mistypo fix [issue #412](https://github.com/JaKooLit/Hyprland-Dots/issues/412)
