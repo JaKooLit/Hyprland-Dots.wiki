@@ -10,6 +10,7 @@
 
 > fixes from issues:
 - Laptop.conf mistypo fix [issue #412](https://github.com/JaKooLit/Hyprland-Dots/issues/412)
+- Screenshot area error [isse 415](https://github.com/JaKooLit/Hyprland-Dots/issues/415)
 
 > MR's
 -  window-rules: add zen browser and missioncenter. Thanks to @JohnRTitor [#413](https://github.com/JaKooLit/Hyprland-Dots/pull/413)
