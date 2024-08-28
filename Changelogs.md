@@ -27,10 +27,10 @@
 - added line for hyprlock config to choose current wallpaper option.
 - updated windowrule for ROG Control Center
 
-
-> MR
+> MR's
 - added kitty-dropterm in waybar taskbar ignored list Thanks to @asunekants [#407](https://github.com/JaKooLit/Hyprland-Dots/pull/407)
-- nvim config double synchornization. Thanks to @MID3EE-ARCH [#386](https://github.com/JaKooLit/Hyprland-Dots/pull/408)
+- nvim config double synchornization. Thanks to @MID3EE-ARCH [#408](https://github.com/JaKooLit/Hyprland-Dots/pull/408)
+- added New Waybar config and Style ` [TOP] Everforest and [Extra] EverForest ` - Thanks to @MID3EE-ARCH [#417](https://github.com/JaKooLit/Hyprland-Dots/pull/417)
 
 
 #### v2.3.2
