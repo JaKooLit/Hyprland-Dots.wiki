@@ -8,6 +8,9 @@
 - disabled rainbow colors in inactive window. Rainbow colors only appears on active or focused window
 - small addition to ENVariables.conf. Adding default editor (note: disabled by default)
 - return of background opacity on kitty.conf
+- new rofi menu
+<p align="center">
+    <img align="center" width="49%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Changelogs-Screenshots/v2.3.4/rofi-menu.png" /> 
 
 > fixes from issues:
 - Laptop.conf mistypo fix [issue #412](https://github.com/JaKooLit/Hyprland-Dots/issues/412)
@@ -15,6 +18,7 @@
 
 > MR's
 -  window-rules: add zen browser and missioncenter. Thanks to @JohnRTitor [#413](https://github.com/JaKooLit/Hyprland-Dots/pull/413)
+- added New Waybar config and Style ` [TOP] Everforest and [Extra] EverForest ` - Thanks to @MID3EE-ARCH [#417](https://github.com/JaKooLit/Hyprland-Dots/pull/417)
 
 > Thanks to these beautiful people for donating / sponsoring
 - Pain (Ko-Fi)
@@ -30,7 +34,6 @@
 > MR's
 - added kitty-dropterm in waybar taskbar ignored list Thanks to @asunekants [#407](https://github.com/JaKooLit/Hyprland-Dots/pull/407)
 - nvim config double synchornization. Thanks to @MID3EE-ARCH [#408](https://github.com/JaKooLit/Hyprland-Dots/pull/408)
-- added New Waybar config and Style ` [TOP] Everforest and [Extra] EverForest ` - Thanks to @MID3EE-ARCH [#417](https://github.com/JaKooLit/Hyprland-Dots/pull/417)
 
 
 #### v2.3.2
