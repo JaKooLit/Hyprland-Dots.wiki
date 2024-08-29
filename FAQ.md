@@ -43,7 +43,6 @@
 - By default, it is changing wallpaper every 30 mins. If you dont want that, you can edit `~.config/hypr/UserConfigs/Startup_Apps.conf`  with your favorite text editor or SUPER E , choose view Execs.conf . comment by adding # on exec-once = $SwwwRandom $WallpaperPath # random wallpaper switcher every 30 minutes. Reboot to take effect as logout does not work since the initial part of script (timer) is already loaded in system's memory
 - From Hyprland-Dots v2.2, the Automatic wallpaper script will not refresh waybar anymore. Means the wallust colors on waybars wont take effect. To quickly apply the wallust colors on waybar, you can press `SUPER ALT R` to refresh it.
 
-
 #### ♨️ Waybar modules are missing on some waybar layouts.
 - Every waybar layouts are unique. You need to add manually or reorganize the waybar modules according to your preference.
 - Make sure that once you do the changes, to rename the configs and styles. So you can easily copy over whenever there is an update.
@@ -67,7 +66,11 @@
 - or if you just want to disable it, edit your ~/.zshrc . Comment out (#) the pokemon part.
 
 #### ♨️ Dont like nano or kitty for Quick Editor or `Super E`? (quick editor)
-- edit ~/.config/hypr/UserScripts/QuickEdit.sh
+- Set your default EDITOR
+- edit `~/.config/hypr/UserConfigs/ENVariables.conf` add `env = EDITOR, vim` (will be introduced in KooL's Dots v2.3.4 but disabled by default)
+- or add in your .bashrc or .zshrc `export EDITOR=vim` 
+- above sample is making `vim` as default editor
+- Alternatively, - edit `~/.config/hypr/UserScripts/QuickEdit.sh`
 
 #### ♨️ Themes are broken when changing dark light or NO THEMES after installing even opted to install GTK Themes
 - Check contents of ~.themes and ~.icons . If no contents, you can download from here [`GTK Themes & Icons Link`](https://github.com/JaKooLit/GTK-themes-icons)
