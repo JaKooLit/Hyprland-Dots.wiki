@@ -38,7 +38,7 @@ Added Features
 | <kbd>Super</kbd> + <kbd>ALT</kbd> + <kbd>V</kbd> | Clipboard Manager (rofi) |
 | <kbd>Super</kbd> + <kbd>ALT</kbd> + <kbd>E</kbd> | Emoticons Menu (rofi) |
 | <kbd>Super</kbd> + <kbd>ALT</kbd> + <kbd>C</kbd> | Rofi-Calculator (rofi+qalculate-gtk) |
-| <kbd>Super</kbd> + <kbd>SHIFT</kbd> + <kbd>M</kbd> | RofiBeats - Online Music (rofi) |
+| <kbd>Super</kbd> + <kbd>SHIFT</kbd> + <kbd>M</kbd> | RofiBeats - Online / Offline Music (rofi + mpv) |
 | <kbd>Super</kbd> + <kbd>SHIFT</kbd> + <kbd>O</kbd> | Oh my ZSH theme switcher (rofi) |
 | <kbd>ALT_L</kbd> + <kbd>SHIFT</kbd> | Switch Keyboard Layout |
 | <kbd>Super</kbd> + <kbd>Shift</kbd> + <kbd>Enter</kbd> | Launch terminal Drop-Down emulator (pyprland |
