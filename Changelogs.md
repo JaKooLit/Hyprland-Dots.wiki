@@ -5,6 +5,7 @@
 - animations: - Smoother animation
 - Decoration and Animations are on different file (UserDecorAnimations.conf)
 - fix cycle window when on group mode
+- minor update rofi-beats
 - disabled rainbow colors in inactive window. Rainbow colors only appears on active or focused window
 - small addition to ENVariables.conf. Adding default editor (note: disabled by default)
 - return of background opacity on kitty.conf
