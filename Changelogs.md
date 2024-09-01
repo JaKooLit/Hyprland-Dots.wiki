@@ -9,7 +9,6 @@
 - disabled rainbow colors in inactive window. Rainbow colors only appears on active or focused window
 - small addition to ENVariables.conf. Adding default editor (note: disabled by default)
 - return of background opacity on kitty.conf
-- updated rofi-emoji (more emoji's)
 - new rofi menu layout / design
 <p align="center">
     <img align="center" width="49%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Changelogs-Screenshots/v2.3.4/rofi-menu.png" /> 
