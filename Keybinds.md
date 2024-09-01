@@ -31,7 +31,7 @@ Added Features
 | Keys | Action |
 | :--- | :--- |
 | <kbd>Super</kbd> + <kbd>Alt</kbd> + <kbd>L</kbd> | Toggle Dwindle or Master Layout |
-| <kbd>Super</kbd> + <kbd>Z</kbd> | Zoom Desktop (pyprland) |
+| <kbd>Super</kbd> + <kbd>Z</kbd> | Zoom Desktop (pyprland) (See note below -1) |
 | <kbd>Super</kbd> + <kbd>Shitf</kbd> + <kbd>B</kbd> | Toggle Blur |
 | <kbd>Super</kbd> + <kbd>SHIFT</kbd> + <kbd>G</kbd> | Gamemode (all animations off) |
 | <kbd>Super</kbd> + <kbd>S</kbd> | Google Search (rofi + browser) |
@@ -41,7 +41,7 @@ Added Features
 | <kbd>Super</kbd> + <kbd>SHIFT</kbd> + <kbd>M</kbd> | RofiBeats - Online / Offline Music (rofi + mpv) |
 | <kbd>Super</kbd> + <kbd>SHIFT</kbd> + <kbd>O</kbd> | Oh my ZSH theme switcher (rofi) |
 | <kbd>ALT_L</kbd> + <kbd>SHIFT</kbd> | Switch Keyboard Layout |
-| <kbd>Super</kbd> + <kbd>Shift</kbd> + <kbd>Enter</kbd> | Launch terminal Drop-Down emulator (pyprland |
+| <kbd>Super</kbd> + <kbd>Shift</kbd> + <kbd>Enter</kbd> | Drop down Terminal (pyprland) (See note below -2) |
 | <kbd>Super</kbd> + <kbd>A</kbd> | Windows Overview (ags) |
 | <kbd>Super</kbd> + <kbd>ALT</kbd> + <kbd>O</kbd> | Toggle Opaque (v2.3.3) |
 
@@ -101,6 +101,9 @@ Workspaces, Window related
 
 - All multimedia keys, Brightness controls, Airplane mode, should work OOB
 - `SUPER E` to view Additional Keybinds / View Hyprland Settings
+
+#### 📔	NOTES:
+- Note 1 & 2 (pyprland)- These features are not available for Debian and Ubuntu since pyprland does not work properly 
 
 <div align="right">
   <br>
