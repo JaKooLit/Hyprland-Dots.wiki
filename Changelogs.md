@@ -23,9 +23,6 @@
 -  window-rules: add zen browser and missioncenter. Thanks to @JohnRTitor [#413](https://github.com/JaKooLit/Hyprland-Dots/pull/413)
 - added New Waybar config and Style ` [TOP] Everforest and [Extra] EverForest ` - Thanks to @MID3EE-ARCH [#417](https://github.com/JaKooLit/Hyprland-Dots/pull/417)
 
-> Thanks to these beautiful people for donating / sponsoring
-- Pain (Ko-Fi)
-- @kurtlieber (github) 
 
 #### v2.3.3
 > Changes / Updates:
