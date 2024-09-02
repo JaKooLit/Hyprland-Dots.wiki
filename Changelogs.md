@@ -10,6 +10,7 @@
 - small addition to ENVariables.conf. Adding default editor (note: disabled by default)
 - return of background opacity on kitty.conf
 - added in gamemode to disable opacity
+- enhanced rofi-emoji. now with extra emojis
 - new rofi menu layout / design
 <p align="center">
     <img align="center" width="49%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Changelogs-Screenshots/v2.3.4/rofi-menu.png" /> 
