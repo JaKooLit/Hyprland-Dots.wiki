@@ -1,6 +1,6 @@
 ## CHANGES
 
-#### v2.3.4 (development)
+#### v2.3.4
 > Changes / Updates:
 - animations: - Smoother animation
 - Decoration and Animations are on different file (UserDecorAnimations.conf)
@@ -25,6 +25,7 @@
 
 > Thanks to these beautiful people for donating / sponsoring
 - Pain (Ko-Fi)
+- @kurtlieber (github) 
 
 #### v2.3.3
 > Changes / Updates:
