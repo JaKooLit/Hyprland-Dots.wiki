@@ -115,8 +115,9 @@
 - make sure that it does not conflict with other pre-defined keybinds in `~/.config/hypr/configs/Keybinds.conf`. If you think that I should change the pre-defined Keybinds due to conflict with i.e Global Shortcuts, let me know through github or on my Discord Server. Make sure to present a valid argument
 - Starting v2.2.2 add your own keybinds in `~/.config/hypr/UserConfigs/UserKeybinds.conf`
 
-#### 🎼 cava does not work
+#### 🎼 Cava and Waybar Cava does not work
 - unmute the mic
+- For Arch Linux and Arch Linux based distros, try switching over to `cava-git`
 
 #### ⌛ Automatic Screenlock
 - by default, it is configured that screen will lock in 10 mins.
