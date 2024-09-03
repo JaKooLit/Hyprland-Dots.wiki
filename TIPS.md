@@ -1,69 +1,29 @@
 ## TIPS & TRICKS
-#### 👋 Welcome to my Hyprland help, and tips and tricks #
+#### 👋 Welcome to my KooL's Dots Tips and Tricks #
 
 > [!TIP]
 > Before changing any files or configuration, it is advisable to create a back-up. So you can easily revert back to original settings if things goes sideways.
 - i.e. `cp fileName.conf fileName.bak`
 
 
-#### ⌨️ Common Operation Keys
-  >> Super = Windows Key
-
-- common operations
-  - > Super Shift   H        *keyhint* (Keyhints)
-  - > Super         Return   *term* (`kitty`)
-  - > Super         Q        *quit* (closes (not kills) the active window)
-  - > Super Shift   Q        *quit* (closes a specified window)
-  - > Super         D        *show app menu* (`rofi`)
-  - > Super         F        *full screen*
-  
-- applications shortcuts
-  - > Super         T		  *file manager* (`thunar`) - if you chose to install
-    
-- container layout
-  - > Super   Shift   F           *toggle tiling/floating mode*
-  - > Super  Alt     F           *toggle all windows in float mode*
-  - > Super  left mouse button   *move window*
-  - > Super  right mouse button  *resize window* (note! only in float mode)
-
-- workspaces
-  - > Super 1 .. 0         *switch to workspace 1 .. 10*
-  - > Super Shift 1 .. 0   *move (follow) container to workspace 1 .. 10*
-  - > Super CTRL  1 .. 0   *move (silent) container to workspace 1 .. 10*
-  - > Super Tab            *cycle through workspaces*
-  - > Super Shift Tab      *cycle previous workspaces*
-
-- waybar
-  - > Super Ctrl     B     *waybar style* (waybar)
-  - > Super Alt      B     *waybar layout* (waybar)
-  - > Super          B     *Hide / Unhide Waybar* (waybar)
-
-- refresh waybar, swaync, rofi
-  - > Super Alt      R     *reloads waybar, rofi, swaync, ags*
-- These are only some. All keybinds are located in  *~/.config/hypr/configs/Keybinds.conf*
-
+#### ⌨️ KEYBINDS
+<div align="right">
+  <br>
+  <a href="https://github.com/JaKooLit/Hyprland-Dots/wiki/Keybinds"><kbd> <br> KEYBINDS ⌨ <br> </kbd></a>
+</div>
 
 #### 🖼️ wallpaper / styling stuff
   - > CTRL    ALT     w       *wallpaper shuffle* (right click on wallpaper   waybar module)
   - > Super           w       *wallpaper select* (click on wallpaper waybar    module) add more wallpaper in ~/Pictures/wallpapers  
   - right click on update   waybar module  *wallpaper cycle using swww* 
   - for the wallpaper styles and configurations, you can watch my video about it *https://youtu.be/6ZGzOjMJBe4*
-  - scripts for wallpaper stuff are located in *~/.config/hypr/UserScripts* file names  `WallpaperAutoChange.sh` `WallpaperSelect.sh` `WallpaperRandom.sh` (first one for automatic wallpaper changed every 15 mins)
+  - scripts for wallpaper stuff are located in *~/.config/hypr/UserScripts* file names  `WallpaperAutoChange.sh` `WallpaperSelect.sh` `WallpaperRandom.sh` `WallpaperEffects.sh`
   - if your wallpapers are on a different path, edit the scripts above.
 
 
 #### 💻 Monitor, executables, keybindings, window rules, 
   - files are located in *~/.config/hypr/UserConfigs* . View with SUPER E
-  - Keybindings file is located here *~/.config/hypr/UserConfigs/UserKeybinds.conf*
-
-
-#### 🖼️ Taking Screen shots (you may need to hold down the function (`fn`) key. You can change keybinds in *~/.config/hypr/UserConfigs/UserKeybinds.conf*)
-  - Super PrintScr(button)       *full screenshot*
-  - Super Shift PrintSrc(button) *active window screenshot*         
-  - Super CTRL SHIFT PrintScr    *full screenshot + timer (5s)*
-  - Super CTRL Alt PrintScr      *full screenshot + timer (10s)*
-  - Super Shift S                *screenshot with swappy*
-
+  - Keybindings file is located here *~/.config/hypr/UserConfigs/UserKeybinds.conf* & *~/.config/hypr/configs/Keybinds.conf*
 
 #### 🎗️ clipboard manager (cliphist)
   - Super Alt V   *launch the rofi menu of clipboard manager* 
@@ -171,5 +131,4 @@
 
 
 #### 🔒 hypridle and hyprlock
-  - hypridle and hyprlock still a fairly new packages designed for Hyprland. 
-  - All configs are in  `~/.config/hypr/`. hypridle.conf and hyprlock.conf . Edit as you see fit for you   
+  - All configs are in  `~/.config/hypr/`. `hypridle.conf` and `hyprlock.conf` . Edit as you see fit for you   

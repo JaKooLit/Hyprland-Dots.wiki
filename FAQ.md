@@ -1,5 +1,9 @@
 ## ❓ Some FAQ on KooL Hyprland-Dots
 
+> [!TIP]
+> Before changing any files or configuration, it is advisable to create a back-up. So you can easily revert back to original settings if things goes sideways.
+- i.e. `cp fileName.conf fileName.bak`
+
 #### 🙋 How to uninstall this 
 - As stated on each readme on Distro-hyprland install scripts
 > [!IMPORTANT]
