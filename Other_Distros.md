@@ -6,6 +6,11 @@ Other Distros:
 ### 💨 Will this work on NixOS?
 - Make sure to install / configure NixOS accordingly. List of the apps required are stated on this wiki [`LINK`](https://github.com/JaKooLit/Hyprland-Dots/wiki/Packages_Required)
 - my NixOS configs [`LINK`](https://github.com/JaKooLit/NixOS-configs)
+
+> [!NOTE]
+> My NixOS configs above are with flakes and Grub as bootloader!
+
+- GTK Themes and Icons [`LINK`](https://github.com/JaKooLit/GTK-themes-icons)
 - Make sure you have `services.envfs.enable = true` on your configuration.nix else most scripts wont work.
 - If you dont like to add that, change all the scripts in `~/.config/hypr/scripts` shebangs to `#!/usr/bin/env bash` from `#!/bin/bash`
 - I highly recommend to use unstable channel. Stable channel have old packages
