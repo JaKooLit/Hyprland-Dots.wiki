@@ -11,6 +11,8 @@
 
 - [Arch-Linux](https://github.com/JaKooLit/Arch-Hyprland)
 
+- [NixOS](https://github.com/JaKooLit/NixOS-Hyprland)
+
 - [OpenSUSE Tumbleweed](https://github.com/JaKooLit/OpenSuse-Hyprland)
 
 - [Debian Trixie Linux](https://github.com/JaKooLit/Debian-Hyprland)

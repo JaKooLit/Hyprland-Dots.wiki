@@ -4,6 +4,11 @@ Other Distros:
 - See there [`Copy and Update Wiki`](https://github.com/JaKooLit/Hyprland-Dots/wiki/Install_&_Update)
 
 ### 💨 Will this work on NixOS?
+- 07 Sept 2024 - Official launch of NixOS Hyprland :) [NixOS-Hyprland](https://github.com/JaKooLit/NixOS-Hyprland)
+
+<details>
+<summary align=center>👉🏻 Previous Post about using this dots for NixOS </summary>
+
 - Make sure to install / configure NixOS accordingly. List of the apps required are stated on this wiki [`LINK`](https://github.com/JaKooLit/Hyprland-Dots/wiki/Packages_Required)
 - my NixOS configs [`LINK`](https://github.com/JaKooLit/NixOS-configs)
 
@@ -17,6 +22,8 @@ Other Distros:
 - Polkit setup was abit pain to setup in NixOS. However, a recommended Polkit to install is `polkit_gnome`. Copy.sh will detect if you are running NixOS and will edit `~/.config/hypr/UserConfigs/Startup_Apps.conf` accordingly.
 
 <img align="center" width="100%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Hyprland-ScreenShots/NixOS/NixOS-Jul2024.png" />
+
+</details>
 
 ### 🧞 Will this work on Gentoo?
 - Yes. I am using same configs on my Gentoo (systemd). Install the packages-required stated on this wiki.
