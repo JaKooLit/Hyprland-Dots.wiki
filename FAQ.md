@@ -95,6 +95,9 @@
 #### ♨️ Keyboard shortcuts or customized Keybinds are broken! 
 - copy over your previous Keybinds.conf from the hypr-backups in `~/.config/hypr/Userconfigs` 
 
+#### ⌨ Keyboard switching issue for multiple keyboard layouts
+- This [`POST`](https://github.com/JaKooLit/Hyprland-Dots/issues/422) maybe a fix
+
 #### ♨️ Wallust color changed on tty or kitty
 - starting Hyprland-Dots v2.2.11, the tty and kitty wallust color change are disabled by default. 
 - by running wallust run /path/wallpaper, it will change the tty immediately. To make it permanent, edit `~/.config/wallust/wallust.toml` . This will overwrite kitty.conf so change the settings or put your kitty configs, along with color palette in `~/.config/wallust/templates/kitty.conf`
