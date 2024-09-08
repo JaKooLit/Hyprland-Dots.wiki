@@ -3,6 +3,7 @@
 #### v2.3.5-D (development) - yep I know odd version. Its for me to determine if it is still development
 > Changes / Updates:
 - added org.mozilla.firefox into waybar module workspaces#rw since fedora decided to name it like that (phew)
+- minor waybar [TOP]-minimal - Long tweak
 
 #### v2.3.4
 > Changes / Updates:
