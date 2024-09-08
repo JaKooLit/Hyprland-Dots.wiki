@@ -195,3 +195,13 @@ sudo localectl set-locale LANG=en_US.UTF-8
 - after you adjust your monitor scaling to your liking, you can tweak AGS overview.
 - edit `~/.config/ags/user_options.js` under `overview:scale` line 9. Change 0.1 to 0.2. Think of it as 0.1 as 100%. 
 - after editing and saving, `SUPER ALT R` to refresh and `SUPER A` to test. Adjust it to your preferrence
+
+#### 🗒️ Neovim error when opening via thunar
+<p align="center">
+    <img align="center" width="49%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Errors/error-nvim.png" /> 
+
+- edit neovim.desktop either in `~/.local/share/applications or /usr/share/applications` 
+```
+Exec=kitty nvim %F
+Terminal=false
+```
