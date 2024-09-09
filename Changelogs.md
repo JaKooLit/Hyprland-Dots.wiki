@@ -4,6 +4,7 @@
 > Changes / Updates:
 - added org.mozilla.firefox into waybar module workspaces#rw since fedora decided to name it like that (phew)
 - minor waybar [TOP]-minimal - Long tweak
+- added keep aspect ration for PIP window rule
 
 #### v2.3.4
 > Changes / Updates:
