@@ -96,6 +96,8 @@ Workspaces, Window related
 | <kbd>Super</kbd> + <kbd>CTRL</kbd> + <kbd>[0-9]</kbd> | Move focused window to a relative workspace (silent) |
 | <kbd>Super</kbd> + <kbd>Shift</kbd> + <kbd>U</kbd> | Move to special workspace |
 | <kbd>Super</kbd> + <kbd>U</kbd> | toggle special workspace |
+| <kbd>Super</kbd> + <kbd>mouse-right-click</kbd> | resize window (only applicable to floating window) |
+| <kbd>Super</kbd> + <kbd>mouse-left-click</kbd> | move window (only applicable to floating window) |
 </div>
 
 
