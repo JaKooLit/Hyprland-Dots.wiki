@@ -1,5 +1,20 @@
 Created this for easy reference rather than clicking each releases
 
+# v2.3.5
+Decide to release a new dots version cause I will state on the release which version of Hyprland would be.
+
+This would be alot easier for me which Dots version for Debian and Ubuntu I would assign in the future, in which btw, at the time of writing, they are still on Hyprland v0.41.2.. Im guessing they are having hard time to adopt aquamarine.. (perhaps)
+
+Well not so much changes here. Only a couple of fixes
+
+> Changes / Updates:
+- added org.mozilla.firefox into waybar module workspaces#rw since fedora decided to name it like that (phew)
+- minor waybar [TOP]-minimal - Long tweak
+- added keep aspect ration for PIP window rule
+
+> fixes from issues:
+- updated switchkeyboard layout [issue #422](https://github.com/JaKooLit/Hyprland-Dots/issues/422)
+
 # v2.3.4
 Alright folks, I was actually waiting for Vaxry to release a new Hyprland but Im guessing himself and his team are just busy squashing bugs.
 

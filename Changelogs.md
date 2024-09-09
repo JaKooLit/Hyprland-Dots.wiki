@@ -1,10 +1,15 @@
 ## CHANGES
 
-#### v2.3.5-D (development) - yep I know odd version. Its for me to determine if it is still development
+#### v2.3.5
 > Changes / Updates:
 - added org.mozilla.firefox into waybar module workspaces#rw since fedora decided to name it like that (phew)
 - minor waybar [TOP]-minimal - Long tweak
 - added keep aspect ration for PIP window rule
+
+> fixes from issues:
+- updated switchkeyboard layout [issue #422](https://github.com/JaKooLit/Hyprland-Dots/issues/422)
+
+
 
 #### v2.3.4
 > Changes / Updates:
