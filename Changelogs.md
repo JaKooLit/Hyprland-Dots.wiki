@@ -1,5 +1,9 @@
 ## CHANGES
 
+#### v2.3.5-D (development)
+> Changes / Updates:
+- Separated waybar workspaces modules to "shorten" a bit the main waybar modules file 
+
 #### v2.3.5
 > Changes / Updates:
 - added org.mozilla.firefox into waybar module workspaces#rw since fedora decided to name it like that (phew)
@@ -8,8 +12,6 @@
 
 > fixes from issues:
 - updated switchkeyboard layout [issue #422](https://github.com/JaKooLit/Hyprland-Dots/issues/422)
-
-
 
 #### v2.3.4
 > Changes / Updates:
