@@ -3,6 +3,7 @@
 #### v2.3.5-D (development)
 > Changes / Updates:
 - Separated waybar workspaces modules to "shorten" a bit the main waybar modules file 
+- some wallust templates updates
 
 #### v2.3.5
 > Changes / Updates:
