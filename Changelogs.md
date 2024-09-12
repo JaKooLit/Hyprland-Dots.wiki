@@ -4,6 +4,8 @@
 > Changes / Updates:
 - Separated waybar workspaces modules to "shorten" a bit the main waybar modules file 
 - some wallust templates updates
+- workspaces animation now enabled.
+- rofi compact.rasi enabled scroll bar by default
 
 #### v2.3.5
 > Changes / Updates:
