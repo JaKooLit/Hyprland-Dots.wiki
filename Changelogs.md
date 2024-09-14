@@ -1,12 +1,19 @@
 ## CHANGES
 
-#### v2.3.5-D (development)
+#### v2.3.6 (development)
 > Changes / Updates:
 - Separated waybar workspaces modules to "shorten" a bit the main waybar modules file 
 - some wallust templates updates
 - workspaces animation now enabled.
 - rofi compact.rasi enabled scroll bar by default
 - waybar module inihibitor have now tooltip. However, custom-hypridle module still there for killing hypridle instead
+
+> fixes from issues:
+- updated swaync icon disappearing [`issue #435`](https://github.com/JaKooLit/Hyprland-Dots/issues/435)
+
+> MR's
+- AGS overview respect monitor scale. Huge Thanks to @threehymns [`MR #434`](https://github.com/JaKooLit/Hyprland-Dots/pull/434)
+
 
 #### v2.3.5
 > Changes / Updates:
@@ -15,12 +22,7 @@
 - added keep aspect ration for PIP window rule
 
 > fixes from issues:
-- updated switchkeyboard layout [issue #422](https://github.com/JaKooLit/Hyprland-Dots/issues/422)
-
-
-> MR's
-- AGS overview respect monitor scale. Huge Thanks to @threehymns [#434](https://github.com/JaKooLit/Hyprland-Dots/pull/434)
-
+- updated switchkeyboard layout [`issue #422`](https://github.com/JaKooLit/Hyprland-Dots/issues/422)
 
 #### v2.3.4
 > Changes / Updates:
