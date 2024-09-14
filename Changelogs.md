@@ -18,6 +18,11 @@
 > fixes from issues:
 - updated switchkeyboard layout [issue #422](https://github.com/JaKooLit/Hyprland-Dots/issues/422)
 
+
+> MR's
+- AGS overview respect monitor scale. Huge Thanks to @threehymns [#434](https://github.com/JaKooLit/Hyprland-Dots/pull/434)
+
+
 #### v2.3.4
 > Changes / Updates:
 - animations: - Smoother animation
