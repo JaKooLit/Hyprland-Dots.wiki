@@ -6,8 +6,7 @@
 - some wallust templates updates
 - workspaces animation now enabled.
 - rofi compact.rasi enabled scroll bar by default
-- waybar module custom-hypridle added which kills hypridle. This is alternative to waybar's idle_inhibitor. since cant add custom tooltip to it
-- waybar configs, styles and modules re-worked due to addition of custom-hypridle
+- waybar module inihibitor have now tooltip. However, custom-hypridle module still there for killing hypridle instead
 
 #### v2.3.5
 > Changes / Updates:
