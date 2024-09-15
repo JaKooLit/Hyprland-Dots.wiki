@@ -7,6 +7,10 @@
 - workspaces animation now enabled.
 - rofi compact.rasi enabled scroll bar by default
 - waybar module inihibitor have now tooltip. However, custom-hypridle module still there for killing hypridle instead
+- new default wallpaper
+- wlogout script minor tweak
+- explicit sync will not be disabled anymore if nvidia is detected
+- env = GDK_SCALE,1 will be enabled by default
 
 > fixes from issues:
 - updated swaync icon disappearing [`issue #435`](https://github.com/JaKooLit/Hyprland-Dots/issues/435)
