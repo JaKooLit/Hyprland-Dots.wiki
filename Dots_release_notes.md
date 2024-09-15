@@ -1,4 +1,41 @@
 Created this for easy reference rather than clicking each releases
+# v2.3.6
+I was gonna wait for new waybar 0.11.0 to be released to public but my initial test, its all still fine :)
+
+I am releasing this dots as I will gonna work on moving to matugen do ditch wallust. Lately I found out that for "modified wallpaper" by imagemagick, wallust give "Error: Image should at least have two different pixel colors." The F was that? for a black and white wallpaper there is white and black.. oh of course grey color....
+
+This week, I have concentrated on tweaking my Distro-Hyprland install scripts project. Thanks to @dwilliam62 for all the critics and ideas :)
+
+Anyway, I am proud to present my Distro Hyprland install-scripts tweaked :) These Distro-Hyprland install scripts will not check for the essential packages to be checked at the end of install script to check if the essential packages, which can be defined of course :), are installed to have Hyprland and of course KooL's dots up and running nicely :)
+
+Unfortunately, I couldnt tweak more the Ubuntu-Hyprland 24.04 because Ubuntu will NOT backport packages into it, so as usual, not so much changes everything have to be build from source. Dont worry, Ubuntu 24.10-Hyprland install script is ready for it, which is better in terms as most of the packages are now being pulled from Ubuntu-Repo. Most notable change was nwg-look, which was originally offered as optional are now in Debian Trixie and SID and Ubuntu 24.10 Universe repo.
+
+Anyway, looking forward in the future here are plans so far:
+- Moving away from Wallust to Matugen. Unless you have a better option, please let me know.. 
+- After matugen maybe I will port Hyprpanel by Jas Singh 
+
+BUT... I will be travelling again soon so dont expect much though.. Anyway, I will allocate perhaps an hour everyday for the update.
+
+Final notes:
+I would like to thank all for the contributions. PR's or MR's, ideas, bug reports via github and discord.
+
+> Changes / Updates:
+- Separated waybar workspaces modules to "shorten" a bit the main waybar modules file 
+- some wallust templates updates
+- workspaces animation now enabled.
+- rofi compact.rasi enabled scroll bar by default
+- waybar module inihibitor have now tooltip. However, custom-hypridle module still there for killing hypridle instead
+- new default wallpaper
+- wlogout script minor tweak
+- explicit sync will not be disabled anymore if nvidia is detected
+- env = GDK_SCALE,1 will be enabled by default
+
+> fixes from issues:
+- updated swaync icon disappearing [`issue #435`](https://github.com/JaKooLit/Hyprland-Dots/issues/435)
+
+> MR's
+- AGS overview respect monitor scale. Huge Thanks to @threehymns [`MR #434`](https://github.com/JaKooLit/Hyprland-Dots/pull/434)
+
 
 # v2.3.5
 Decide to release a new dots version cause I will state on the release which version of Hyprland would be.

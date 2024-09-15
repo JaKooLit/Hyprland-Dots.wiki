@@ -1,6 +1,6 @@
 ## CHANGES
 
-#### v2.3.6 (development)
+#### v2.3.6
 > Changes / Updates:
 - Separated waybar workspaces modules to "shorten" a bit the main waybar modules file 
 - some wallust templates updates
