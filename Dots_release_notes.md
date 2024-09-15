@@ -1,20 +1,23 @@
 Created this for easy reference rather than clicking each releases
 # v2.3.6
-I was gonna wait for new waybar 0.11.0 to be released to public but my initial test, its all still fine :)
+This might be the last release where Wallust is used as a color-palette generator. Lately I found an issue but I could find a work around. More on it below
+
+Originally, I was gonna wait for new waybar 0.11.0 to be released to public but my initial test, its all still fine :)
 
 I am releasing this dots as I will gonna work on moving to matugen do ditch wallust. Lately I found out that for "modified wallpaper" by imagemagick, wallust give "Error: Image should at least have two different pixel colors." The F was that? for a black and white wallpaper there is white and black.. oh of course grey color....
 
 This week, I have concentrated on tweaking my Distro-Hyprland install scripts project. Thanks to @dwilliam62 for all the critics and ideas :)
 
-Anyway, I am proud to present my Distro Hyprland install-scripts tweaked :) These Distro-Hyprland install scripts will not check for the essential packages to be checked at the end of install script to check if the essential packages, which can be defined of course :), are installed to have Hyprland and of course KooL's dots up and running nicely :)
+Anyway, I am proud to present my Distro Hyprland install-scripts are all now tweaked :) These Distro-Hyprland install scripts will now check for the essential packages to be checked at the end of installation, which can be defined of course :), are installed to have Hyprland and of course KooL's Dots up and running nicely :)
 
-Unfortunately, I couldnt tweak more the Ubuntu-Hyprland 24.04 because Ubuntu will NOT backport packages into it, so as usual, not so much changes everything have to be build from source. Dont worry, Ubuntu 24.10-Hyprland install script is ready for it, which is better in terms as most of the packages are now being pulled from Ubuntu-Repo. Most notable change was nwg-look, which was originally offered as optional are now in Debian Trixie and SID and Ubuntu 24.10 Universe repo.
+Unfortunately, I could'nt tweak more the Ubuntu-Hyprland 24.04 because Ubuntu will NOT backport packages into it, so as usual, not so much changes everything have to be build from source. Dont worry, Ubuntu 24.10-Hyprland install script is ready for it, which is better in terms as most of the packages are now being pulled from Ubuntu universe Repo. Most notable change was nwg-look, which was originally offered as optional are now in Debian Trixie and SID and Ubuntu 24.10 Universe repo. Fedora-Hyprland will also now pull from a copr repo. This nwg-look building has now been significantly reduced!
 
 Anyway, looking forward in the future here are plans so far:
 - Moving away from Wallust to Matugen. Unless you have a better option, please let me know.. 
 - After matugen maybe I will port Hyprpanel by Jas Singh 
 
-BUT... I will be travelling again soon so dont expect much though.. Anyway, I will allocate perhaps an hour everyday for the update.
+BUT..................
+I will be travelling again soon so dont expect much though.. Anyway, I will allocate perhaps an hour everyday for the update.
 
 Final notes:
 I would like to thank all for the contributions. PR's or MR's, ideas, bug reports via github and discord.
