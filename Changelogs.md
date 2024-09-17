@@ -1,5 +1,10 @@
 ## CHANGES
 
+#### v2.3.6-D
+> Changes / Updates:
+- hyprland-workspace#rw update
+
+
 #### v2.3.6, v2.3.6-1, v2.3.6-2
 > Changes / Updates:
 - Separated waybar workspaces modules to "shorten" a bit the main waybar modules file 
