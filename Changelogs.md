@@ -1,5 +1,9 @@
 ## CHANGES
 
+#### v2.3.6-D
+> Changes / Updates:
+- minor changes on rofi
+
 #### v2.3.6
 > Changes / Updates:
 - Separated waybar workspaces modules to "shorten" a bit the main waybar modules file 
