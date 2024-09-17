@@ -1,10 +1,6 @@
 ## CHANGES
 
-#### v2.3.6-D
-> Changes / Updates:
-- minor changes on rofi
-
-#### v2.3.6
+#### v2.3.6, v2.3.6-1, v2.3.6-2
 > Changes / Updates:
 - Separated waybar workspaces modules to "shorten" a bit the main waybar modules file 
 - some wallust templates updates
@@ -15,6 +11,7 @@
 - wlogout script minor tweak
 - explicit sync will not be disabled anymore if nvidia is detected
 - env = GDK_SCALE,1 will be enabled by default
+- minor change on rofi theming
 
 > fixes from issues:
 - updated swaync icon disappearing [`issue #435`](https://github.com/JaKooLit/Hyprland-Dots/issues/435)
