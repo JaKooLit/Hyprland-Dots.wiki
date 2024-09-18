@@ -31,7 +31,7 @@ cd Hyprland-Dots
 ```
 
 After cloning and CD into Hyprland-Dots
-to copy from upstream (pre-release)
+to copy from main or upstream
 ```bash
 chmod +x copy.sh
 ./copy.sh

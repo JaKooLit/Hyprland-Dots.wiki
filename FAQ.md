@@ -192,11 +192,6 @@ sudo localectl set-locale LANG=en_US.UTF-8
 
 #### 💥 AGS Overview too wide or too small
 - fixed by PR [`#434`](https://github.com/JaKooLit/Hyprland-Dots/pull/434)
-- will be implemented on next Hyprland-Dots release
-- ~~This normally happens on a >1440p resolution or those with Ultra wide display~~
-- ~~after you adjust your monitor scaling to your liking, you can tweak AGS overview.~~
-- ~~edit `~/.config/ags/user_options.js` under `overview:scale` line 9. Change 0.1 to 0.2. Think of it as 0.1 as 100%.~~ 
-- ~~after editing and saving, `SUPER ALT R` to refresh and `SUPER A` to test. Adjust it to your preferrence~~
 
 #### 🗒️ Neovim error when opening via thunar
 <p align="center">

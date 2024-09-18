@@ -5,7 +5,7 @@
 	<img src="https://github.com/JaKooLit/Telegram-Animated-Emojis/blob/main/Activity/Sparkles.webp" alt="Sparkles" width="38" height="50" />
  </h3>
 
-### 👉 This dots (released version) are being pulled by this Hyprland-Install Scripts
+### 👉 These dotfiles or configurations are being pulled by these Hyprland-Install Scripts
 
 - [Fedora-Linux](https://github.com/JaKooLit/Fedora-Hyprland)
 
