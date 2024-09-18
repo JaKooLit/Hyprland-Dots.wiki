@@ -1,9 +1,12 @@
 ## CHANGES
 
-#### v2.3.6-D
+#### v2.3.7
 > Changes / Updates:
 - hyprland-workspace#rw update
+- added mate-polkit agent (polkit-gnome is not available for fedora 41)
 
+> fixes / done from issues
+- added thorium-browser window rules [Enhancement #448](https://github.com/JaKooLit/Hyprland-Dots/issues/448)
 
 #### v2.3.6, v2.3.6-1, v2.3.6-2
 > Changes / Updates:
