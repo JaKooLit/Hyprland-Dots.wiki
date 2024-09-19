@@ -1,8 +1,14 @@
 ## CHANGES
 
 #### v2.3.7
+#### v2.3.7
 > Changes / Updates:
 - hyprland-workspace#rw update
+- initial wallpaper, waybar style changed
+- small tweak on wallust.toml
+- minor tweak rofi design
+- nvim will not be offered to be copied anymore. However, nvim config remains on config
+- minor tweaks on workspaces#rw
 - added mate-polkit agent (polkit-gnome is not available for fedora 41)
 
 > fixes / done from issues
