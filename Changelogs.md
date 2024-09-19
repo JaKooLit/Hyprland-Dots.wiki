@@ -10,6 +10,9 @@
 - minor tweaks on workspaces#rw
 - added mate-polkit agent (polkit-gnome is not available for fedora 41)
 
+> Changes / Updates (on development branch)
+- Waybar Overhaul - Introducing Default v4, with app drawer function. Custom, Groups are taken out from the main waybar modules
+
 > fixes / done from issues
 - added thorium-browser window rules [Enhancement #448](https://github.com/JaKooLit/Hyprland-Dots/issues/448)
 
