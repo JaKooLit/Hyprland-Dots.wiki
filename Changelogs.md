@@ -1,7 +1,6 @@
 ## CHANGES
 
 #### v2.3.7
-#### v2.3.7
 > Changes / Updates:
 - hyprland-workspace#rw update
 - initial wallpaper, waybar style changed
