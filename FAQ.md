@@ -171,7 +171,9 @@ or this might help ['Arch Wiki Backlight'](https://wiki.archlinux.org/title/Back
 
 
 edit `/etc/locale.conf` and add
-``` LANG=en_US.UTF-8  ```
+``` 
+LANG=en_US.UTF-8  
+```
 
 alternatively, run:
 
