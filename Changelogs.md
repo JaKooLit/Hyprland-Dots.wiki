@@ -1,4 +1,4 @@
-## CHANGES
+## CHANGELOG
 
 #### v2.3.7
 > Changes / Updates:
@@ -10,13 +10,10 @@
 - minor tweaks on workspaces#rw
 - added mate-polkit agent (polkit-gnome is not available for fedora 41)
 
-> Changes / Updates (on development branch)
-- Waybar Overhaul - Introducing Default v4 module, with app drawer function. Custom, Groups are taken out from the main waybar modules
-- new Keyboard shortcut - SUPER SHIFT K, to launch searchable keybinds which uses rofi. Can also be launch via right click on Hint Button.
-- minor hyprlock color adjustments
-
-> fixes / done from issues
+> fixes / done from issues & discussions
 - added thorium-browser window rules [Enhancement #448](https://github.com/JaKooLit/Hyprland-Dots/issues/448)
+- wallust not generating monochrome wallpapers [Discussion #450](https://github.com/JaKooLit/Hyprland-Dots/discussions/450)
+
 
 #### v2.3.6, v2.3.6-1, v2.3.6-2
 > Changes / Updates:
