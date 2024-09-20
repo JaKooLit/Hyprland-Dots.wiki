@@ -168,9 +168,17 @@ or this might help ['Arch Wiki Backlight'](https://wiki.archlinux.org/title/Back
     <img align="center" width="49%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Errors/waybar-caba.png" />
 
 - This is because LANG on locale was not set. You can set your system locale by
+
+
+edit `/etc/locale.conf` and add
+``` LANG=en_US.UTF-8  ```
+
+alternatively, run:
+
 ```
 sudo localectl set-locale LANG=en_US.UTF-8
 ```
+
 - set the `LANG=en_US.UTF-8` according to your locale. See this [`Arch Wiki`](https://wiki.archlinux.org/title/Locale#Setting_the_system_locale) . Note this wiki is applicable for any systemd distros
 
 #### 🫢 waybar idle-inhibitor
