@@ -9,7 +9,10 @@
 - nvim will not be offered to be copied anymore. However, nvim config remains on config
 - minor tweaks on workspaces#rw
 - added mate-polkit agent (polkit-gnome is not available for fedora 41)
-- Waybar Overhaul - Introducing Default v4 module, with app drawer function. Custom, Groups are taken out from the main waybar modules
+- Waybar Overhaul - Introducing Default v4 module, with app drawer function. Custom, Groups are taken out from the main waybar modules. Note: App drawer is only enabled on Waybar default v4. You can add into your favorite waybar layout.
+<p align="center">
+    <img align="center" width="49%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Changelogs-Screenshots/v2.3.7/app-drawer.png" /> 
+
 - minor hyprlock color adjustments
 - added functionality on copy.sh to check if either neovim or vim is installed and offer it to make as default editor
 - added functionality on copy.sh to offer restoration on some conf from hypr
