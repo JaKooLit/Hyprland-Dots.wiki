@@ -1,6 +1,9 @@
 ## Keybindings
 
->[!NOTE]
+> [!TIP]
+> KooL's Dots v2.3.7 has a searchable keybind function via rofi. (SUPER SHIFT K) or right click the `HINTS` waybar button
+
+> [!NOTE]
 > Super Key = Windows Key
 
 Some Default Keybinds
