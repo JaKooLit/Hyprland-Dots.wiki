@@ -25,15 +25,15 @@
 - Some parts of KooL's Dots are not compatible on Debian and Ubuntu especially the hyprland settings. 
 - That is the reason the DOTS for those distro's are "fixed" and they are being pulled on the releases. This releases are NOT in any of the branches of the KooL's Hyprland Dots. 
 
-- for Debian and Ubuntu updating from Mainstream (master branch), after running copy.sh, you will have 100% error on top. However, Hyprland is very good in pin pointing those errors. 
+- for Debian and Ubuntu if you want to update from newest KooL's dots versions (main branch), after running copy.sh, you will have 100% error which will appear on top. However, Hyprland is very good in pin pointing those errors. 
 - You can simply just remove those lines or add # on those lines. Then, it should be ok.
 
 
+## 🔔 Automatic copy of dotfiles / configurations
 > [!TIP]
 > 🔣 Hyprland-Dots Related
 > Below are for copying, and upgrading of KooL's dotfiles / configurations
 
-## 🔔 Automatic copy of dotfiles / configurations
 clone this repo by using git. Change directory, make executable and run the script
 ```bash
 git clone --depth=1 https://github.com/JaKooLit/Hyprland-Dots.git
