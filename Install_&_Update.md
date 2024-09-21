@@ -7,7 +7,7 @@
 
 - [OpenSUSE Tumbleweed](https://github.com/JaKooLit/OpenSuse-Hyprland)
 
-- [Debian Trixie Linux](https://github.com/JaKooLit/Debian-Hyprland)
+- [Debian Trixie and SID Linux](https://github.com/JaKooLit/Debian-Hyprland)
 
 - [Ubuntu Linux](https://github.com/JaKooLit/Ubuntu-Hyprland)
 
@@ -17,6 +17,16 @@
 
 ### 🔁 It is highly recommend, that in order to update to newer dot files (Hyprland-Dots), re-download and re-run the <distro>-Hyprland scripts above.
 - This is because to ensure that apps / packages are properly installed. You will get the latest released version of the dotfiles.
+
+
+### 🛎 *** DEBIAN and UBUNTU Hyprland Dots UPDATING NOTES ***
+> [!IMPORTANT]
+> This is very Important for Debian and Ubuntu Dots
+- Some parts of KooL's Dots are not compatible on Debian and Ubuntu especially the hyprland settings. 
+- That is the reason the DOTS for those distro's are "fixed" and they are being pulled on the releases. This releases are NOT in any of the branches of the KooL's Hyprland Dots. 
+
+- for Debian and Ubuntu updating from Mainstream (master branch), after running copy.sh, you will have 100% error on top. However, Hyprland is very good in pin pointing those errors. 
+- You can simply just remove those lines or add # on those lines. Then, it should be ok.
 
 
 > [!TIP]
