@@ -46,7 +46,8 @@ Added Features
 | <kbd>ALT_L</kbd> + <kbd>SHIFT</kbd> | Switch Keyboard Layout |
 | <kbd>Super</kbd> + <kbd>Shift</kbd> + <kbd>Enter</kbd> | Drop down Terminal (pyprland) (See note below -2) |
 | <kbd>Super</kbd> + <kbd>A</kbd> | Windows Overview (ags) |
-| <kbd>Super</kbd> + <kbd>ALT</kbd> + <kbd>O</kbd> | Toggle Opaque/Opacity(v2.3.3) |
+| <kbd>Super</kbd> + <kbd>ALT</kbd> + <kbd>O</kbd> | Toggle Opaque/Opacity |
+| <kbd>Super</kbd> + <kbd>SHIFT</kbd> + <kbd>K</kbd> | Searchable Keybindings via rofi(v2.3.7) |
 
 </div>
 
