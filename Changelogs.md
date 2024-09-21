@@ -11,7 +11,9 @@
 - added mate-polkit agent (polkit-gnome is not available for fedora 41)
 - Waybar Overhaul - Introducing Default v4 module, with app drawer function. Custom, Groups are taken out from the main waybar modules
 - minor hyprlock color adjustments
-- added functionality to check if either neovim or vim is installed and offer it to make as default editor
+- added functionality on copy.sh to check if either neovim or vim is installed and offer it to make as default editor
+- added functionality on copy.sh to offer restoration on some conf from hypr
+- added functionality on copy.sh for config clean up if detected to have more than 1 backup configs
 - new Keyboard shortcut - SUPER SHIFT K, to launch searchable keybinds which uses rofi. Can also be launch via right click on Hint Button.
 <p align="center">
     <img align="center" width="49%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Changelogs-Screenshots/v2.3.7/Searchable-Keybinds.jpg" /> 
