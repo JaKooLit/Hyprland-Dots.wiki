@@ -45,11 +45,11 @@ Before:
 
 9. I then went to the `Styles`  directory and made a copy of the style I wanted for my waybar.    The system I am using has a 4K display.  So the waybar is very small.   I edited the CSS file to increase the font size.  By increasing the font percentage.
 
-<img align="center" width="100%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Tutorials/Waybar/9.Font-size-br.png" />
+<img align="center" width="100%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Tutorials/Waybar/9.Font-size-b4.png" />
 
 10. I changed it from 97% to 104%     Save the file and exit and then 
 
-<img align="center" width="100%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Tutorials/Waybar/10.Font-size-after" />
+<img align="center" width="100%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Tutorials/Waybar/10.Font-size-after.png" />
 
 11. Change the waybar theme to you modified file  SUPER + ALT + B
 
@@ -65,7 +65,7 @@ Before:
 
 14. Waybar after
 
-<img align="center" width="100%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Tutorials/Waybar/14.Waybar-before.png" />
+<img align="center" width="100%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Tutorials/Waybar/14.Waybar-after.png" />
 
 
 
