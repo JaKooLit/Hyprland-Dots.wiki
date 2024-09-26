@@ -25,3 +25,6 @@
 ### Gallery & Youtube Videos
 - **[Gallery](./Gallery)**
 - **[Youtube Videos](./Youtube_Videos)**
+
+### HOW TO's (Costumization on KooL's Dots)
+- **[How To](./HOW-TO.md)**
