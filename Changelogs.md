@@ -27,6 +27,10 @@
 - wallust not generating monochrome wallpapers [Discussion #450](https://github.com/JaKooLit/Hyprland-Dots/discussions/450)
 
 
+> MR's
+- Added RGB bordered waybar style. Thanks to @0xl30 [`MR #465`](https://github.com/JaKooLit/Hyprland-Dots/pull/465)
+
+
 #### v2.3.6, v2.3.6-1, v2.3.6-2
 > Changes / Updates:
 - Separated waybar workspaces modules to "shorten" a bit the main waybar modules file 
