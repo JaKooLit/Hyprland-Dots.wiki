@@ -48,6 +48,7 @@ Added Features
 | <kbd>Super</kbd> + <kbd>A</kbd> | Windows Overview (ags) |
 | <kbd>Super</kbd> + <kbd>ALT</kbd> + <kbd>O</kbd> | Toggle Opaque/Opacity |
 | <kbd>Super</kbd> + <kbd>SHIFT</kbd> + <kbd>K</kbd> | Searchable Keybindings via rofi(v2.3.7) |
+| <kbd>Super</kbd> + <kbd>SHIFT</kbd> + <kbd>I</kbd> | togglesplit (only works with dwindle layout) |
 
 </div>
 

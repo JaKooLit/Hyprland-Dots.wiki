@@ -21,6 +21,7 @@
 <p align="center">
     <img align="center" width="49%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Changelogs-Screenshots/v2.3.7/Searchable-Keybinds.jpg" /> 
 
+- added togglesplit. Super Shift I - Thanks to @dwilliams62
 
 > fixes / done from issues & discussions
 - added thorium-browser window rules [Enhancement #448](https://github.com/JaKooLit/Hyprland-Dots/issues/448)
