@@ -35,7 +35,7 @@ Added Features
 | :--- | :--- |
 | <kbd>Super</kbd> + <kbd>Alt</kbd> + <kbd>L</kbd> | Toggle Dwindle or Master Layout |
 | <kbd>Super</kbd> + <kbd>Z</kbd> | Zoom Desktop (pyprland) (See note below -1) |
-| <kbd>Super</kbd> + <kbd>Shitf</kbd> + <kbd>B</kbd> | Toggle Blur |
+| <kbd>Super</kbd> + <kbd>SHIFT</kbd> + <kbd>B</kbd> | Toggle Blur |
 | <kbd>Super</kbd> + <kbd>SHIFT</kbd> + <kbd>G</kbd> | Gamemode (all animations off) |
 | <kbd>Super</kbd> + <kbd>S</kbd> | Google Search (rofi + browser) |
 | <kbd>Super</kbd> + <kbd>ALT</kbd> + <kbd>V</kbd> | Clipboard Manager (rofi) |
