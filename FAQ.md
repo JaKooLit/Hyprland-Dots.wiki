@@ -90,7 +90,7 @@
 - > adjust font size using nwg-look (GTK Settings)
 - > You can tweak the fonts scaling in Font tab in nwg-look
 - > Lastly, if desired, adjust waybar fonts sizes in `~/.config/waybar/styles/` . NOT the styles.css since that is only a symlink to the styles in waybar styles folder 
-- to adjust Kitty fonts, edit `~/.config/kitty/kitty.conf`. If you are using wallust to change your kitty background, change the settings in `~/.config/wallust/templates/kitty.conf`
+- to adjust Kitty fonts, edit `~/.config/kitty/kitty.conf`. 
 
 #### ♨️ Keyboard shortcuts or customized Keybinds are broken! 
 - copy over your previous Keybinds.conf from the hypr-backups in `~/.config/hypr/Userconfigs` 
@@ -100,7 +100,7 @@
 
 #### ♨️ Wallust color changed on tty or kitty
 - starting Hyprland-Dots v2.2.11, the tty and kitty wallust color change are disabled by default. 
-- by running wallust run /path/wallpaper, it will change the tty immediately. To make it permanent, edit `~/.config/wallust/wallust.toml` . This will overwrite kitty.conf so change the settings or put your kitty configs, along with color palette in `~/.config/wallust/templates/kitty.conf`
+- by running wallust run /path/wallpaper, it will change the tty immediately. To make it permanent, edit `~/.config/kitty/kitty.conf` & `remove # on line #include kitty-colors.conf`
 - to change tty colors after wallpaper change, edit the `~/.config/hypr/scripts/WallustSwww.sh` remove the -s in `wallust run "$wallpaper_path" -s &` (located at the end) 
 
 #### ❔ Some packages are opening on a specific workspaces
