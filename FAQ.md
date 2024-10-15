@@ -213,20 +213,19 @@ Exec=kitty nvim %F
 Terminal=false
 ```
 
-#### Waybar CPU Temperature
-##### Finding your thermal zone
+#### ♨ Waybar CPU Showing Wrong Temperature 
+- to change from deg C to deg F , edit the ~/.config/waybar/modules look for "temperature". Change the format to "format": "{temperatureF}°F {icon}",
 
- To list all the zone types, run 
+- to fix the temperature if not showing correctly, edit the hwmon-path accordingly and/or thermal_zone in `~/.config/waybar/Modules`
 
+- To list all the zone types, run 
 ```bash
  for i in /sys/class/thermal/thermal_zone*; do echo "$i: $(<$i/type)"; done
 ```
 
-##### Finding hwmon path
-If you don't have a thermal zone, another option is to use `sensors` to find preferred temperature source, then run
-
+- If you don't have a thermal zone, another option is to use `sensors` to find preferred temperature source, then run
 ```bash
-for i in /sys/class/hwmon/hwmon*/temp*_input; do echo "$(<$(dirname $i)/name): $(cat ${i%_*}_label 2>/dev/null || echo $(basename ${i%_*})) $(readlink -f $i)"; done
+for i in /sys/class/hwmon/hwmon*/temp*_input; do echo "$(<$(dirname $i)/name): $(cat ${i%_*}_label 2>/dev/null || echo $(basename ${i%_*})) $(readlink -f $i)"; done 
 ```
 
-to find path to desired file. Then include it in `hwmon-path` variable.
+- look for `K10temp` for AMD CPU and `coretemp` for Intel CPU's hen include it in `hwmon-path` variable.
