@@ -75,7 +75,7 @@
 
 #### 🏖️ Weather app related for Waybar and Hyprlock
 - By default, Weather.sh is in use for weather module in waybar and so as data for hyprlock (lockscreen).
-- To change between Weather.sh and Weather.py, edit `~/.config/waybar/modules` locate `custom/weather` about line 640. Remove // on `//"exec": "~/.config/hypr/UserScripts/Weather.py",` and put // on line `"exec": "~/.config/hypr/UserScripts/Weather.sh",` . SUPER ALT R to refresh waybar
+- To change between Weather.sh and Weather.py, edit `~/.config/waybar/ModulesCustom` locate `custom/weather` line 15. Remove // on `//"exec": "~/.config/hypr/UserScripts/Weather.py",` and put // on line `"exec": "~/.config/hypr/UserScripts/Weather.sh",` . SUPER ALT R to refresh waybar
 - Weather.sh (Default weather app in waybar) edit `~/.config/hypr/UserScripts/Weather.sh` to add your city. Make sure a major city in your Area. Delete rbn folder in ~/.cache and refresh waybar, SUPER ALT R
 - Starting from v2.2.10, the python based Weather script (`~/.config/hypr/UserScripts/Weather.py`) needs some tinkering on changing desired city. Explanation on how to add location is on the script
 
