@@ -21,7 +21,8 @@
 <p align="center">
     <img align="center" width="49%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Changelogs-Screenshots/v2.3.7/Searchable-Keybinds.jpg" /> 
 
-- added togglesplit. Super Shift I - Thanks to @dwilliams62
+- added togglesplit. `Super Shift I` - Thanks to @dwilliams62
+- added new waybar design - `[Colorful] Oglo Chicklets`
 
 > fixes / done from issues & discussions
 - added thorium-browser window rules [Enhancement #448](https://github.com/JaKooLit/Hyprland-Dots/issues/448)
@@ -30,6 +31,14 @@
 
 > MR's
 - Added RGB bordered waybar style. Thanks to @0xl30 [`MR #465`](https://github.com/JaKooLit/Hyprland-Dots/pull/465)
+- Added some icons for the workspaces#rw. Thanks to @brockar [`MR #478`](https://github.com/JaKooLit/Hyprland-Dots/pull/478)
+
+
+> Thanks to these beautiful people for donating / sponsoring
+- Pain (Ko-Fi - Monthly)
+- Milan (Ko-Fi - Monthly) 
+- Mikel (Ko-Fi)
+- Lumipyry (Ko-Fi)
 
 
 #### v2.3.6, v2.3.6-1, v2.3.6-2
