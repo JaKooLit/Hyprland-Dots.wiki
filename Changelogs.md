@@ -32,6 +32,7 @@
 > MR's
 - Added RGB bordered waybar style. Thanks to @0xl30 [`MR #465`](https://github.com/JaKooLit/Hyprland-Dots/pull/465)
 - Added some icons for the workspaces#rw. Thanks to @brockar [`MR #478`](https://github.com/JaKooLit/Hyprland-Dots/pull/478)
+- Move of shadown variable. Thanks to @ThaSioul [`MR #483`](https://github.com/JaKooLit/Hyprland-Dots/pull/483)
 
 
 > Thanks to these beautiful people for donating / sponsoring
@@ -39,6 +40,8 @@
 - Milan (Ko-Fi - Monthly) 
 - Mikel (Ko-Fi)
 - Lumipyry (Ko-Fi)
+- Ichfeis (Github)
+- frankperrakis (Github)
 
 
 #### v2.3.6, v2.3.6-1, v2.3.6-2
