@@ -28,6 +28,7 @@
 - added thorium-browser window rules [Enhancement #448](https://github.com/JaKooLit/Hyprland-Dots/issues/448)
 - wallust not generating monochrome wallpapers [Discussion #450](https://github.com/JaKooLit/Hyprland-Dots/discussions/450)
 - wallust colors target file changed [Enhancement #474](https://github.com/JaKooLit/Hyprland-Dots/issues/448)
+- added a fix for WallustSwww.sh for swww-git version.
 
 > MR's
 - Added RGB bordered waybar style. Thanks to @0xl30 [`MR #465`](https://github.com/JaKooLit/Hyprland-Dots/pull/465)
