@@ -23,6 +23,7 @@
 
 - added togglesplit. `Super Shift I` - Thanks to @dwilliams62
 - added new waybar design - `[Colorful] Oglo Chicklets`
+- change default shadow border colors
 
 > fixes / done from issues & discussions
 - added thorium-browser window rules [Enhancement #448](https://github.com/JaKooLit/Hyprland-Dots/issues/448)
