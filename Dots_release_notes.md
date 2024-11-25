@@ -1,4 +1,58 @@
 Created this for easy reference rather than clicking each releases
+
+# v2.3.7
+Well its not really a new release since I have switched to upstream versions on my Distro-Hyprland scripts.
+
+So basically Im just doing this for a backup...
+
+> Changes / Updates:
+- hyprland-workspace#rw update
+- initial wallpaper, waybar style changed
+- small tweak on wallust.toml
+- minor tweak rofi design
+- nvim will not be offered to be copied anymore. However, nvim config remains on config
+- minor tweaks on workspaces#rw
+- added mate-polkit agent (polkit-gnome is not available for fedora 41)
+- Waybar Overhaul - Introducing Default v4 module, with app drawer function. Custom, Groups are taken out from the main waybar modules. Note: App drawer is only enabled on Waybar default v4. You can add into your favorite waybar layout.
+<p align="center">
+    <img align="center" width="49%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Changelogs-Screenshots/v2.3.7/app-drawer.png" /> 
+
+- minor hyprlock color adjustments
+- added functionality on copy.sh to check if either neovim or vim is installed and offer it to make as default editor
+- added functionality on copy.sh to offer restoration on some conf from hypr
+- added functionality on copy.sh for config clean up if detected to have more than 1 backup configs
+- new Keyboard shortcut - SUPER SHIFT K, to launch searchable keybinds which uses rofi. Can also be launch via right click on Hint Button.
+<p align="center">
+    <img align="center" width="49%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Changelogs-Screenshots/v2.3.7/Searchable-Keybinds.jpg" /> 
+
+- added togglesplit. `Super Shift I` - Thanks to @dwilliams62
+- added new waybar design - `[Colorful] Oglo Chicklets`
+- change default shadow border colors
+- some minor updates on hyprland settings and Wallpaper scripts to make it work with swww-git
+
+> fixes / done from issues & discussions
+- added thorium-browser window rules [Enhancement #448](https://github.com/JaKooLit/Hyprland-Dots/issues/448)
+- wallust not generating monochrome wallpapers [Discussion #450](https://github.com/JaKooLit/Hyprland-Dots/discussions/450)
+- wallust colors target file changed [Enhancement #474](https://github.com/JaKooLit/Hyprland-Dots/issues/448)
+- added a fix for WallustSwww.sh for swww-git version.
+
+> MR's
+- Added RGB bordered waybar style. Thanks to @0xl30 [`MR #465`](https://github.com/JaKooLit/Hyprland-Dots/pull/465)
+- Added some icons for the workspaces#rw. Thanks to @brockar [`MR #478`](https://github.com/JaKooLit/Hyprland-Dots/pull/478)
+- Move of shadown variable. Thanks to @ThaSioul [`MR #483`](https://github.com/JaKooLit/Hyprland-Dots/pull/483)
+
+
+> Thanks to these beautiful people for donating / sponsoring for the past 2 months
+- Pain (Ko-Fi - Monthly)
+- Milan (Ko-Fi - Monthly) 
+- Mikel (Ko-Fi)
+- ddubs (Ko-Fi)
+- Lumipyry (Ko-Fi)
+- Ichfeis (Github)
+- frankperrakis (Github)
+
+
+
 # v2.3.6
 This might be the last release where Wallust is used as a color-palette generator. Lately I found an issue but I could find a work around. More on it below
 

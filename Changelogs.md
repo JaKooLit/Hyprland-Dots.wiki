@@ -24,6 +24,7 @@
 - added togglesplit. `Super Shift I` - Thanks to @dwilliams62
 - added new waybar design - `[Colorful] Oglo Chicklets`
 - change default shadow border colors
+- some minor updates on hyprland settings and Wallpaper scripts to make it work with swww-git
 
 > fixes / done from issues & discussions
 - added thorium-browser window rules [Enhancement #448](https://github.com/JaKooLit/Hyprland-Dots/issues/448)
@@ -37,10 +38,11 @@
 - Move of shadown variable. Thanks to @ThaSioul [`MR #483`](https://github.com/JaKooLit/Hyprland-Dots/pull/483)
 
 
-> Thanks to these beautiful people for donating / sponsoring
+> Thanks to these beautiful people for donating / sponsoring for the past 2 months
 - Pain (Ko-Fi - Monthly)
 - Milan (Ko-Fi - Monthly) 
 - Mikel (Ko-Fi)
+- ddubs (Ko-Fi)
 - Lumipyry (Ko-Fi)
 - Ichfeis (Github)
 - frankperrakis (Github)
