@@ -233,5 +233,5 @@ for i in /sys/class/hwmon/hwmon*/temp*_input; do echo "$(<$(dirname $i)/name): $
 
 #### 💢 zsh shell customization
 - if you opt for zsh, you have access to customize your zsh
--`super shift O` will pop up a menu for a premade zsh themes
-- preview of these themes is on this ["LINK"](https://github.com/ohmyzsh/ohmyzsh/wiki/Themes)
+- keybind `super shift O` will pop up a menu for a premade zsh themes
+- preview of these themes is on this [LINK](https://github.com/ohmyzsh/ohmyzsh/wiki/Themes)
