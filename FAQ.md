@@ -229,3 +229,9 @@ for i in /sys/class/hwmon/hwmon*/temp*_input; do echo "$(<$(dirname $i)/name): $
 ```
 
 - look for `K10temp` for AMD CPU and `coretemp` for Intel CPU's hen include it in `hwmon-path` variable.
+
+
+#### 💢 zsh shell customization
+- if you opt for zsh, you have access to customize your zsh
+-`super shift O` will pop up a menu for a premade zsh themes
+- preview of these themes is on this ["LINK"](https://github.com/ohmyzsh/ohmyzsh/wiki/Themes)
