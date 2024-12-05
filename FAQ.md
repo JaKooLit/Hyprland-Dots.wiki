@@ -236,3 +236,7 @@ for i in /sys/class/hwmon/hwmon*/temp*_input; do echo "$(<$(dirname $i)/name): $
 - if you opt for zsh, you have access to customize your zsh
 - keybind `super shift O` will pop up a menu for a premade zsh themes
 - preview of these themes is on this [LINK](https://github.com/ohmyzsh/ohmyzsh/wiki/Themes)
+
+#### 💌 Kwallet related
+- If you install alongside Plasma, you might get an issue with packages that uses kwallet
+- From a [BLOG POST](https://blog.geoffcorey.com/hyprland-arch-linux/) by geoffcorey is a nice how to fix that issue
