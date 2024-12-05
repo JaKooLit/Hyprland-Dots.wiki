@@ -105,6 +105,7 @@
 
 #### ❔ Some packages are opening on a specific workspaces
 - By default, some apps like discord, start and open on workspace 7. etc. You can change this behaviour by editing `~/.config/hypr/UserConfigs/WindowRules.conf` You will find a lines with `# windowrule v2 move to workspace` and `# windowrule v2 move to workspace (silent)` . Edit as per your preference
+- or SUPER E choose window rules
 
 #### 🔔 swaync no backlight
 - you maybe dont have intel_backlight . Check [`HERE`](https://github.com/JaKooLit/Hyprland-Dots/issues/118)
