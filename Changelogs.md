@@ -3,6 +3,7 @@
 #### v2.3.8
 > Changes / Updates:
 - updated copy.sh to choose less than 1440p from =< 1080p to cover anything less than 1440p monitor resolutions
+- updated copy.sh - fix multiple copying of config/hypr directory which prompts to restore some User configurations
 
 #### v2.3.7
 > Changes / Updates:
