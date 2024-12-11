@@ -38,7 +38,7 @@
 
 #### 💻 Changing hyprlock default background
 - By default, hyprlock background will NOT follow current wallpaper.
-- To change hyprlock background, set a preferred wallpaper using `SUPER W` . Once wallpaper change, `SUPER SHIFT W` . Choose desired wallpaper effects.
+- To change hyprlock background, set a preferred wallpaper using `SUPER W` . Once wallpaper change, `SUPER SHIFT W` . Choose desired wallpaper effects. Select "No effect" to just make the hyprlock background match the current wallpaper. 
 - To set another wallpaper, edit `~/.config/hypr/hyprlock.conf` . Look for path under background. Edit as desired. [`LINK for Configuring Hyprlock`](https://wiki.hyprland.org/Hypr-Ecosystem/hyprlock/)
 - if you want to change the hyprlock background to follow current wallpaper, edit `~/.config/hypr/hyprlock.conf` change the line `path = $HOME/.config/hypr/wallpaper_effects/.wallpaper_modified` to `path = $HOME/.config/hypr/wallpaper_effects/.wallpaper_current` (this line will be added to v2.3.3)
 
