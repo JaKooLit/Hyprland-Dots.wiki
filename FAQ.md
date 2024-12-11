@@ -112,34 +112,43 @@
 - or SUPER E choose window rules
 
 #### 🔔 swaync no backlight
-- you maybe dont have intel_backlight . Check [`HERE`](https://github.com/JaKooLit/Hyprland-Dots/issues/118)
+- you might not have intel_backlight installed. Check [`HERE`](https://github.com/JaKooLit/Hyprland-Dots/issues/118)
 
-#### 💻 Laptop, while lid was closed, whenever do changes on settings or automatic wallpaper change, the main laptop display woke's up or re-enabled.
-- it is now offered as optional in v2.1.18 . See notes on Laptops.conf and LaptopDisplay.conf in `~/.config/hypr/UserConfigs/` )
-- The reason being optional is that there is a CON for doing this. See NOTES in Laptops.conf
-- or one solution if you have only 1 external monitor, is to just mirror your laptop display :)
+#### 💻 Laptops, when lids closed, after a settings or automatic wallpaper change, the laptop display wake's up or is re-enabled.
+- Currently in v2.1.18 it's optional. 
+- See notes on Laptops.conf and LaptopDisplay.conf in `~/.config/hypr/UserConfigs/` )
+    - The reason being optional is that there is a CON for doing this.
+    -  See NOTES in Laptops.conf for more information.
+- One solution if you have an external monitor, mirror your laptop display to the external terminal :)
 
 #### 📽️ Screen Recording like OBS
 - Install pipewire and OBS
-- If OBS screenshare still does not work, you could try forcing to start the xdg-desktop-portal-hyprland. Edit (xdg-desktop-portal-hyprland) in `~/.config/hypr/UserConfigs/Startup_Apps.conf` Remove # before exec-once=$scriptsDir/PortalHyprland.sh . Logout and relogin
+- If OBS screenshare still does not work, you could try forcing to start the xdg-desktop-portal-hyprland. 
+   - Edit (xdg-desktop-portal-hyprland) in `~/.config/hypr/UserConfigs/Startup_Apps.conf` 
+   - Remove # before exec-once=$scriptsDir/PortalHyprland.sh . Logout and relogin
 
 #### ⌨️ Added keybinds but does not work
-- make sure that it does not conflict with other pre-defined keybinds in `~/.config/hypr/configs/Keybinds.conf`. If you think that I should change the pre-defined Keybinds due to conflict with i.e Global Shortcuts, let me know through github or on my Discord Server. Make sure to present a valid argument
+- Make sure that it does not conflict with other pre-defined keybinds in `~/.config/hypr/configs/Keybinds.conf`. 
+- If you think that I should change the pre-defined Keybinds due to conflict with i.e Global Shortcuts, let me know through github or on my Discord Server. Make sure to present a valid argument
 - Starting v2.2.2 add your own keybinds in `~/.config/hypr/UserConfigs/UserKeybinds.conf`
 
 #### 🎼 Cava and Waybar Cava does not work
-- unmute the mic
+- Unmute the mic
 - For Arch Linux and Arch Linux based distros, try switching over to `cava-git`
 
 #### ⌛ Automatic Screenlock
-- by default, it is configured that screen will lock in 10 mins.
-- to change this settings, edit `~/.config/hypr/hypridle.conf` 
-- if you dont want automatic screenlock, edit `~/.config/hypr/UserConfigs/Startup_Apps.conf` comment out or delet line 38 `exec-once = hypridle -q`
-- Alternatively, activate the idle_inbitor on your waybar. Thats the `  `
+- By default, it is configured that screen will lock in 10 mins.
+   - To change this settings, edit `~/.config/hypr/hypridle.conf` 
+- If you don't want automatic screenlocking, 
+   - Edit `~/.config/hypr/UserConfigs/Startup_Apps.conf` 
+   - Comment out or delete line 38 `exec-once = hypridle -q`
+   - Alternatively, activate the idle_inbitor on your waybar. Thats the `  `
 
 #### ⌨️ Keyboard layout unset error
 - This happens because when asked about your keyboard layout during copy / installation, you just answered y even detected layout is (unset) 
-- edit kb_layout in `~/.config/hypr/UserConfigs/UserSettings.conf` line 96 . Type in your proper kb_layout. i.e. us . Use command `localectl list-keymaps` . More info from here [`Arch Linux Wiki Keyboard Configuration`](https://wiki.archlinux.org/title/Linux_console/Keyboard_configuration)
+   - edit kb_layout in `~/.config/hypr/UserConfigs/UserSettings.conf` line 96. 
+   - Type in your proper kb_layout. i.e. us . Use command `localectl list-keymaps`. 
+   - More info from here [`Arch Linux Wiki Keyboard Configuration`](https://wiki.archlinux.org/title/Linux_console/Keyboard_configuration)
 
 #### ⌨️ Keyboard layout switch.
 - pls see this PR [`Pull Request #292`](https://github.com/JaKooLit/Hyprland-Dots/pull/292)
