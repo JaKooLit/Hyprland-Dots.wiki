@@ -7,27 +7,28 @@
 #### 🙋 How to uninstall this 
 - As stated on each readme on Distro-hyprland install scripts
 > [!IMPORTANT]
-> install a backup tool like `snapper` or `timeshift`. and Backup your system before installing hyprland using this script. This script does NOT include uninstallation of packages
+> install a backup tool like `snapper` or `timeshift`. and Backup your system before installing hyprland using this script. This script does NOT include an uninstall of Hyprland packages
 
 > [!NOTE]
-> Main reason why I have not included an uninstallation script is simple. Some packages maybe already installed on your system by default. If I create an uninstall script with packages that I have set to install, you may end up a unrecoverable system. 
+> Main reason why I have not included an uninstall script is simple. Some packages maybe already installed on your system by default. If I create an uninstall script with packages that I have set to install, you may end up a unrecoverable system. 
 
-#### ⁉️ After installing on Gnome or Plasma, after reboot, it boots into Gnome or Plasma
+#### ⁉️ After installing on Gnome or Plasma, after reboot, it starts Gnome, or Plasma not Hyprland.
 - Disable auto-login and logout
-- Choose Hyprland on either GDM or SDDM as shown below. If you dont have Hyprland in the option, Hyprland may not be instaled properly. Rerun the install script `./install.sh` from the Distro-Hyprland install script you used to install Kool's Dots
+- Choose Hyprland (NOT Hyprland-systemd) with either GDM or SDDM as shown below. If you don't have Hyprland in the option, Hyprland may not be installed properly. Check the install logs in the Distro-Hyprland/install-logs directory.  Rerun the install script `./install.sh` from the Distro-Hyprland install script you used to install Kool's Dots   e.g for Arch go to Arch-Hyprland/install-logs, or Debian-Hyprland/install-logs
 <p align="center">
     <img align="center" width="49%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/FAQ/Login-GDM.png" /> <img align="center" width="49%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/FAQ/Login-SDDM2.png" />
 </p> 
 
 #### 🖥️ Will it work on a VM, VMware, Virtualbox or any virtualization?
-- Its a Hit and Miss. However, if you decided to try, make sure you have 3D Acceleration enabled
-- NOTE!!! vmware and virtualbox have poor 3D acceleration support. For the past few months, alot of users have failed to make hyprland work on it.
-- If you want to try on virtual, recommend it to try on QEMU with Libvirt. 
+- It's Hit and Miss. However, if you decided to try, make sure you have 3D Acceleration enabled
+- NOTE!!! VMware and Virtualbox have poor 3D acceleration support. 
+- If you want to try in a VM, recommend it to try using QEMU with Libvirt. 
 - Here are the list of libvirt clients which manages QEMU virtualization [Arch Wiki link](https://wiki.archlinux.org/title/Libvirt#Client) 
 
-#### 🖥️ It goes back to log-in Manager after trying to Log in
+#### 🖥️ If it goes back to log-in Manager after trying to Log in
 - Check logs. Probably Hyprland or any other packages was not installed properly. Or if you are using a VM, See above
-- You can also try to ran Hyprland manually. CTRL ALT F2 or F3, login as user. Once logged in, type Hyprland. If command not found, check installation log or you can re-ran script
+- You can also try to ran Hyprland manually. CTRL ALT F2 or F3, login as user. Once logged in, type Hyprland. If command not found, check installation log or you can re-run the install.sh script if some packages weren't installed.  Check the Distro-Hyprland/install-logs directory to see what packages failed to install.  E.g. For arch go to Arch-Hyprland/install-logs, or Debian-Hyprland/install-logs. 
+
 
 #### ♨️ How to change wallpaper
 - Just add your wallpaper in ~/Pictures/wallpapers and choose it with SUPER W.
@@ -41,21 +42,21 @@
 - To change hyprlock background, set a preferred wallpaper using `SUPER W`.
 - Once wallpaper changed, do `SUPER SHIFT W`. 
   - Choose desired wallpaper effects. 
-  - Select "No effect" to just make the hyprlock background match the current wallpaper. 
+  - Select "No effect" to set the hyprlock background to match the current wallpaper. 
 
 - To set another wallpaper, edit `~/.config/hypr/hyprlock.conf` . Look for path under background. Edit as desired. [`LINK for Configuring Hyprlock`](https://wiki.hyprland.org/Hypr-Ecosystem/hyprlock/)
 - if you want to change the hyprlock background to follow current wallpaper, edit `~/.config/hypr/hyprlock.conf` change the line `path = $HOME/.config/hypr/wallpaper_effects/.wallpaper_modified` to `path = $HOME/.config/hypr/wallpaper_effects/.wallpaper_current` (this line will be added to v2.3.3)
 
 #### ♨️ Automatic wallpaper change 
-- Disabled by default from v2.2.13-1. You can re-enable by editing as stated below
-- By default, it is changing wallpaper every 30 mins. If you dont want that, you can edit `~.config/hypr/UserConfigs/Startup_Apps.conf`  with your favorite text editor or SUPER E , choose view Execs.conf . comment by adding # on exec-once = $SwwwRandom $WallpaperPath # random wallpaper switcher every 30 minutes. Reboot to take effect as logout does not work since the initial part of script (timer) is already loaded in system's memory
+- Disabled by default from v2.2.13-1. You can re-enable it by editing it as shown below.
+- By default, it is changing wallpaper every 30 mins. If you don't want that, you can edit `~.config/hypr/UserConfigs/Startup_Apps.conf`  with your favorite text editor or SUPER E , choose view Execs.conf . comment by adding # on exec-once = $SwwwRandom $WallpaperPath # random wallpaper switcher every 30 minutes. Reboot to take effect as logout does not work since the initial part of script (timer) is already loaded in system's memory
 - From Hyprland-Dots v2.2, the Automatic wallpaper script will not refresh waybar anymore. Means the wallust colors on waybars wont take effect. To quickly apply the wallust colors on waybar, you can press `SUPER ALT R` to refresh it.
 
 #### ♨️ Waybar modules are missing on some waybar layouts.
 - Every waybar layouts are unique. You need to add manually or reorganize the waybar modules according to your preference.
 - Make sure that once you do the changes, to rename the configs and styles. So you can easily copy over whenever there is an update.
 
-#### ♨️ Dont like Rainbow borders?
+#### ♨️ Don't like Rainbow borders?
 - KooL's Dots v2.3.4, rainbow colors will only be on active or focused window. If you wanted rainbow colors in all window as before, edit `~/.config/hypr/UserScripts/RainbowBorders.sh`
 - KooL's Dots v2.3.1, will be offered as optional during copy / installation.
 - Simplest way is to delete `~/.config/hypr/UserScripts/RainbowBorders.sh`
@@ -73,7 +74,7 @@
 - other distro. Navigate to your downloaded <distro>-Hyprland folder. look for pokemon-colorscripts. cd into it. chmod +x uninstall.sh , then ./uninstall.sh
 - or if you just want to disable it, edit your ~/.zshrc . Comment out (#) the pokemon part.
 
-#### ♨️ Dont like nano or kitty for Quick Editor or `Super E`? (quick editor)
+#### ♨️ Don't like nano or kitty for Quick Editor or `Super E`? (quick editor)
 - Set your default EDITOR
 - edit `~/.config/hypr/UserConfigs/ENVariables.conf` add `env = EDITOR, vim` (will be introduced in KooL's Dots v2.3.4 but disabled by default)
 - or add in your .bashrc or .zshrc `export EDITOR=vim` 
@@ -167,6 +168,7 @@
 - instruction how to remove and install of rofi-wayland are stated on the Readme's on Distro-Hyprland install scripts. Look at the known issues sections
 
 #### 🫓 Flatpak apps not showing in rofi
+- Try logging out and back in.
 - [`THIS`](https://github.com/JaKooLit/Debian-Hyprland/issues/72#issuecomment-2118682548)  might help
 
 #### 🔑 installed zsh but no autostart of Hyprland after login
@@ -209,7 +211,7 @@ sudo localectl set-locale LANG=en_US.UTF-8
 - `SUPER E` choose edit startup_apps
 - uncomment the last part of that file (remove #) `exec-once = $scriptsDir/PortalHyprland.sh`
 
-#### 😵‍💫 Dont like opacity? 
+#### 😵‍💫 Don't like opacity? 
 - start from Hyprland-Dots v2.3.2
 - You can disable the opacity via editing opacity on window rules `~/.config/hypr/UserConfigs/WindowRules.conf` or(`SUPER E - edit Window-Rules`)
 - Or you can disable TEMPORARY the opacity of the active window with `SUPER ALT O`. Note that it is just temporary. Once your exit Hyprland with reboot or logout, window rule will take over over.
