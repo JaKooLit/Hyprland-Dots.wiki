@@ -87,6 +87,12 @@
 - If you opt for GTK themes, Bibata cursor was also downloaded in your system.
 - You can also install your own dark and light themes and icons. Just ensure to rename the themes icons  with -Dark or -Light as this is the reference keyword that script is looking for if you want to utilize the dark / light transition script.
 
+#### 💅 Change or adjust cursors
+- starting Hyprland-Dots v2.3.8, by default, if you opt for GTK theme, it will also default to Bibata Ice Cursor with hyprcursors.
+- to change the cursor, download and extract a cursor to ~/.icons , set the cursor using `nwg-look` . If you have hyprcursor as well, edit `~/.config/hypr/UserConfigs/ENVariables.conf`, `env = HYPRCURSOR_THEME,Bibata-Modern-Ice and env = HYPRCURSOR_SIZE,24`
+- see [`THIS LINK`](https://wiki.hyprland.org/Hypr-Ecosystem/hyprcursor/) to Hyprland wiki regarding hyprcursor 
+
+
 #### ♨️ Adjusting fonts sizes and font scaling including waybar fonts and kitty (terminal)
 - nwg-look is a very good app. Use it to adjust your own preference. 
 - for qt-apps, use qt5ct and/or qt6ct and kvantum
