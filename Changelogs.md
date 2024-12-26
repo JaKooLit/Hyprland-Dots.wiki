@@ -6,6 +6,18 @@
 - updated copy.sh - fix multiple copying of config/hypr directory which prompts to restore some User configurations
 - updated copy.sh - added hyprcursor version of Bibata Ice Cursor. NOTE. You need to download the bibata hyprcursor version from https://github.com/JaKooLit/GTK-themes-icons/blob/main/icon/Bibata-Modern-Ice.zip
 
+
+> Thanks to these beautiful people for donating / sponsoring for the past 3 months
+- Pain (Ko-Fi - Monthly)
+- Milan (Ko-Fi - Monthly) 
+- Mikel (Ko-Fi)
+- ddubs (Ko-Fi)
+- Lumipyry (Ko-Fi)
+- Ichfeis (Github)
+- frankperrakis (Github)
+- Chromeghost (Buy me coffee)
+
+
 #### v2.3.7
 > Changes / Updates:
 - hyprland-workspace#rw update
