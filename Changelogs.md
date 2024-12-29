@@ -5,6 +5,9 @@
 - updated copy.sh to choose less than 1440p from =< 1080p to cover anything less than 1440p monitor resolutions
 - updated copy.sh - fix multiple copying of config/hypr directory which prompts to restore some User configurations
 - updated copy.sh - added hyprcursor version of Bibata Ice Cursor. NOTE. You need to download the bibata hyprcursor version from https://github.com/JaKooLit/GTK-themes-icons/blob/main/icon/Bibata-Modern-Ice.zip
+- moved / added the power-profiles-daemon waybar module to mobo / mobo drawer
+- by default, high resolution and high refresh rate are enabled by default
+- some changes on default UserSettings.conf
 
 
 > Thanks to these beautiful people for donating / sponsoring for the past 3 months
