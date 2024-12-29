@@ -8,6 +8,7 @@
 - moved / added the power-profiles-daemon waybar module to mobo / mobo drawer
 - by default, high resolution and high refresh rate are enabled by default
 - some changes on default UserSettings.conf
+- kvantum color scheme changes
 
 
 > Thanks to these beautiful people for donating / sponsoring for the past 3 months
