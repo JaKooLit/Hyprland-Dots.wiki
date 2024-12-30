@@ -87,6 +87,12 @@ ln -sf "$HOME/.config/waybar/style/<any waybar style of choice>" "$HOME/.config/
 - at the moment, to update dots is to ran the automatic copy of dots (see above)
 - after copy, log-out/log-in and then restore some settings from the created -backup folders in ~/.config/ . Previous ~/Pictures/wallpapers are also being backed up with file wallpapers-backup
 
+>[!TIP]
+> KooL's dots v2.3.8, it will offer to restore all the files in `~/.config/hypr/UserConfigs/` directory.
+
+### 🎇 WARNING! on restoring the files in UserConfigs
+- if you restore the files in UserConfigs directory, you have the manage the changes or updates from the Hyprland team
+
 
 ### Development Branch
 - If you want to see the what is upcoming or participate in enhancing the dots
