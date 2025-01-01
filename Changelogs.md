@@ -12,6 +12,8 @@
 - Updated `copy.sh` to offer restoration of all files in `UserConfigs.conf` - NOTE: A caveat! You need to manage the changes yourself
 - added 2 waybar styles. Adopted from ML4W; `ML4W modern and ML4W modern mixed`
 
+> Changes / Updates that are in development branch:
+- updated copy.sh to offer some User Scripts restoration when running copy.sh
 
 > Thanks to these beautiful people for donating / sponsoring for the past 3 months
 - Pain (Ko-Fi - Monthly)
