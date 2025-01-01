@@ -14,6 +14,7 @@
 
 > Changes / Updates that are in development branch:
 - updated copy.sh to offer some User Scripts restoration when running copy.sh
+- waybar "sleek" config tweaked
 
 > Thanks to these beautiful people for donating / sponsoring for the past 3 months
 - Pain (Ko-Fi - Monthly)
