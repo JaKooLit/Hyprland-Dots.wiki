@@ -14,6 +14,7 @@
 - Minor update on Rofi Beats - added station
 - updated copy.sh to offer some User Scripts restoration when running copy.sh
 - waybar "sleek" config tweaked
+- tweaks on keybinds (added some names) to make it easier to search using rofi
 
 > Thanks to these beautiful people for donating / sponsoring for the past 3 months
 - Pain (Ko-Fi - Monthly)
