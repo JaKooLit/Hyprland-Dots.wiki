@@ -11,8 +11,7 @@
 - kvantum color scheme changes
 - Updated `copy.sh` to offer restoration of all files in `UserConfigs.conf` - NOTE: A caveat! You need to manage the changes yourself
 - added 2 waybar styles. Adopted from ML4W; `ML4W modern and ML4W modern mixed`
-
-> Changes / Updates that are in development branch:
+- Minor update on Rofi Beats - added station
 - updated copy.sh to offer some User Scripts restoration when running copy.sh
 - waybar "sleek" config tweaked
 
