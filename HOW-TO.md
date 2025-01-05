@@ -1,5 +1,5 @@
 ### This will be a collection of How to which is mostly posted on the [`DISCORD SERVER`](https://discord.gg/9JEgZsfhex )
-### In addition to [TIPS](./TIPS), this will be more for "targetted" 
+### In addition to [TIPS](./TIPS), this will be more for "targeted customizations" 
 
 ## Waybar Costumization
 huge thanks to @dwilliams62 for posting this to Discord

@@ -122,4 +122,4 @@
 
 
 #### 🔒 hypridle and hyprlock
-  - All configs are in  `~/.config/hypr/`. `hypridle.conf` and `hyprlock.conf` . Edit as you see fit for you   
+  - All configs are in  `~/.config/hypr/`. `hypridle.conf` and `hyprlock.conf` . Edit as you see fit for your needs 

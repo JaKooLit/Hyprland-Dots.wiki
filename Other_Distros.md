@@ -30,3 +30,6 @@ Other Distros:
 - pamixer from overlays (zugaina), broke the volume increase function. It does not accept limiting volume to 150%. Suggest you install pamixer from [`SOURCE`](https://github.com/cdemoulins/pamixer)
 
 <img align="center" width="100%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Hyprland-ScreenShots/Gentoo/Gentoo.png" />
+
+### ⁉️ Hey how about non-systemd distros like Void and Artix?
+- no plans at this moment. But if you install the packages yourself, in theory, KooL's Dots should work

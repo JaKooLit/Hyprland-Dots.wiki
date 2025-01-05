@@ -14,8 +14,9 @@
 > [!NOTE]
 > Ubuntu - Hyprland Project
 - Just a small note regarding Ubuntu Hyprland Github Project. Branches contains and as per Ubuntu Versions. Refer to branches Readme for installations
+- Ubuntu 24.04 LTS will pull from releases and rest will pull from branches. This was due to Ubuntu 24.04 can only install a very old version of Hyprland in which some Hyprland settings are not compatible
 
-### 🔁 It is highly recommend, that in order to update to newer dot files (Hyprland-Dots), re-download and re-run the <distro>-Hyprland scripts above.
+### 🔁 It is highly recommend, that in order to update to newer dot files (Hyprland-Dots), re-download and re-run the <distro>-Hyprland scripts above. 
 - This is because to ensure that apps / packages are properly installed. You will get the latest released version of the dotfiles.
 
 
@@ -85,13 +86,13 @@ ln -sf "$HOME/.config/waybar/style/<any waybar style of choice>" "$HOME/.config/
 > Be sure to check the created the backup folders in ~/Pictures and ~/.config and delete as required. Hyprland-Dots v2.2 creates a backup whenever you ran either copy.sh or release.sh or even the distro-Hyprland install scripts 
 
 - at the moment, to update dots is to ran the automatic copy of dots (see above)
-- after copy, log-out/log-in and then restore some settings from the created -backup folders in ~/.config/ . Previous ~/Pictures/wallpapers are also being backed up with file wallpapers-backup
+- after copy, log-out/log-in and then restore some settings from the created -backup folders in ~/.config/ . 
 
 >[!TIP]
-> KooL's dots v2.3.8, it will offer to restore all the files in `~/.config/hypr/UserConfigs/` directory.
+> KooL's dots v2.3.8, it will offer to restore all the files in `~/.config/hypr/UserConfigs/` and `~/.config/hypr/UserScripts/` directory.
 
 ### 🎇 WARNING! on restoring the files in UserConfigs
-- if you restore the files in UserConfigs directory, you have the manage the changes or updates from the Hyprland team
+- if you restore the files in UserConfigs directory, you have to manage the changes or updates from the Hyprland
 
 
 ### Development Branch

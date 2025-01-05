@@ -10,21 +10,21 @@
 - **Media Player** --- mpv
 - **Lock Screen** --- hyprlock
 - **gtk-settings** --- nwg-look
-- **qt-apps theming** --- qt5ct & kvantum
+- **qt-apps theming** --- qt6ct, qt5ct & kvantum
 - **Color Pallete Generator** --- wallust (make sure v3 or dev . old version wont work)
 - **Polkit** --- polkit-gnome or polkit-kde. (but preferred polkit-gnome as kde pull lots of plasma stuff)
 - **Logout/Powermenu** --- wlogout
 - **Image Manipulation** --- imagemagick
 
 ## Additional packages / apps 
-- brightnessctl
-- playerctl
-- pavucontrol
-- hypridle
+- **monitor brightness (laptop)** -- brightnessctl
+- **Multimedia keys**  -- playerctl
+- **Audio Manupilution** --pavucontrol
+- **Idle Manipulataion** --hypridle
 
 ## Additional packages / apps 
-- pyprland (Plugins)
-- Aylurs Gtk Shell (for overview)
+- **pyprland (Plugins)** -- drop down term  and desktop zoom
+- **Aylurs Gtk Shell** -- for Window overview
 
 ### Optional
 - **File Manager** - Thunar
@@ -37,18 +37,21 @@
 #### <u>These are just small list. You can edit/view on the distro-hyprland install scripts below<u>
 
 ## Installation
-- See Readme for dots
+- See Readme on each Hyprland Scripts
 
 - [Fedora-Linux](https://github.com/JaKooLit/Fedora-Hyprland)
 
-- [Debian/Ubuntu-Linux](https://github.com/JaKooLit/Debian-Hyprland)
-
-- [Ubuntu 24.04 LTS Linux](https://github.com/JaKooLit/Debian-Hyprland/tree/Ubuntu-24.04-LTS)
-
 - [Arch-Linux](https://github.com/JaKooLit/Arch-Hyprland)
 
-- [OpenSUSE(Tumbleweed)](https://github.com/JaKooLit/OpenSuse-Hyprland)
+- [NixOS](https://github.com/JaKooLit/NixOS-Hyprland)
+
+- [OpenSUSE Tumbleweed](https://github.com/JaKooLit/OpenSuse-Hyprland)
+
+- [Debian Trixie & SID Linux](https://github.com/JaKooLit/Debian-Hyprland)
+
+- [Ubuntu Linux](https://github.com/JaKooLit/Ubuntu-Hyprland)
 
 ## Keybindings
-- SUPER H for a quick launch of keyhints which contains most used keybinds
-- SUPER E - choose "View Keybinds" to view/edit Keybinds
+- `SUPER H` for a quick launch of keyhints which contains most used keybinds
+- `SUPER SHIFT K` to search configured keybinds
+- `SUPER E` - choose "View Keybinds" to view/edit Keybinds
