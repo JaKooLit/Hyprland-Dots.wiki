@@ -17,6 +17,7 @@
 - tweaks on keybinds (added some names) to make it easier to search using rofi
 - added waybar style - catpuccin frappe
 - Some rofi tweaks
+- disabled `env = LIBGL_ALWAYS_SOFTWARE,1` for a VM install since on my test, hyprland is crashing
 
 > Thanks to these beautiful people for donating / sponsoring for the past 3 months
 - Pain (Ko-Fi - Monthly)
