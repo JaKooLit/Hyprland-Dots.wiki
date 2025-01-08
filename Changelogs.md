@@ -17,6 +17,8 @@
 - tweaks on keybinds (added some names) to make it easier to search using rofi
 - added waybar style - catpuccin frappe
 - Some rofi tweaks
+- fix waybar-wallust colors not applying
+- battery not charging waybar animation changes to reduce cpu usage as per wiki
 - disabled `env = LIBGL_ALWAYS_SOFTWARE,1` for a VM install since on my test, hyprland is crashing
 
 > Thanks to these beautiful people for donating / sponsoring for the past 3 months
