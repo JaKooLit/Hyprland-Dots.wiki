@@ -1,4 +1,45 @@
 Created this for easy reference rather than clicking each releases
+# v2.3.8
+Well, my video was just out about few hours about the changes
+
+Lord Vaxry is cooking something about qt6 , qml, qt apps, etc
+
+So I better put this a release and start adjusting for his next big update. Maybe?
+Its good so we dont have to rely other apps themes, decorations, [ not sure up to now if those were the case :) ]
+
+Anyway, as always, here are the changes
+v2.3.8
+
+> Changes / Updates:
+- updated copy.sh to choose less than 1440p from =< 1080p to cover anything less than 1440p monitor resolutions
+- updated copy.sh - fix multiple copying of config/hypr directory which prompts to restore some User configurations
+- updated copy.sh - added hyprcursor version of Bibata Ice Cursor. NOTE. You need to download the bibata hyprcursor version from https://github.com/JaKooLit/GTK-themes-icons/blob/main/icon/Bibata-Modern-Ice.zip
+- moved / added the power-profiles-daemon waybar module to mobo / mobo drawer
+- by default, high resolution and high refresh rate are enabled by default
+- some changes on default UserSettings.conf
+- kvantum color scheme changes
+- Updated `copy.sh` to offer restoration of all files in `UserConfigs.conf` - NOTE: A caveat! You need to manage the changes yourself
+- added 2 waybar styles. Adopted from ML4W; `ML4W modern and ML4W modern mixed`
+- Minor update on Rofi Beats - added station
+- updated copy.sh to offer some User Scripts restoration when running copy.sh
+- waybar "sleek" config tweaked
+- tweaks on keybinds (added some names) to make it easier to search using rofi
+- added waybar style - catpuccin frappe
+- Some rofi tweaks
+- fix waybar-wallust colors not applying
+- battery not charging waybar animation changes to reduce cpu usage as per wiki
+- disabled `env = LIBGL_ALWAYS_SOFTWARE,1` for a VM install since on my test, hyprland is crashing
+
+> Thanks to these beautiful people for donating / sponsoring for the past 3 months
+- Pain (Ko-Fi - Monthly)
+- Milan (Ko-Fi - Monthly) 
+- Mikel (Ko-Fi)
+- ddubs (Ko-Fi)
+- Lumipyry (Ko-Fi)
+- Ichfeis (Github)
+- frankperrakis (Github)
+- Chromeghost (Buy me coffee)
+
 
 # v2.3.7
 Well its not really a new release since I have switched to upstream versions on my Distro-Hyprland scripts.
