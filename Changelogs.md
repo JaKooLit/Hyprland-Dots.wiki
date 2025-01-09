@@ -3,7 +3,7 @@
 #### v2.3.9
 > Changes / Updates:
 - added hyprland-qt-support (as per wiki)
-
+- added betterbird on windowrules, ags icom, workspace rw
 
 #### v2.3.8
 > Changes / Updates:
