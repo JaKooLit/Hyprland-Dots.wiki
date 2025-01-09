@@ -1,5 +1,10 @@
 ## CHANGELOG
 
+#### v2.3.9
+> Changes / Updates:
+- added hyprland-qt-support (as per wiki)
+
+
 #### v2.3.8
 > Changes / Updates:
 - updated copy.sh to choose less than 1440p from =< 1080p to cover anything less than 1440p monitor resolutions
