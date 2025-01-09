@@ -4,6 +4,7 @@
 > Changes / Updates:
 - added hyprland-qt-support (as per wiki)
 - added betterbird on windowrules, ags icom, workspace rw
+- Searchable keybinds correction. Pressing `SUPER SHIFT K` again  will close rofi
 
 #### v2.3.8
 > Changes / Updates:
