@@ -7,6 +7,7 @@
 - Searchable keybinds correction. Pressing `SUPER SHIFT K` again  will close rofi
 - added CachyOS browsers on workspace waybar and window rules
 - tweaked refresh.sh cause wallust color does not apply to waybar sometimes
+- tweaked initial-boot.sh - dark theme was not loaded since it is not available at the GTK-themes-icons repo
 
 #### v2.3.8
 > Changes / Updates:
