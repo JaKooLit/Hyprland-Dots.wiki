@@ -9,6 +9,9 @@
 - tweaked refresh.sh cause wallust color does not apply to waybar sometimes
 - tweaked initial-boot.sh - dark theme was not loaded since it is not available at the GTK-themes-icons repo
 
+> fixes / done from issues & discussions
+- fixed switching of multiple keyboard layout  [Fix](https://github.com/JaKooLit/Ubuntu-Hyprland/issues/33)
+
 #### v2.3.8
 > Changes / Updates:
 - updated copy.sh to choose less than 1440p from =< 1080p to cover anything less than 1440p monitor resolutions
