@@ -1,6 +1,6 @@
 ## CHANGELOG
 
-#### v2.3.9
+### v2.3.9
 > Changes / Updates:
 - added hyprland-qt-support (as per wiki)
 - added betterbird on windowrules, ags icom, workspace rw
@@ -22,7 +22,7 @@
 - switched default oh-my-zsh styles to `funky`
 - added some modified fastfetch-compact logo as per distro
 
-#### v2.3.8
+### v2.3.8
 > Changes / Updates:
 - updated copy.sh to choose less than 1440p from =< 1080p to cover anything less than 1440p monitor resolutions
 - updated copy.sh - fix multiple copying of config/hypr directory which prompts to restore some User configurations
@@ -54,7 +54,7 @@
 - Chromeghost (Buy me coffee)
 
 
-#### v2.3.7
+### v2.3.7
 > Changes / Updates:
 - hyprland-workspace#rw update
 - initial wallpaper, waybar style changed
@@ -102,7 +102,7 @@
 - frankperrakis (Github)
 
 
-#### v2.3.6, v2.3.6-1, v2.3.6-2
+### v2.3.6, v2.3.6-1, v2.3.6-2
 > Changes / Updates:
 - Separated waybar workspaces modules to "shorten" a bit the main waybar modules file 
 - some wallust templates updates
@@ -122,7 +122,7 @@
 - AGS overview respect monitor scale. Huge Thanks to @threehymns [`MR #434`](https://github.com/JaKooLit/Hyprland-Dots/pull/434)
 
 
-#### v2.3.5
+### v2.3.5
 > Changes / Updates:
 - added org.mozilla.firefox into waybar module workspaces#rw since fedora decided to name it like that (phew)
 - minor waybar [TOP]-minimal - Long tweak
@@ -131,7 +131,7 @@
 > fixes from issues:
 - updated switchkeyboard layout [`issue #422`](https://github.com/JaKooLit/Hyprland-Dots/issues/422)
 
-#### v2.3.4
+### v2.3.4
 > Changes / Updates:
 - animations: - Smoother animation
 - Decoration and Animations are on different file (UserDecorAnimations.conf)
@@ -155,7 +155,7 @@
 - added New Waybar config and Style ` [TOP] Everforest and [Extra] EverForest ` - Thanks to @MID3EE-ARCH [#417](https://github.com/JaKooLit/Hyprland-Dots/pull/417)
 
 
-#### v2.3.3
+### v2.3.3
 > Changes / Updates:
 - disabled background opacity on kitty config and let hyprland deal with background opacity via window rules
 - added SUPER ALT O to disable opacity to an active window
@@ -168,7 +168,7 @@
 - nvim config double synchornization. Thanks to @MID3EE-ARCH [#408](https://github.com/JaKooLit/Hyprland-Dots/pull/408)
 
 
-#### v2.3.2
+### v2.3.2
 > Changes / Updates:
 - updated and added some wallpaper effects
 - Some script/code cleanups
@@ -200,7 +200,7 @@
 - @Spuxy
 
 
-#### v2.3.1 + v2.3.1-1
+### v2.3.1 + v2.3.1-1
 - Rofi beats improvement thanks to @LamidoKing
 - small adjustment on Gamemode.sh (swww breaking wallpaper)
 - Small improvement to Brightness.sh (backlight) thanks to @Eccys
@@ -211,7 +211,7 @@
 - Hyprlock tweaks and adjustments  
 - Wlogout icons tweaks
 
-#### v2.3
+### v2.3
 - Quick edit (SUPER E) - change view to edit
 - new_status=master added on Hyprland settings
 - cursor section added on UserSettings.conf
@@ -220,7 +220,7 @@
 - updated fastfetch config 
 - updated waybar module network speed to bytes/s from bits/s
 
-#### v2.2.14
+### v2.2.14
 - Added mp4 support for Rofi Beats
 - waybar style tweaks
 - Added a kill PID (SUPER SHIFT Q) - this kills the active window
@@ -231,7 +231,7 @@
 - Update rofi beats to select user's choice thanks to @dazWiLLiE
 - Disable pyprland for Debian/ubuntu. This is via checking if dpkg is present
 
-#### v2.2.13 
+### v2.2.13 
 - some updates on WindowRules.conf
 - updated media keybinds so will still work even lockscreen is active
 - Change backup behaviour of copy.sh to prevent creating multiple backups for wallpapers directory. Will create only 1 backup
@@ -251,7 +251,7 @@
     <img align="center" width="49%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Changelogs-Screenshots/v2.2.13/Effects.png" /> <img align="center" width="49%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Changelogs-Screenshots/v2.2.13/Effects1.png" />   
     <img align="center" width="49%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Changelogs-Screenshots/v2.2.13/Effects2.png" /> <img align="center" width="49%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Changelogs-Screenshots/v2.2.13/Effects3.png" />
 
-#### v2.2.12 
+### v2.2.12 
 - some updates on WindowRules.conf
 - Dwindle Layout is now default layout
 - some animation changes
@@ -267,7 +267,7 @@
 - added fastfetch config. Note, Debian / Ubuntu users, you need to download and install from Fastfetch github page
 - added a compact fastfetch config. Thanks to @JohnRTitor. Can invoke the compact config by `fastfetch --config ~/.config/fastfetch/config-compact.jsonc` or  can be `alias cfastfetch="fastfetch --config ~/.config/fastfetch/config-compact.jsonc"` on your ~/.bashrc or ~/.zshrc 
 
-#### v2.2.11
+### v2.2.11
 - small tweak on WindowRules.conf
 - fixed hyprlock delay due to weather. thanks to @SherLock707
 - couple of typo and bug fixes
@@ -289,7 +289,7 @@ https://github.com/JaKooLit/Hyprland-Dots/assets/85185940/6e5701f3-ffbc-404b-889
     <img align="center" width="49%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Changelogs-Screenshots/v2.2.11/ags.png" /> <img align="center" width="49%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Changelogs-Screenshots/v2.2.11/ags.png" /> 
 
 
-#### v2.2.10
+### v2.2.10
 - xwayland fix for pywal. Thanks to @Dreded
 - small update on windowrule - floating thunar dialogs
 - added WorkspaceRules.Conf - to assign workspace rules, ie, assigning specific workspace into a certain monitors
@@ -302,21 +302,21 @@ https://github.com/JaKooLit/Hyprland-Dots/assets/85185940/6e5701f3-ffbc-404b-889
     <img align="center" width="49%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Changelogs-Screenshots/v2.2.10/rof5.png" /> <img align="center" width="49%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Changelogs-Screenshots/v2.2.10/rofi6.png" />   
     <img align="center" width="49%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Changelogs-Screenshots/v2.2.10/rofi7.png" /> <img align="center" width="49%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Changelogs-Screenshots/v2.2.10/rofi8.png" />
 
-#### v2.2.9
+### v2.2.9
 - updated waybar style half moon to be part of Dark waybar styles
 - small hyprlock config update (grace period to 0)
 - moving of Sounds.sh from UserScripts to scripts.
 - some small tweaks of the configs
 - updated rofi beats
 
-#### v2.2.8
+### v2.2.8
 - Introducing hypridle and hyprlock. Thanks to @SherLock707 for the initial config
 - updated initial_boot.sh
 - added half-moon waybar style - NOTE: This waybar style is only for some waybar configs
 - added to choose wether wanted a 12H format style. thanks to @dhelgerson for the initial PR
 - minor changes on rofibeats.sh
 
-#### v2.2.7
+### v2.2.7
 - rofi emoji script fix
 - volume script fix incrementing twice when unmuting using volume keys.
 - increase volume to max 150%. Thanks to @Sipper1236
@@ -330,19 +330,19 @@ https://github.com/JaKooLit/Hyprland-Dots/assets/85185940/6e5701f3-ffbc-404b-889
 - Added a google search through rofi
 
 
-#### v2.2.6
+### v2.2.6
 - Change keybind for Keyboard layout switching. (SHIFT ALT_L) Shift and Left Alt key
 - fixed comment's extra #. Credit to @Ryuuyas
 - Switched kvantum and qt apps dark and light themes from Tokyo-Night to Catppuccin-Mocha and Catppuccin-Latte. Credit to @prasanthrangan since I have copied the kvantum themes, qt5ct and qt6ct colors from his amazing hyprdots
 - Fixed workspace switching keybind with better compatibility with various keyboard layouts. 
 
-#### v2.2.5
+### v2.2.5
 - Added sound effect for volume and screenshot (thanks to @KKV9)
 - Fixed wallpaper settings for a valid monitor (thanks to @xdonu2x)
 - Fixed WaybarCava.sh (thanks to @ppfloydde)
 - remove extra # to correct latest hyprland update errors
 
-#### v2.2.4
+### v2.2.4
 - Introduced upgrade.sh (it uses rsync)
 - Enhance Logging of Copy.sh to easy debugging if things go side-ways
 - swaync color fix
@@ -353,7 +353,7 @@ https://github.com/JaKooLit/Hyprland-Dots/assets/85185940/6e5701f3-ffbc-404b-889
 - Fixed cava creating multiple instances
 - updated rofi beats to kill mpv instead of -f http
 
-#### v2.2.3
+### v2.2.3
 - Some keybinds changes. Like Rofi beats is now super shift M, SUPER ALT L for changing layout.. etc etc.. be sure to check the updated Hints and of course keybinds.
 - Added custom waybar module called cava_mviz
 - ~~Start to work on upgrade script to only not touch UserConfigs and UserScripts folder inside hypr folder~~
@@ -365,7 +365,7 @@ https://github.com/JaKooLit/Hyprland-Dots/assets/85185940/6e5701f3-ffbc-404b-889
 <p align="center">
     <img align="center" width="100%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Changelogs-Screenshots/v2.2.3/wallpaper_menu.png" />
 
-#### v2.2.2
+### v2.2.2
 - Screenshot active window (ALT PrintScr)
 - Cleaned up keybinds. Removal of all the vim style functions
 - Added window mode in rofi menu
@@ -376,7 +376,7 @@ https://github.com/JaKooLit/Hyprland-Dots/assets/85185940/6e5701f3-ffbc-404b-889
 <p align="center">
     <img align="center" width="100%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Changelogs-Screenshots/v2.2.2/v2.2.2.png" />
 
-#### v2.2.1
+### v2.2.1
 - Readme updated to avoid confusion between copy, install, upgrade
 - moved network speed waybar module on default layouts to not interfere with tray due to constant changing of values
 - Added Tokyo-Day kvantum theme app
@@ -394,7 +394,7 @@ https://github.com/JaKooLit/Hyprland-Dots/assets/85185940/6e5701f3-ffbc-404b-889
 - Random wallpaper changer (CTRL ALT W) will also now search wallpaper inside Dynamic-Wallpapers Folder, Dark and Light wallpapers
 - Disabled keyboard passthrough by default. Will add in tips section how to re-enable
 
-#### v2.2 , v2.2-1, v2.2-2
+### v2.2 , v2.2-1, v2.2-2
 - some keybinds were updated
 - > Waybar Styles - SUPER CTRL B
 - > Waybar Layouts - SUPER ALT B
@@ -434,7 +434,7 @@ https://github.com/JaKooLit/Hyprland-Dots/assets/85185940/6e5701f3-ffbc-404b-889
 <p align="center">
     <img align="center" width="50%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Changelogs-Screenshots/v2.2/rofi.png" /> 
 
-#### v2.1.19
+### v2.1.19
 - tweaked some rofi configs
 - improved RofiBeats.sh - Online music script. So users can easily edit to their liking
 - Major Rename on some waybar styles and layouts incorporating my avatar :)
@@ -445,7 +445,7 @@ https://github.com/JaKooLit/Hyprland-Dots/assets/85185940/6e5701f3-ffbc-404b-889
     <img align="center" width="100%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Changelogs-Screenshots/v2.1.19/waybar.png" /> <img align="center" width="100%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Changelogs-Screenshots/v2.1.19/waybar1.png" />   
     <img align="center" width="100%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Changelogs-Screenshots/v2.1.19/waybar2.png" /> <img align="center" width="100%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Changelogs-Screenshots/v2.1.19/waybar3.png" />
 
-#### v2.1.18
+### v2.1.18
 - small tweak on main config rofi
 - added LaptopDisplay.conf - This is useful for laptops. It is disabled by default. See the notes on Laptops.conf and LaptopDisplay.conf in ~/.config/hypr/configs
 - Tweaked Chrysanthemum waybar backlight. So it will be universal and not intel specific only
@@ -467,7 +467,7 @@ https://github.com/JaKooLit/Hyprland-Dots/assets/85185940/6e5701f3-ffbc-404b-889
 
 - pokemon on <distro-hyprland> install scripts but only optional and for zsh only .... for now
 
-#### v2.1.17
+### v2.1.17
 - change keybinds hyprctl reload to SUPER SHIFT R
 - added function to disable autoreload (by default, hyprctl reload is enabled). See FAQ for some details why need to add this. [`Link`](https://github.com/JaKooLit/Hyprland-Dots/wiki/4.-FAQ#-laptop-while-lid-was-closed-whenever-do-changes-on-settings-or-automatic-wallpaper-change-the-main-laptop-display-wokes-up-or-re-enabled)
 - Change initial boot behaviour... Forcing a single wallpaper to load initially. (Will change every major release :). This time would be the anime-girl-abyss :)
@@ -479,19 +479,19 @@ https://github.com/JaKooLit/Hyprland-Dots/assets/85185940/6e5701f3-ffbc-404b-889
 <p align="center">
     <img align="center" width="49%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Changelogs-Screenshots/v2.1.17/KB_layout.png" />
 
-#### v2.1.16 
+### v2.1.16 
 - final theming of pywal-wlogout. The first one is for 720p or 900p or 768p resolution. Rest is one line menu.... Unfortunately, I cant upscale my monitor so I only guess settings for 4k
 <p align="center">
     <img align="center" width="49%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Changelogs-Screenshots/v2.1.16/720p.png" /> <img align="center" width="49%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Changelogs-Screenshots/v2.1.16/1080p.png" />   
     <img align="center" width="49%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Changelogs-Screenshots/v2.1.16/1440p.png" /> 
 
-#### v2.1.15
+### v2.1.15
 - returning wlogout due to theming issues on rofi-power
 
-#### v2.1.14 
+### v2.1.14 
 - added kvantum and qt5ct for qt-apps theming.
 
-#### v2.1.13
+### v2.1.13
 - some new waybar modules themes (idle-inhibitor,backlight)
 - made all rofi configs in fixed px rather than % which causes sometimes to have offset wallpaper background
 - added waybar pywal-simple
@@ -503,7 +503,7 @@ https://github.com/JaKooLit/Hyprland-Dots/assets/85185940/6e5701f3-ffbc-404b-889
     <img align="center" width="49%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Changelogs-Screenshots/v2.1.13/rofi-power.png" /> <img align="center" width="49%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Changelogs-Screenshots/v2.1.13/rofi-waybar.png" />
 
 
-#### v2.1.12
+### v2.1.12
 - clean up waybar Layout (peony)
 - edited copy.sh to have Simple-L TOP and Chroma Tally waybar configs and styles as default for a much cleaner look :)
 - rofi power moved to the right for a much cleaner look
@@ -513,7 +513,7 @@ https://github.com/JaKooLit/Hyprland-Dots/assets/85185940/6e5701f3-ffbc-404b-889
 - a possible fix on the restart of rainbow borders
 - rofi background not changing fixed
 
-#### v2.1.11
+### v2.1.11
 - Dunst pywal
 - Waybar styles (removal of margins, adjust some paddings, etc)
 - waybar configs (small tweaks on some)
@@ -530,12 +530,12 @@ https://github.com/JaKooLit/Hyprland-Dots/assets/85185940/6e5701f3-ffbc-404b-889
     <img align="center" width="49%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Changelogs-Screenshots/v2.1.11/waybar.png" /> <img align="center" width="49%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Changelogs-Screenshots/v2.1.11/waybar2.png" />   
 
 
-#### v2.1.10
+### v2.1.10
 - mostly clean up / rewriting of scripts / and configs
 - added new-wallaper (Anime-girl by Abyss)
 - Random wallpaper auto change now increased timing to change every 15 mins
 
-#### v.2.1.9
+### v.2.1.9
 - Changelogs now every released only and not on dates where made changes
 - Added Fira Code Medium for Dunst
 - Corrected Dark Light script (small mistake)
@@ -546,7 +546,7 @@ https://github.com/JaKooLit/Hyprland-Dots/assets/85185940/6e5701f3-ffbc-404b-889
 <p align="center">
     <img align="center" width="49%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Changelogs-Screenshots/v2.1.9/rofipower.png" /> 
 
-#### 23-Nov-2023
+### 23-Nov-2023
 - Dark rofi theme enhanced 
 <p align="center">
     <img align="center" width="49%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Changelogs-Screenshots/rofi-23-11-23/rofi1.png" /> <img align="center" width="49%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Changelogs-Screenshots/rofi-23-11-23/rofi5.png" />   
@@ -562,19 +562,19 @@ https://github.com/JaKooLit/Hyprland-Dots/assets/85185940/6e5701f3-ffbc-404b-889
 
 
 
-#### 22-Nov-2023
+### 22-Nov-2023
 - Removal of unnecessary margins on waybar styles which causes misalignments of waybar modules in vertical layout
 - fixed alignment of backlight module in vertical waybar layout
 
-#### 21-Nov-2023
+### 21-Nov-2023
 - added a small file in ~/.config/hypr/ to indicate the version number. (Note that this will always be higher than the released version)
 
-#### 20-Nov-2023
+### 20-Nov-2023
 - added Rose-Pine waybar style
 - Officially moved Changelogs into WIKI
 - waybar styles are tweaked
 
-#### 19-Nov-2023
+### 19-Nov-2023
 - Created a wiki page to utilize a centralized tips and FAQ. And also to not over populate Readme page
 - Tweaks on rofi themes
 - Move distro installation of dots to releases instead of upstream
@@ -585,7 +585,7 @@ https://github.com/JaKooLit/Hyprland-Dots/assets/85185940/6e5701f3-ffbc-404b-889
 
 - more rofi screenshots [`Link`](https://github.com/JaKooLit/screenshots/tree/main/Changelogs-Screenshots/rofi-19-11-23)  
 
-#### 16-Nov-2023
+### 16-Nov-2023
 - added function to download from releases only and not from upstream repo
 ```bash
 chmod +x release.sh
@@ -596,7 +596,7 @@ chmod +x release.sh
 <p align="center">
     <img align="center" width="49%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Changelogs-Screenshots/16-11-2023-KeyBinds.png" /> 
 
-#### 15-Nov-2023
+### 15-Nov-2023
 - edited pywal.css waybar style.
 - waybar configs and styles renamed.
 - removed / added wallpaper
@@ -610,15 +610,15 @@ chmod +x release.sh
 
 - for more waybar screenshots, check [`Link`](https://github.com/JaKooLit/screenshots/tree/main/Hyprland-V2-Screenshots/waybar)
 
-#### 13-Nov-2023
+### 13-Nov-2023
 - created a separated conf for Laptop (Laptops.conf) in ~/.config/hyp/configs . This was mostly from Keybinds.conf. This is just to easily identity for laptop Keybinds specific.
 
-#### 12-Nov-2023
+### 12-Nov-2023
 - added monitor resolution for better rofi appearance
 <p align="center">
     <img align="center" width="49%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Changelogs-Screenshots/12-11-2023-resolution.png" /> 
 
-#### 11-Nov-2023
+### 11-Nov-2023
 - Cleanup / renaming of waybar styles and layouts for human readable output
 - added Catppuccin Mocha and Latte waybar themes
 - Scripts and rofi adjustments in line with waybar cleaning and renaming
@@ -626,7 +626,7 @@ chmod +x release.sh
 - Drop support for "mauve" waybar style.. I think nobody is using it anyway :)
 - Added random wallpaper switcher every 5 minutes. can adjust the timer by editing ~/.config/hypr/scripts/RandomWallpaper.sh. Wallpapers path can be adjust in ~/.config/hypr/configs/Execs.conf
 
-#### 10-Nov-2023
+### 10-Nov-2023
 - Waybar styles menu. (SUPER SHIFT W) Thanks to @Krautt
 - added different styles of hyprland/workspaces
 - Some changes on waybar modules 
@@ -637,10 +637,10 @@ chmod +x release.sh
 - added ricing tips (checkout Readme)
 - renamed waybar styles
 
-#### 08-Nov-2023
+### 08-Nov-2023
  - some small tweak... I have made some small note on Wlogout.sh located in ~/.config/hypr/scripts . This is to adjust for screen resolution.
 
-#### 06-Nov-2023
+### 06-Nov-2023
 - Hyprland-Dots-v2 Featuring rofi, kitty and pywal and adding Hint Button to Assist new users
 - Screenshots
 <p align="center">
@@ -650,7 +650,7 @@ chmod +x release.sh
 - More Screenshots can be viewed here
 -Hyprland-Dots-v2 Changes [`Link`](https://github.com/JaKooLit/screenshots/tree/main/Hyprland-V2-Screenshots/General)
 
-#### 04-Nov-2023
+### 04-Nov-2023
 - Various clean up scripts (change all to !#/bin/bash shebangs) except pythons!
 - Tweaked abit Wofi Beats (SUPER CTRL S) to have a better notification
 <p align="center">
@@ -660,22 +660,22 @@ chmod +x release.sh
 <p align="center">
     <img align="center" width="49%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Changelogs-Screenshots/04-11-2023-wlogout.png" />
     
-#### 28-Oct-2023
+### 28-Oct-2023
 - Various fixes / cleanup on waybar and modules
 - added simple layout 2 (can be summoned with SUPER ALT W)
 <p align="center">
     <img align="center" width="49%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Changelogs-Screenshots/28-10-23-Simple2Layout.png" /> 
 
-#### 26-Oct-2023
+### 26-Oct-2023
 - Automatic nvidia gpu detection and setting WLR_NO_CURSORS of ENVariables.conf automatically
 
-#### 24-Oct-2023
+### 24-Oct-2023
 - fix lots of waybar stylings
 - introducing waybar separators (only in default)
 <p align="center">
     <img align="center" width="49%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Changelogs-Screenshots/24-10-2-23-waybar-separator.png" /> 
 
-#### 22 Oct 2023
+### 22 Oct 2023
 - initial commit
 - adding some waybar layouts (Super Alt W). YOu can also choose colors of your waybar panels (Super Shift W)
 #### 📷 Screenshots of changes. Click to magnify
