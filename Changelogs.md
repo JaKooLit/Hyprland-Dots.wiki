@@ -13,6 +13,11 @@
 > fixes / done from issues & discussions
 - fixed switching of multiple keyboard layout  [Fix](https://github.com/JaKooLit/Ubuntu-Hyprland/issues/33)
 
+> changes on my distro-hyprland install scripts which pull this repo (only major changes)
+- switched to final version of ags v1 (v1.9.0)
+- switched default oh-my-zsh styles to `funky`
+- added some modified fastfetch-compact logo as per distro
+
 #### v2.3.8
 > Changes / Updates:
 - updated copy.sh to choose less than 1440p from =< 1080p to cover anything less than 1440p monitor resolutions
