@@ -2,11 +2,10 @@
 
 <h3 align="left">
 	<img src="https://github.com/JaKooLit/Telegram-Animated-Emojis/blob/main/Objects/Toolbox.webp" alt="Sparkles" width="24" height="24" />
-	### v2.3.0
-	<img src="https://github.com/JaKooLit/Telegram-Animated-Emojis/blob/main/Activity/Sparkles.webp" alt="Sparkles" width="24" height="24" />
+	v2.3.9
+	<img src="https://github.com/JaKooLit/Telegram-Animated-Emojis/blob/main/Objects/Toolbox.webp" alt="Sparkles" width="24" height="24" />
 </h3>
 
-### v2.3.9
 > Changes / Updates:
 - added hyprland-qt-support (as per wiki)
 - added betterbird on windowrules, ags icom, workspace rw
@@ -28,7 +27,12 @@
 - switched default oh-my-zsh styles to `funky`
 - added some modified fastfetch-compact logo as per distro
 
-### v2.3.8
+<h3 align="left">
+	<img src="https://github.com/JaKooLit/Telegram-Animated-Emojis/blob/main/Objects/Toolbox.webp" alt="Sparkles" width="24" height="24" />
+	v2.3.8
+	<img src="https://github.com/JaKooLit/Telegram-Animated-Emojis/blob/main/Objects/Toolbox.webp" alt="Sparkles" width="24" height="24" />
+</h3>
+
 > Changes / Updates:
 - updated copy.sh to choose less than 1440p from =< 1080p to cover anything less than 1440p monitor resolutions
 - updated copy.sh - fix multiple copying of config/hypr directory which prompts to restore some User configurations
@@ -59,8 +63,12 @@
 - frankperrakis (Github)
 - Chromeghost (Buy me coffee)
 
+<h3 align="left">
+	<img src="https://github.com/JaKooLit/Telegram-Animated-Emojis/blob/main/Objects/Toolbox.webp" alt="Sparkles" width="24" height="24" />
+	v2.3.7
+	<img src="https://github.com/JaKooLit/Telegram-Animated-Emojis/blob/main/Objects/Toolbox.webp" alt="Sparkles" width="24" height="24" />
+</h3>
 
-### v2.3.7
 > Changes / Updates:
 - hyprland-workspace#rw update
 - initial wallpaper, waybar style changed
@@ -107,8 +115,12 @@
 - Ichfeis (Github)
 - frankperrakis (Github)
 
+<h3 align="left">
+	<img src="https://github.com/JaKooLit/Telegram-Animated-Emojis/blob/main/Objects/Toolbox.webp" alt="Sparkles" width="24" height="24" />
+	v2.3.6, v2.3.6-1, v2.3.6-2
+	<img src="https://github.com/JaKooLit/Telegram-Animated-Emojis/blob/main/Objects/Toolbox.webp" alt="Sparkles" width="24" height="24" />
+</h3>
 
-### v2.3.6, v2.3.6-1, v2.3.6-2
 > Changes / Updates:
 - Separated waybar workspaces modules to "shorten" a bit the main waybar modules file 
 - some wallust templates updates
@@ -128,7 +140,12 @@
 - AGS overview respect monitor scale. Huge Thanks to @threehymns [`MR #434`](https://github.com/JaKooLit/Hyprland-Dots/pull/434)
 
 
-### v2.3.5
+<h3 align="left">
+	<img src="https://github.com/JaKooLit/Telegram-Animated-Emojis/blob/main/Objects/Toolbox.webp" alt="Sparkles" width="24" height="24" />
+	v2.3.5
+	<img src="https://github.com/JaKooLit/Telegram-Animated-Emojis/blob/main/Objects/Toolbox.webp" alt="Sparkles" width="24" height="24" />
+</h3>
+
 > Changes / Updates:
 - added org.mozilla.firefox into waybar module workspaces#rw since fedora decided to name it like that (phew)
 - minor waybar [TOP]-minimal - Long tweak
@@ -137,7 +154,12 @@
 > fixes from issues:
 - updated switchkeyboard layout [`issue #422`](https://github.com/JaKooLit/Hyprland-Dots/issues/422)
 
-### v2.3.4
+<h3 align="left">
+	<img src="https://github.com/JaKooLit/Telegram-Animated-Emojis/blob/main/Objects/Toolbox.webp" alt="Sparkles" width="24" height="24" />
+	v2.3.4
+	<img src="https://github.com/JaKooLit/Telegram-Animated-Emojis/blob/main/Objects/Toolbox.webp" alt="Sparkles" width="24" height="24" />
+</h3>
+
 > Changes / Updates:
 - animations: - Smoother animation
 - Decoration and Animations are on different file (UserDecorAnimations.conf)
@@ -161,7 +183,12 @@
 - added New Waybar config and Style ` [TOP] Everforest and [Extra] EverForest ` - Thanks to @MID3EE-ARCH [#417](https://github.com/JaKooLit/Hyprland-Dots/pull/417)
 
 
-### v2.3.3
+<h3 align="left">
+	<img src="https://github.com/JaKooLit/Telegram-Animated-Emojis/blob/main/Objects/Toolbox.webp" alt="Sparkles" width="24" height="24" />
+	v2.3.3
+	<img src="https://github.com/JaKooLit/Telegram-Animated-Emojis/blob/main/Objects/Toolbox.webp" alt="Sparkles" width="24" height="24" />
+</h3>
+
 > Changes / Updates:
 - disabled background opacity on kitty config and let hyprland deal with background opacity via window rules
 - added SUPER ALT O to disable opacity to an active window
@@ -174,7 +201,12 @@
 - nvim config double synchornization. Thanks to @MID3EE-ARCH [#408](https://github.com/JaKooLit/Hyprland-Dots/pull/408)
 
 
-### v2.3.2
+<h3 align="left">
+	<img src="https://github.com/JaKooLit/Telegram-Animated-Emojis/blob/main/Objects/Toolbox.webp" alt="Sparkles" width="24" height="24" />
+	v2.3.2
+	<img src="https://github.com/JaKooLit/Telegram-Animated-Emojis/blob/main/Objects/Toolbox.webp" alt="Sparkles" width="24" height="24" />
+</h3>
+
 > Changes / Updates:
 - updated and added some wallpaper effects
 - Some script/code cleanups
@@ -205,8 +237,12 @@
 - @milankozlovic
 - @Spuxy
 
+<h3 align="left">
+	<img src="https://github.com/JaKooLit/Telegram-Animated-Emojis/blob/main/Objects/Toolbox.webp" alt="Sparkles" width="24" height="24" />
+	v2.3.1 + v2.3.1-1
+	<img src="https://github.com/JaKooLit/Telegram-Animated-Emojis/blob/main/Objects/Toolbox.webp" alt="Sparkles" width="24" height="24" />
+</h3>
 
-### v2.3.1 + v2.3.1-1
 - Rofi beats improvement thanks to @LamidoKing
 - small adjustment on Gamemode.sh (swww breaking wallpaper)
 - Small improvement to Brightness.sh (backlight) thanks to @Eccys
@@ -217,7 +253,12 @@
 - Hyprlock tweaks and adjustments  
 - Wlogout icons tweaks
 
-### v2.3
+<h3 align="left">
+	<img src="https://github.com/JaKooLit/Telegram-Animated-Emojis/blob/main/Objects/Toolbox.webp" alt="Sparkles" width="24" height="24" />
+	v2.3.0
+	<img src="https://github.com/JaKooLit/Telegram-Animated-Emojis/blob/main/Objects/Toolbox.webp" alt="Sparkles" width="24" height="24" />
+</h3>
+
 - Quick edit (SUPER E) - change view to edit
 - new_status=master added on Hyprland settings
 - cursor section added on UserSettings.conf
