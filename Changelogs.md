@@ -1,8 +1,6 @@
-## CHANGELOG
-
 <h3 align="left">
 	<img src="https://github.com/JaKooLit/Telegram-Animated-Emojis/blob/main/Objects/Toolbox.webp" alt="Sparkles" width="24" height="24" />
-	v2.3.9
+	v2.3.9 (main)
 	<img src="https://github.com/JaKooLit/Telegram-Animated-Emojis/blob/main/Objects/Toolbox.webp" alt="Sparkles" width="24" height="24" />
 </h3>
 
@@ -26,6 +24,7 @@
 - switched to final version of ags v1 (v1.9.0)
 - switched default oh-my-zsh styles to `funky`
 - added some modified fastfetch-compact logo as per distro
+
 
 <h3 align="left">
 	<img src="https://github.com/JaKooLit/Telegram-Animated-Emojis/blob/main/Objects/Toolbox.webp" alt="Sparkles" width="24" height="24" />
