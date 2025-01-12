@@ -13,6 +13,10 @@
 > fixes / done from issues & discussions
 - fixed switching of multiple keyboard layout  [Fix](https://github.com/JaKooLit/Ubuntu-Hyprland/issues/33)
 
+> MR's
+- Improved screenshot notifications. Thanks to @SherLock707 [`MR #515`](https://github.com/JaKooLit/Hyprland-Dots/pull/515)
+
+
 > changes on my distro-hyprland install scripts which pull this repo (only major changes)
 - switched to final version of ags v1 (v1.9.0)
 - switched default oh-my-zsh styles to `funky`
