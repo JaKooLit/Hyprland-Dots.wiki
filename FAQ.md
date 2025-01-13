@@ -165,6 +165,9 @@
 - configuration of hyprlock is in `~/.config/hypr/hyprlock.conf`
 [`hyprlock link`](https://wiki.hyprland.org/Hypr-Ecosystem/hyprlock/)
 
+#### Default rofi theme is messed up by Rofi Theme Selector
+- edit `~/.config/rofi/config.rasi` and delete the last line 
+- example `@theme "/usr/share/rofi/themes/xxxx.rasi"` DELETE this linee
 
 #### 🆕 Rofi not getting auto focus, or some weird things going on with rofi 
 - Make sure you installed the ROFI-WAYLAND. Rofi will work but you will have issues
