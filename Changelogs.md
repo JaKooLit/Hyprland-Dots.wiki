@@ -15,6 +15,7 @@
 - added `hyprpolkitagent` support
 - some scripts are tweaked to get a better notification
 - Rofi changed font to Jetbrains Mono Nerd font from fira code and some minor tweaks
+- some settings from `UserSettings.conf` are moved to `DecorAnimations.conf`
 
 > fixes / done from issues & discussions
 - fixed switching of multiple keyboard layout  [Fix](https://github.com/JaKooLit/Ubuntu-Hyprland/issues/33)
