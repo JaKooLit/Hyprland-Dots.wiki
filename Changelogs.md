@@ -14,6 +14,7 @@
 - some changes on scripts which depends on rofi. Downside is only way to close the rofi is pressing esc button. However, you can execute immediately the script. ie., rofi menu is opened, by pressing Super W, it will execute wallpaper menu immediately.
 - added `hyprpolkitagent` support
 - some scripts are tweaked to get a better notification
+- Rofi changed font to Jetbrains Mono Nerd font from fira code and some minor tweaks
 
 > fixes / done from issues & discussions
 - fixed switching of multiple keyboard layout  [Fix](https://github.com/JaKooLit/Ubuntu-Hyprland/issues/33)
