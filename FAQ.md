@@ -58,13 +58,12 @@
 #### ♨️ Don't like Rainbow borders?
 - KooL's Dots v2.3.4, rainbow colors will only be on active or focused window. If you wanted rainbow colors in all window as before, edit `~/.config/hypr/UserScripts/RainbowBorders.sh`
 - KooL's Dots v2.3.1, will be offered as optional during copy / installation.
-- Simplest way is to delete `~/.config/hypr/UserScripts/RainbowBorders.sh`
-- if not, edit `~/.config/hypr/UserConfigs/Startup_Apps.conf` (Comment by adding # exec-once = $ScriptsDir/RainbowBorders.sh) & edit as well `~/.config/hypr/scripts/Refresh.sh` as well as `~/.config/hypr/scripts/RefreshNoWaybar.sh` 
-- You can also edit `~/.config/hypr/UserConfigs/UserSettings.conf` and delete `animation = borderangle...`  
+- Simplest way is to delete `~/.config/hypr/UserScripts/RainbowBorders.sh` 
+- if you want to restore rainbow borders function, rename `~/.config/hypr/UserScripts/RainbowBorders.bak.sh` to `~/.config/hypr/UserScripts/RainbowBorders.sh` . Press `SUPER ALT R` to refresh and to take effect.
 
-#### ♨️ colorful borders and just one simple border colors?
-- KooL's Dots v2.3.1, will be offered as one color only
-- edit `~/.config/hypr/UserConfigs/UserSettings.conf` . on line `col.active_border = $color0 $color2 $color9 $color12 $color15 90deg` Put any color you want .
+#### ♨️ Changing border colors and decorations?
+- `SUPER E`  Decoration & Animations . 
+- File to edit if you want to do it manually is `~/.config/hypr/UserConfigs/UserAnimations.conf`
 - Note that by default is sourcing colors from wallust. If you dont want the wallust color, around line 8 delete or put # on `source = $HOME/.config/hypr/wallust/wallust-hyprland.conf` . 
 - all the one with $color0-15 are from wallust-colors. Set colors how ever you want. [`Hyprland WIKI`](https://wiki.hyprland.org/Configuring/Variables)
 
@@ -75,10 +74,9 @@
 
 #### ♨️ Don't like nano or kitty for Quick Editor or `Super E`? (quick editor)
 - Set your default EDITOR
-- edit `~/.config/hypr/UserConfigs/ENVariables.conf` add `env = EDITOR, vim` (will be introduced in KooL's Dots v2.3.4 but disabled by default)
-- or add in your .bashrc or .zshrc `export EDITOR=vim` 
+- edit `~/.config/hypr/UserConfigs/ENVariables.conf` add `env = EDITOR, vim` (will be introduced in KooL's Dots v2.3.4 but disabled by default) 
 - above sample is making `vim` as default editor
-- Alternatively, - edit `~/.config/hypr/UserScripts/QuickEdit.sh`
+- Alternatively, edit `~/.config/hypr/UserScripts/QuickEdit.sh`
 
 #### ♨️ Themes are broken when changing dark light or NO THEMES after installing even opted to install GTK Themes
 - Check contents of ~.themes and ~.icons . If no contents, you can download from here [`GTK Themes & Icons Link`](https://github.com/JaKooLit/GTK-themes-icons)
@@ -165,7 +163,7 @@
 - configuration of hyprlock is in `~/.config/hypr/hyprlock.conf`
 [`hyprlock link`](https://wiki.hyprland.org/Hypr-Ecosystem/hyprlock/)
 
-#### Default rofi theme is messed up by Rofi Theme Selector
+#### 🖕 Default rofi theme is messed up by Rofi Theme Selector
 - edit `~/.config/rofi/config.rasi` and delete the last line 
 - example `@theme "/usr/share/rofi/themes/xxxx.rasi"` DELETE this linee
 
