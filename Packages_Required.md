@@ -11,8 +11,8 @@
 - **Lock Screen** --- hyprlock
 - **gtk-settings** --- nwg-look
 - **qt-apps theming** --- qt6ct, qt5ct & kvantum
-- **Color Pallete Generator** --- wallust (make sure v3 or dev . old version wont work)
-- **Polkit** --- polkit-gnome or polkit-kde. (but preferred polkit-gnome as kde pull lots of plasma stuff)
+- **Color Pallete Generator** --- wallust
+- **Polkit** --- hyprpolkitagent or polkit-gnome 
 - **Logout/Powermenu** --- wlogout
 - **Image Manipulation** --- imagemagick
 
@@ -24,7 +24,7 @@
 
 ## Additional packages / apps 
 - **pyprland (Plugins)** -- drop down term  and desktop zoom
-- **Aylurs Gtk Shell** -- for Window overview
+- **Aylurs Gtk Shell - v1** -- for Window overview 
 
 ### Optional
 - **File Manager** - Thunar
