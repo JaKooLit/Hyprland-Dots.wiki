@@ -29,12 +29,10 @@
 - Check logs. Probably Hyprland or any other packages was not installed properly. Or if you are using a VM, See above
 - You can also try to ran Hyprland manually. CTRL ALT F2 or F3, login as user. Once logged in, type Hyprland. If command not found, check installation log or you can re-run the install.sh script if some packages weren't installed.  Check the Distro-Hyprland/install-logs directory to see what packages failed to install.  E.g. For arch go to Arch-Hyprland/install-logs, or Debian-Hyprland/install-logs. 
 
-#### ♨️ How to change wallpaper
+#### ♨️ How to add your own wallpaper
 - Just add your wallpaper in ~/Pictures/wallpapers and choose it with SUPER W.
-- NOTE: wallpaper file name should not contain any space. you could use - or _ as spacers` This is Fixed on Hyprland-Dots v2.3.2
-- However, do note that automatic wallpaper change still in effect by default. See below for disabling the automatic wallpaper change
+
 - Dark & Light wallpapers are placed in `~/Pictures/wallpapers/Dynamic-Wallpapers/`
-- If you want to change and make it permanent, edit `~.config/hypr/UserConfigs/Startup_Apps.conf`
 
 #### 💻 Changing hyprlock default background
 - By default, hyprlock background will NOT follow current wallpaper.
