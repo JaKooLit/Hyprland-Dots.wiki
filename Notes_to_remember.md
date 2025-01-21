@@ -7,5 +7,5 @@
 
 
 ### ❎ 🐉 For Nvidia GPU users
-- After installation, only few ENV have been activated. Edit and play around `~/.config/hypr/UserConfigs/ENVariables.con` . I suggest to edit ONE by ONE and atleast logout, or better reboot. Sometimes Hyprland may crash or wont let you log in.
+- After installation, only few ENV have been activated. Edit and play around `~/.config/hypr/UserConfigs/ENVariables.conf` . I suggest to edit ONE by ONE and atleast logout, or better reboot. Sometimes Hyprland may crash or wont let you log in.
 - If you experienced that Hyprland wont start after changes, you can revert with the changes. Be prepared and dont panic. If you are in login manager and wont let you login, CTRL ALT F2 or F3, log in then change the file again. Start hyprland by typing `Hyprland` . Keep doing this until you find the right configuration for your system
