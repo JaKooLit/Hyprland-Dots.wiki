@@ -5,7 +5,6 @@
 </h3>
 
 > Changes / Updates:
-- minor hyprlock colors update
 
 
 <h3 align="left">
@@ -27,6 +26,9 @@
 - Rofi changed font to Jetbrains Mono Nerd font from fira code and some minor tweaks
 - some settings from `UserSettings.conf` are moved to `DecorAnimations.conf`
 - adjusted some waybar style fonts
+- minor hyprlock colors update
+- Separated vertical waybar modules
+- added waybar style Latte-Wallust v2 (continous bar)
 
 > fixes / done from issues & discussions
 - fixed switching of multiple keyboard layout  [Fix](https://github.com/JaKooLit/Ubuntu-Hyprland/issues/33)
