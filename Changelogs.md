@@ -1,5 +1,20 @@
 <h3 align="left">
 	<img src="https://github.com/JaKooLit/Telegram-Animated-Emojis/blob/main/Objects/Toolbox.webp" alt="Sparkles" width="24" height="24" />
+	v2.3.10 (development)
+	<img src="https://github.com/JaKooLit/Telegram-Animated-Emojis/blob/main/Objects/Toolbox.webp" alt="Sparkles" width="24" height="24" />
+</h3>
+
+> Changes / Updates:
+- added waybar styles and configs.
+- added waybar workspaces normal numbers with 10 workspaces as persistent
+- added animations menu via rofi `SUPER SHIFT A` is the default keybinds. - Collected animations from different hyprland users
+
+> MR's:
+-  Windowrules fixes and new 'negative:' Thanks to @darkeddie [`MR #535`](https://github.com/JaKooLit/Hyprland-Dots/pull/535)
+
+
+<h3 align="left">
+	<img src="https://github.com/JaKooLit/Telegram-Animated-Emojis/blob/main/Objects/Toolbox.webp" alt="Sparkles" width="24" height="24" />
 	v2.3.10
 	<img src="https://github.com/JaKooLit/Telegram-Animated-Emojis/blob/main/Objects/Toolbox.webp" alt="Sparkles" width="24" height="24" />
 </h3>
