@@ -8,6 +8,7 @@
 - added waybar styles and configs.
 - added waybar workspaces normal numbers with 10 workspaces as persistent
 - added animations menu via rofi `SUPER SHIFT A` is the default keybinds. - Collected animations from different hyprland users
+- clean up some waybar styles extra modules junks
 
 > MR's:
 -  Windowrules fixes and new 'negative:' Thanks to @darkeddie [`MR #535`](https://github.com/JaKooLit/Hyprland-Dots/pull/535)
