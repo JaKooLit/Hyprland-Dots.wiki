@@ -12,6 +12,7 @@
 
 > MR's:
 -  Windowrules fixes and new 'negative:' Thanks to @darkeddie [`MR #535`](https://github.com/JaKooLit/Hyprland-Dots/pull/535)
+- Idea: Organise apps under tags. Thanks to @darkeddie [`MR #536`](https://github.com/JaKooLit/Hyprland-Dots/pull/536)
 
 
 <h3 align="left">
