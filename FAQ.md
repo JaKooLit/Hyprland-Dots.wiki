@@ -60,10 +60,15 @@
 - if you want to restore rainbow borders function, rename `~/.config/hypr/UserScripts/RainbowBorders.bak.sh` to `~/.config/hypr/UserScripts/RainbowBorders.sh` . Press `SUPER ALT R` to refresh and to take effect.
 
 #### ♨️ Changing border colors and decorations?
-- `SUPER E`  Decoration & Animations . 
-- File to edit if you want to do it manually is `~/.config/hypr/UserConfigs/UserAnimations.conf`
+- `SUPER E`  Decoration. 
+- File to edit if you want to do it manually is `~/.config/hypr/UserConfigs/UserDecorationss.conf`
 - Note that by default is sourcing colors from wallust. If you dont want the wallust color, around line 8 delete or put # on `source = $HOME/.config/hypr/wallust/wallust-hyprland.conf` . 
 - all the one with $color0-15 are from wallust-colors. Set colors how ever you want. [`Hyprland WIKI`](https://wiki.hyprland.org/Configuring/Variables)
+
+#### 🕷 Hyprland Animations
+- starting Hyprland Dots v2.3.10, animation menu is introduced. `SUPER SHIFT A` default keybind
+- You can add your own animations in `~/.config/hypr/animations/` Choose via `SUPER SHIFT A`
+- You also edit `~/.config/hypr/UserConfigs/UserAnimations.conf` or `SUPER E Animations`. After you edit, you can copy in `~/.config/hypr/animations/` so you can load later on again fi desired.
 
 #### ♨️ Don't like pokemon-colorscripts?
 - you can uninstall it. For arch - `sudo pacman -Rns pokemon-colorscripts-git` & edit `~/.zshrc`

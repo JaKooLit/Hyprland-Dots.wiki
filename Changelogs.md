@@ -4,16 +4,6 @@
 	<img src="https://github.com/JaKooLit/Telegram-Animated-Emojis/blob/main/Objects/Toolbox.webp" alt="Sparkles" width="24" height="24" />
 </h3>
 
-> Changes / Updates:
-- added waybar styles and configs.
-- added waybar workspaces normal numbers with 10 workspaces as persistent
-- added animations menu via rofi `SUPER SHIFT A` is the default keybinds. - Collected animations from different hyprland users
-- clean up some waybar styles extra modules junks
-
-> MR's:
--  Windowrules fixes and new 'negative:' Thanks to @darkeddie [`MR #535`](https://github.com/JaKooLit/Hyprland-Dots/pull/535)
-- Idea: Organise apps under tags. Thanks to @darkeddie [`MR #536`](https://github.com/JaKooLit/Hyprland-Dots/pull/536)
-
 
 <h3 align="left">
 	<img src="https://github.com/JaKooLit/Telegram-Animated-Emojis/blob/main/Objects/Toolbox.webp" alt="Sparkles" width="24" height="24" />
@@ -21,10 +11,22 @@
 	<img src="https://github.com/JaKooLit/Telegram-Animated-Emojis/blob/main/Objects/Toolbox.webp" alt="Sparkles" width="24" height="24" />
 </h3>
 
-> Changes / Updates:
+> What's new?
+- added animations menu via rofi `SUPER SHIFT A` is the default keybinds. - Collected animations from different hyprland users
+- added waybar workspaces normal numbers with 10 workspaces as persistent
+- added waybar style `[EXTRA] Modern Combined - Transparent` and `[EXTRA] Modern Combined`
 - added waybar default v5
-- default waybar style will be [Wallust] Chroma Tally
+- default waybar style will be `[Extra] Modern-Combined - Transparent.css`
+
+> Changes / Updates:
 - new default wallpaper
+- added waybar styles and configs.
+- clean up some waybar styles extra modules junks
+
+> MR's:
+-  Windowrules fixes and new 'negative:' Thanks to @darkeddie [`MR #535`](https://github.com/JaKooLit/Hyprland-Dots/pull/535)
+- Idea: Organise apps under tags. Thanks to @darkeddie [`MR #536`](https://github.com/JaKooLit/Hyprland-Dots/pull/536)
+
 
 <h3 align="left">
 	<img src="https://github.com/JaKooLit/Telegram-Animated-Emojis/blob/main/Objects/Toolbox.webp" alt="Sparkles" width="24" height="24" />
