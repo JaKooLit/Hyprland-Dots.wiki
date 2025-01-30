@@ -14,7 +14,7 @@
 > What's new?
 - added animations menu via rofi `SUPER SHIFT A` is the default keybinds. - Collected animations from different hyprland users
 - added waybar workspaces normal numbers with 10 workspaces as persistent
-- added waybar style `[EXTRA] Modern Combined - Transparent` and `[EXTRA] Modern Combined`
+- added waybar style `[EXTRA] Modern Combined - Transparent` , `[EXTRA] Modern Combined` & `[DARK] Gold Eclipse`
 - added waybar default v5
 - default waybar style will be `[Extra] Modern-Combined - Transparent.css`
 
