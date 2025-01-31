@@ -26,6 +26,7 @@
 
 > fixes / done from issues & discussions
 - fixes NixOS to load GTK settings at initial boot.
+- WaybarCustom modules fix!!! Not anymore hard coded to firefox and thunar but instead it will open your default file manager and default web browser. Still hard coded to kitty though 😜
 
 > MR's:
 -  Windowrules fixes and new 'negative:' Thanks to @darkeddie [`MR #535`](https://github.com/JaKooLit/Hyprland-Dots/pull/535)
