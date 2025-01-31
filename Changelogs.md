@@ -17,6 +17,7 @@
 - added waybar style `[EXTRA] Modern Combined - Transparent` , `[EXTRA] Modern Combined` & `[DARK] Gold Eclipse`
 - added waybar default v5
 - default waybar style will be `[Extra] Modern-Combined - Transparent.css`
+- added own's (daily usage) waybar config
 
 > Changes / Updates:
 - new default wallpaper
