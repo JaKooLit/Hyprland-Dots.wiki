@@ -22,6 +22,7 @@
 - new default wallpaper
 - added waybar styles and configs.
 - clean up some waybar styles extra modules junks
+- updated & cleaned up windowrules.conf
 
 > fixes / done from issues & discussions
 - fixes NixOS to load GTK settings at initial boot.
