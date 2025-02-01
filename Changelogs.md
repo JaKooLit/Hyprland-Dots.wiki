@@ -1,6 +1,10 @@
 <h3 align="left">
 	<img src="https://github.com/JaKooLit/Telegram-Animated-Emojis/blob/main/Objects/Toolbox.webp" alt="Sparkles" width="24" height="24" />
 	v2.3.10 (development)
+
+> What's new?
+- tweaked some color codings of copy.sh for better visibility during installation
+
 	<img src="https://github.com/JaKooLit/Telegram-Animated-Emojis/blob/main/Objects/Toolbox.webp" alt="Sparkles" width="24" height="24" />
 </h3>
 
@@ -32,6 +36,16 @@
 > MR's:
 -  Windowrules fixes and new 'negative:' Thanks to @darkeddie [`MR #535`](https://github.com/JaKooLit/Hyprland-Dots/pull/535)
 - Idea: Organise apps under tags. Thanks to @darkeddie [`MR #536`](https://github.com/JaKooLit/Hyprland-Dots/pull/536)
+
+> Thanks to these beautiful people for donating / sponsoring for the past 4 months
+- Pain (Ko-Fi - Monthly)
+- Milan (Ko-Fi - Monthly) 
+- Mikel (Ko-Fi)
+- ddubs (Ko-Fi)
+- Lumipyry (Ko-Fi)
+- Ichfeis (Github)
+- frankperrakis (Github)
+- Chromeghost (Buy me coffee)
 
 
 <h3 align="left">
