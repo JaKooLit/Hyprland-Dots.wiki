@@ -4,6 +4,7 @@
 
 > What's new?
 - tweaked some color codings of copy.sh for better visibility during installation
+- updated wallpaper scripts to accept more images supported by swww
 
 	<img src="https://github.com/JaKooLit/Telegram-Animated-Emojis/blob/main/Objects/Toolbox.webp" alt="Sparkles" width="24" height="24" />
 </h3>
