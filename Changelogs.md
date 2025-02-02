@@ -5,6 +5,8 @@
 > What's new?
 - tweaked some color codings of copy.sh for better visibility during installation
 - updated wallpaper scripts to accept more images supported by swww
+- remove the Settings.conf in `~/.config/hypr/configs` and move the contents in `~/.config/hypr/hyprland.conf`
+- Added some descriptions on source files in `~/.config/hypr/hyprland.conf` as some users are just confused where to put what. Complaining that how would they know that `WindowRules.conf` file is for `Window Rules` ????? 
 
 	<img src="https://github.com/JaKooLit/Telegram-Animated-Emojis/blob/main/Objects/Toolbox.webp" alt="Sparkles" width="24" height="24" />
 </h3>
