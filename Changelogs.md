@@ -5,7 +5,7 @@
 </h3>
 
 > What's new?
-- added support to make current wallpaper to SDDM (NOTE: Requires new SDDM theme sequoia but renamed as sequoia_2). Kindly install using the `install-scripts/sddm.sh` on Distro-Hyprland install scripts
+- added support to use current wallpaper as background for SDDM log in manager (NOTE: Requires new SDDM theme sequoia but renamed as sequoia_2). Kindly install using the `install-scripts/sddm.sh` on Distro-Hyprland install scripts
 
 > Distro-Hyprland install scripts changes
 - Arch Linux (development) 
