@@ -3,6 +3,7 @@
 	v2.3.10 (development)
 
 > What's new?
+- added support to make current wallpaper to SDDM (NOTE: need sequoia wallpaper)
  
 
 	<img src="https://github.com/JaKooLit/Telegram-Animated-Emojis/blob/main/Objects/Toolbox.webp" alt="Sparkles" width="24" height="24" />
