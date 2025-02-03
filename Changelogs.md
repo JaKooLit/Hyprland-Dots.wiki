@@ -12,8 +12,9 @@
 - Output progress installation with bouncing balls.
 - added some coloring 
 - new sddm log-in manager sequoia
-    <img align="center" width="49%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/login-manager/sddm1.png" />
-    <img align="center" width="49%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/login-manager/sddm2.png" /> 
+<p align="left">
+    <img align="center" width="45%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/login-manager/sddm1.png" />
+    <img align="center" width="45%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/login-manager/sddm2.png" /> 
 
 
 <h3 align="left">
