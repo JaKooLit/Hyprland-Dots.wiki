@@ -11,7 +11,7 @@
 - Arch Linux (development) 
 - Output progress installation with bouncing balls.
 <p align="left">
-    <img align="center" width="75%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Changelogs-Screenshots/2.3.10/new-install.png" />
+    <img align="center" width="75%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Changelogs-Screenshots/2.3.10/progress-installer.png" />
 
 - added some coloring 
 - new sddm log-in manager sequoia
