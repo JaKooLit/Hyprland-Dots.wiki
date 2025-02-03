@@ -4,7 +4,17 @@
 
 > What's new?
 - added support to make current wallpaper to SDDM (NOTE: need sequoia wallpaper)
+
+> Distro-Hyprland install scripts changes
+- Arch Linux (development) 
+- Output progress installation with bouncing balls.
+- added some coloring 
+- new sddm log-in manager sequoia
+<p align="center">
+    <img align="center" width="49%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/login-manager/sddm1.png" /> 
  
+<p align="center">
+    <img align="center" width="49%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/login-manager/sddm2.png" /> 
 
 	<img src="https://github.com/JaKooLit/Telegram-Animated-Emojis/blob/main/Objects/Toolbox.webp" alt="Sparkles" width="24" height="24" />
 </h3>
