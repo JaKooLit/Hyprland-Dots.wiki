@@ -1,6 +1,8 @@
 <h3 align="left">
 	<img src="https://github.com/JaKooLit/Telegram-Animated-Emojis/blob/main/Objects/Toolbox.webp" alt="Sparkles" width="24" height="24" />
 	v2.3.10 (development)
+	<img src="https://github.com/JaKooLit/Telegram-Animated-Emojis/blob/main/Objects/Toolbox.webp" alt="Sparkles" width="24" height="24" />
+</h3>
 
 > What's new?
 - added support to make current wallpaper to SDDM (NOTE: need sequoia wallpaper)
@@ -15,10 +17,6 @@
  
 <p align="center">
     <img align="center" width="49%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/login-manager/sddm2.png" /> 
-
-
-	<img src="https://github.com/JaKooLit/Telegram-Animated-Emojis/blob/main/Objects/Toolbox.webp" alt="Sparkles" width="24" height="24" />
-</h3>
 
 
 <h3 align="left">
