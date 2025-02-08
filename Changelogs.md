@@ -5,20 +5,6 @@
 </h3>
 
 > What's new?
-- added support to use current wallpaper as background for SDDM log in manager (NOTE: Requires new SDDM theme sequoia but renamed as sequoia_2). Kindly install using the `install-scripts/sddm.sh` on Distro-Hyprland install scripts
-
-> Distro-Hyprland install scripts changes
-- Arch Linux (development) 
-- Output progress installation with bouncing balls.
-<p align="left">
-    <img align="center" width="75%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Changelogs-Screenshots/2.3.10/progress-installer.png" />
-
-- added some coloring 
-- new sddm log-in manager sequoia
-<p align="left">
-    <img align="center" width="45%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Changelogs-Screenshots/2.3.10/sddm1.png" />
-    <img align="center" width="45%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Changelogs-Screenshots/2.3.10/sddm2.png" /> 
-
 
 <h3 align="left">
 	<img src="https://github.com/JaKooLit/Telegram-Animated-Emojis/blob/main/Objects/Toolbox.webp" alt="Sparkles" width="24" height="24" />
@@ -30,6 +16,7 @@
 - added animations menu via rofi `SUPER SHIFT A` is the default keybinds. - Collected animations from different hyprland users
 - added waybar workspaces normal numbers with 10 workspaces as persistent
 - added waybar style `[EXTRA] Modern Combined - Transparent` , `[EXTRA] Modern Combined` & `[DARK] Gold Eclipse`
+- rofi beats updated
 - added waybar default v5
 - default waybar style will be `[Extra] Modern-Combined - Transparent.css`
 - added own's (daily usage) waybar config
@@ -38,6 +25,7 @@
 - hyprlock default image now is the default wallpaper.
 - remove the Settings.conf in `~/.config/hypr/configs` and move the contents in `~/.config/hypr/hyprland.conf`
 - Added some descriptions on source files in `~/.config/hypr/hyprland.conf` as some users are just confused where to put what. Complaining that how would they know that `WindowRules.conf` file is for `Window Rules` ?????
+- added support to use current wallpaper as background for SDDM log in manager (NOTE: Requires new SDDM theme sequoia but renamed as sequoia_2). Kindly install using the `install-scripts/sddm.sh` on Distro-Hyprland install scripts
 
 > Changes / Updates:
 - new default wallpaper
@@ -48,6 +36,17 @@
 > fixes / done from issues & discussions
 - fixes NixOS to load GTK settings at initial boot.
 - WaybarCustom modules fix!!! Not anymore hard coded to firefox and thunar but instead it will open your default file manager and default web browser. Still hard coded to kitty though 😜
+
+> Distro-Hyprland install scripts changes
+- Arch, Fedora, OpenSUSE, Debian and Ubuntu Linux distros huge improvements. The installation Output progress installation with bouncing balls.
+<p align="left">
+    <img align="center" width="75%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Changelogs-Screenshots/2.3.10/progress-installer.png" />
+
+- added some coloring 
+- new sddm log-in manager sequoia
+<p align="left">
+    <img align="center" width="45%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Changelogs-Screenshots/2.3.10/sddm1.png" />
+    <img align="center" width="45%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Changelogs-Screenshots/2.3.10/sddm2.png" /> 
 
 > MR's:
 -  Windowrules fixes and new 'negative:' Thanks to @darkeddie [`MR #535`](https://github.com/JaKooLit/Hyprland-Dots/pull/535)
