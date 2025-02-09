@@ -1,10 +1,11 @@
 <h3 align="left">
 	<img src="https://github.com/JaKooLit/Telegram-Animated-Emojis/blob/main/Objects/Toolbox.webp" alt="Sparkles" width="24" height="24" />
-	v2.3.10 (development)
+	v2.3.11 (development)
 	<img src="https://github.com/JaKooLit/Telegram-Animated-Emojis/blob/main/Objects/Toolbox.webp" alt="Sparkles" width="24" height="24" />
 </h3>
 
 > What's new?
+- new Rofi Themes. Can now use Rofi-Theme-Selector or very own cooked script with Keybind `SUPER CTRL R` to change rofi theme so easily 
 
 <h3 align="left">
 	<img src="https://github.com/JaKooLit/Telegram-Animated-Emojis/blob/main/Objects/Toolbox.webp" alt="Sparkles" width="24" height="24" />
