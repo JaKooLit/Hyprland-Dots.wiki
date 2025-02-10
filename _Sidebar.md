@@ -4,8 +4,11 @@
 - **[Installation Copy & Update](./Install_&_Update)**
 - **[Packages Required](./Packages_Required)**
 
-### FAQ & TIPS
-- **[FAQ, TIPS & TRICKS](./FAQ)**
+### FAQ 
+- **[FAQ - KooL Hyprland Related](./FAQ_KooL)**
+- **[FAQ - Login & Login Managers](./FAQ_Login_Managers)**
+- **[FAQ - Waybar Related](./FAQ_Waybar)**
+- **[FAQ - Wallpaper Related](./FAQ_Wallpaper)**
 
 ### Keybinds
 - **[Keybinds](./Keybinds)**

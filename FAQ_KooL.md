@@ -1,12 +1,11 @@
-## ❓ Some FAQ on KooL Hyprland-Dots
-#### 👋 Welcome to my KooL's Dots FAQ, Tips and Tricks #
+## 👋 Welcome to my KooL's Dots FAQ, Tips and Tricks #
 
 > [!TIP]
 > Before changing any files or configuration, it is advisable to create a back-up. So you can easily revert back to original settings if things goes sideways.
 - i.e. `cp fileName.conf fileName.bak`
 
-#### ⌨️ KEYBINDS
-<div align="right">
+## ⌨️ KEYBINDS
+<div align="left">
   <br>
   <a href="https://github.com/JaKooLit/Hyprland-Dots/wiki/Keybinds"><kbd> <br> KEYBINDS ⌨ <br> </kbd></a>
 </div>
@@ -19,7 +18,7 @@
 - but, if you are still confused, you can just add last line in `~/.config/hypr/hyprland.conf` since hyprland is smart enough to load that especially if positioned last
 
 
-## KooL HYPRLAND
+# KooL HYPRLAND
 #### 🙋 How to uninstall this 
 - As stated on each readme on Distro-hyprland install scripts
 > [!IMPORTANT]
@@ -33,12 +32,6 @@
   - In Generaral, costumize your own dots in `~/.config/hypr/UserConfigs`
   - files located in this folder can be edited using editor of your choice.
 
-#### ⁉️ After installing on Gnome or Plasma, after reboot, it starts Gnome, or Plasma not Hyprland.
-- Disable auto-login and logout
-- Choose Hyprland (NOT Hyprland-systemd) with either GDM or SDDM as shown below. If you don't have Hyprland in the option, Hyprland may not be installed properly. Check the install logs in the Distro-Hyprland/install-logs directory.  Rerun the install script `./install.sh` from the Distro-Hyprland install script you used to install Kool's Dots   e.g for Arch go to Arch-Hyprland/install-logs, or Debian-Hyprland/install-logs
-<p align="center">
-    <img align="center" width="49%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/FAQ/Login-GDM.png" /> <img align="center" width="49%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/FAQ/Login-SDDM.png" />
-</p> 
 
 #### 🖥️ Will it work on a VM, VMware, Virtualbox or any virtualization?
 - It's Hit and Miss. However, if you decided to try, make sure you have 3D Acceleration enabled
@@ -46,25 +39,16 @@
 - If you want to try in a VM, recommend it to try using QEMU with Libvirt. 
 - Here are the list of libvirt clients which manages QEMU virtualization [Arch Wiki link](https://wiki.archlinux.org/title/Libvirt#Client) 
 
-#### ♨️ How to add your own wallpaper
-- Just add your wallpaper in ~/Pictures/wallpapers and choose it with SUPER W.
+#### 🔒 hypridle and hyprlock
+  - All configs are in  `~/.config/hypr/`. `hypridle.conf` and `hyprlock.conf` . Edit as you see fit for your needs 
 
-- Dark & Light wallpapers are placed in `~/Pictures/wallpapers/Dynamic-Wallpapers/`
-
-#### 💻 Changing hyprlock default background
-- By default, hyprlock background will NOT follow current wallpaper.
-- To change hyprlock background, set a preferred wallpaper using `SUPER W`.
-- Once wallpaper changed, do `SUPER SHIFT W`. 
-  - Choose desired wallpaper effects. 
-  - Select "No effect" to set the hyprlock background to match the current wallpaper. 
-
-- To set another wallpaper, edit `~/.config/hypr/hyprlock.conf` . Look for path under background. Edit as desired. [`LINK for Configuring Hyprlock`](https://wiki.hyprland.org/Hypr-Ecosystem/hyprlock/)
-- if you want to change the hyprlock background to follow current wallpaper, edit `~/.config/hypr/hyprlock.conf` change the line `path = $HOME/.config/hypr/wallpaper_effects/.wallpaper_modified` to `path = $HOME/.config/hypr/wallpaper_effects/.wallpaper_current` (this line will be added to v2.3.3)
-
-#### ♨️ Automatic wallpaper change 
-- Disabled by default from v2.2.13-1. You can re-enable it by editing it as shown below.
-- By default, it is changing wallpaper every 30 mins. If you don't want that, you can edit `~.config/hypr/UserConfigs/Startup_Apps.conf`  with your favorite text editor or SUPER E , choose view Execs.conf . comment by adding # on exec-once = $SwwwRandom $WallpaperPath # random wallpaper switcher every 30 minutes. Reboot to take effect as logout does not work since the initial part of script (timer) is already loaded in system's memory
-- From Hyprland-Dots v2.2, the Automatic wallpaper script will not refresh waybar anymore. Means the wallust colors on waybars wont take effect. To quickly apply the wallust colors on waybar, you can press `SUPER ALT R` to refresh it.
+#### ⌛ Automatic Screenlock
+- By default, it is configured that screen will lock in 10 mins.
+   - To change this settings, edit `~/.config/hypr/hypridle.conf` 
+- If you don't want automatic screenlocking, 
+   - Edit `~/.config/hypr/UserConfigs/Startup_Apps.conf` 
+   - Comment out or delete line 38 `exec-once = hypridle -q`
+   - Alternatively, activate the idle_inbitor on your waybar. Thats the `  `
 
 #### ♨️ Don't like Rainbow borders?
 - KooL's Dots v2.3.4, rainbow colors will only be on active or focused window. If you wanted rainbow colors in all window as before, edit `~/.config/hypr/UserScripts/RainbowBorders.sh`
@@ -82,24 +66,6 @@
 - starting Hyprland Dots v2.3.10, animation menu is introduced. `SUPER SHIFT A` default keybind
 - You can add your own animations in `~/.config/hypr/animations/` Choose via `SUPER SHIFT A`
 - You also edit `~/.config/hypr/UserConfigs/UserAnimations.conf` or `SUPER E Animations`. After you edit, you can copy in `~/.config/hypr/animations/` so you can load later on again fi desired.
-
-## LOGIN MANAGERS - SDDM & GDM
-#### 🖥️ If it goes back to log-in Manager after trying to Log in
-- Check logs. Probably Hyprland or any other packages was not installed properly. Or if you are using a VM, See above
-- You can also try to ran Hyprland manually. CTRL ALT F2 or F3, login as user. Once logged in, type Hyprland. If command not found, check installation log or you can re-run the install.sh script if some packages weren't installed.  Check the Distro-Hyprland/install-logs directory to see what packages failed to install.  E.g. For arch go to Arch-Hyprland/install-logs, or Debian-Hyprland/install-logs. 
-
-
-
-#### ♨️ Don't like pokemon-colorscripts?
-- you can uninstall it. For arch - `sudo pacman -Rns pokemon-colorscripts-git` & edit `~/.zshrc`
-- other distro. Navigate to your downloaded <distro>-Hyprland folder. look for pokemon-colorscripts. cd into it. chmod +x uninstall.sh , then ./uninstall.sh
-- or if you just want to disable it, edit your ~/.zshrc . Comment out (#) the pokemon part.
-
-#### ♨️ Don't like nano or kitty for Quick Editor or `Super E`? (quick editor)
-- Set your default EDITOR
-- edit `~/.config/hypr/UserConfigs/ENVariables.conf` add `env = EDITOR, vim` (will be introduced in KooL's Dots v2.3.4 but disabled by default) 
-- above sample is making `vim` as default editor
-- Alternatively, edit `~/.config/hypr/UserScripts/QuickEdit.sh`
 
 #### ♨️ Themes are broken when changing dark light or NO THEMES after installing even opted to install GTK Themes
 - Check contents of ~.themes and ~.icons . If no contents, you can download from here [`GTK Themes & Icons Link`](https://github.com/JaKooLit/GTK-themes-icons)
@@ -137,6 +103,43 @@
 - By default, some apps like discord, start and open on workspace 7. etc. You can change this behaviour by editing `~/.config/hypr/UserConfigs/WindowRules.conf` You will find a lines with `# windowrule v2 move to workspace` and `# windowrule v2 move to workspace (silent)` . Edit as per your preference
 - or SUPER E choose window rules
 
+#### ©️ Force starting of xdg-desktop-portal-hyprland
+- By default, it should be automatically started when needed.
+- You can force start when starting your system
+- `SUPER E` choose edit startup_apps
+- uncomment the last part of that file (remove #) `exec-once = $scriptsDir/PortalHyprland.sh`
+
+#### 😵‍💫 Don't like opacity? 
+- SUPER E Decorations and Animations look for inactive_opacity change from 0.9 to 1.0. Or manually editing `~/.config/hypr/UserConfigs/UserDecorAnimation.conf`
+- You can also disable the opacity per application via editing opacity on window rules `~/.config/hypr/UserConfigs/WindowRules.conf` or(`SUPER E - edit Window-Rules`)
+- Or you can disable TEMPORARY the opacity of the active window with `SUPER ALT O`. Note that it is just temporary. Once your exit Hyprland with reboot or logout, window rule will take over over.
+
+#### 💥 AGS Overview too wide or too small
+- fixed by PR [`#434`](https://github.com/JaKooLit/Hyprland-Dots/pull/434)
+
+#### 🗒️ Neovim error when opening via thunar
+<p align="center">
+    <img align="center" width="49%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Errors/error-nvim.png" /> 
+
+- edit neovim.desktop either in `~/.local/share/applications or /usr/share/applications` 
+```
+Exec=kitty nvim %F
+Terminal=false
+```
+
+
+#### ♨️ Don't like pokemon-colorscripts?
+- you can uninstall it. For arch - `sudo pacman -Rns pokemon-colorscripts-git` & edit `~/.zshrc`
+- other distro. Navigate to your downloaded <distro>-Hyprland folder. look for pokemon-colorscripts. cd into it. chmod +x uninstall.sh , then ./uninstall.sh
+- or if you just want to disable it, edit your ~/.zshrc . Comment out (#) the pokemon part.
+
+#### ♨️ Don't like nano or kitty for Quick Editor or `Super E`? (quick editor)
+- Set your default EDITOR
+- edit `~/.config/hypr/UserConfigs/ENVariables.conf` add `env = EDITOR, vim` (will be introduced in KooL's Dots v2.3.4 but disabled by default) 
+- above sample is making `vim` as default editor
+- Alternatively, edit `~/.config/hypr/UserScripts/QuickEdit.sh`
+
+
 #### 🔔 swaync no backlight
 - you might not have intel_backlight installed. Check [`HERE`](https://github.com/JaKooLit/Hyprland-Dots/issues/118)
 
@@ -161,14 +164,6 @@
 #### 🎼 Cava and Waybar Cava does not work
 - Unmute the mic
 - For Arch Linux and Arch Linux based distros, try switching over to `cava-git`
-
-#### ⌛ Automatic Screenlock
-- By default, it is configured that screen will lock in 10 mins.
-   - To change this settings, edit `~/.config/hypr/hypridle.conf` 
-- If you don't want automatic screenlocking, 
-   - Edit `~/.config/hypr/UserConfigs/Startup_Apps.conf` 
-   - Comment out or delete line 38 `exec-once = hypridle -q`
-   - Alternatively, activate the idle_inbitor on your waybar. Thats the `  `
 
 #### ⌨️ Keyboard layout unset error
 - This happens because when asked about your keyboard layout during copy / installation, you just answered y even detected layout is (unset) 
@@ -207,73 +202,6 @@
 - This might work for you especially if you have nvidia [`LINK`](https://github.com/JaKooLit/Arch-Hyprland/issues/82#issuecomment-2129291707)
 or this might help ['Arch Wiki Backlight'](https://wiki.archlinux.org/title/Backlight)
 
-#### 🔣 waybar-cava broken
-<p align="center">
-    <img align="center" width="49%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Errors/waybar-caba.png" />
-
-- This is because LANG on locale was not set. You can set your system locale by
-
-
-edit `/etc/locale.conf` and add
-``` 
-LANG=en_US.UTF-8  
-```
-
-alternatively, run:
-
-```
-sudo localectl set-locale LANG=en_US.UTF-8
-```
-
-- set the `LANG=en_US.UTF-8` according to your locale. See this [`Arch Wiki`](https://wiki.archlinux.org/title/Locale#Setting_the_system_locale) . Note this wiki is applicable for any systemd distros
-
-#### 🫢 waybar idle-inhibitor
-- this one is mostly ask. [`LINK`](https://github.com/Alexays/Waybar/wiki/Module:-Idle-Inhibitor)
-<p align="center">
-    <img align="center" width="49%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/FAQ/idle-inhibit.png" />
-</p>
-
-#### ©️ Force starting of xdg-desktop-portal-hyprland
-- By default, it should be automatically started when needed.
-- You can force start when starting your system
-- `SUPER E` choose edit startup_apps
-- uncomment the last part of that file (remove #) `exec-once = $scriptsDir/PortalHyprland.sh`
-
-#### 😵‍💫 Don't like opacity? 
-- SUPER E Decorations and Animations look for inactive_opacity change from 0.9 to 1.0. Or manually editing `~/.config/hypr/UserConfigs/UserDecorAnimation.conf`
-- You can also disable the opacity per application via editing opacity on window rules `~/.config/hypr/UserConfigs/WindowRules.conf` or(`SUPER E - edit Window-Rules`)
-- Or you can disable TEMPORARY the opacity of the active window with `SUPER ALT O`. Note that it is just temporary. Once your exit Hyprland with reboot or logout, window rule will take over over.
-
-#### 💥 AGS Overview too wide or too small
-- fixed by PR [`#434`](https://github.com/JaKooLit/Hyprland-Dots/pull/434)
-
-#### 🗒️ Neovim error when opening via thunar
-<p align="center">
-    <img align="center" width="49%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Errors/error-nvim.png" /> 
-
-- edit neovim.desktop either in `~/.local/share/applications or /usr/share/applications` 
-```
-Exec=kitty nvim %F
-Terminal=false
-```
-
-#### ♨ Waybar CPU Showing Wrong Temperature 
-- to change from deg C to deg F , edit the ~/.config/waybar/modules look for "temperature". Change the format to "format": "{temperatureF}°F {icon}",
-
-- to fix the temperature if not showing correctly, edit the hwmon-path accordingly and/or thermal_zone in `~/.config/waybar/Modules`
-
-- To list all the zone types, run 
-```bash
- for i in /sys/class/thermal/thermal_zone*; do echo "$i: $(<$i/type)"; done
-```
-
-- If you don't have a thermal zone, another option is to use `sensors` to find preferred temperature source, then run
-```bash
-for i in /sys/class/hwmon/hwmon*/temp*_input; do echo "$(<$(dirname $i)/name): $(cat ${i%_*}_label 2>/dev/null || echo $(basename ${i%_*})) $(readlink -f $i)"; done 
-```
-
-- look for `K10temp` for AMD CPU and `coretemp` for Intel CPU's hen include it in `hwmon-path` variable.
-
 
 #### 💢 zsh shell customization
 - if you opt for zsh, you have access to customize your zsh
@@ -283,50 +211,6 @@ for i in /sys/class/hwmon/hwmon*/temp*_input; do echo "$(<$(dirname $i)/name): $
 #### 💌 Kwallet related
 - If you install alongside Plasma, you might get an issue with packages that uses kwallet
 - From a [BLOG POST](https://blog.geoffcorey.com/hyprland-arch-linux/) by geoffcorey is a nice how to fix that issue
-
-
-## 🎗️ WAYBAR or BAR
-  > [!TIP]
-  > Rename your waybar configs and styles that you have costumized so it wont be overwritten during upgrade
-
-#### ♨️ Waybar modules are missing on some waybar layouts.
-- Every waybar layouts are unique. You need to add manually or reorganize the waybar modules according to your preference.
-- Make sure that once you do the changes, to rename the configs and styles. So you can easily copy over whenever there is an update.
-
-
-  - waybar font too big or too small. Edit the font-size in waybar styles located in ~/.config/waybar/styles/ . By default, it is set to 97%. After adjusting the GTK font scaling to your liking, edit all the waybar styles. Reduce or increase according to your needs. NOTE that its on percent %. You can also change to px whichever suits you. Note: This corresponds well with nwg-look (GTK Settings). So suggest to adjust first your font settings using nwg-look. And then adjust the waybar.
-
-  - if you want 12h format instead of 24H format, edit the ~/.config/waybar/modules look for clock. for 12h format, should be like %I:%M%P; for 24H format, %H:%M:%S.. ensure to disable one format by adding // before that line. For clock formatting, you can use website: https://help.gnome.org/users/gthumb/stable/gthumb-date-formats.html.en
-
-  - NOTE!!! some waybars layouts have a separate modules baked into their respective configs (ie Peony, Chrysanthemum, Camelia, etc) and does not get all modules from main waybar modules file. Edit each configs accordingly to your liking (~/.config/waybar/configs)
-
-  - Regarding the waybar keyboard module, If you want to add in different waybar layout, the module name is custom/keyboard. Kindly NOTE that this will read your kb_layout in your Settings.conf. to change kb_layout, add in your Settings.conf .... i.e. kb_layout=us,es,ru and then refresh waybar (SUPER ALT R), then you can change keyboard by left clicking the keyboard module.
-
-  - unwanted waybar module:
-    - Simplest is to edit `~/.config/waybar/modules` . Put // before or delete that module.
-    - Or you dont really need to worry about since the modules not defined on waybar configs are not loaded.
-    - So best and recommended to is to edit both the configs and styles that you prefer on configs and styles folder in  `~/.config/waybar` . Then simply load it. 
-
-  > [!NOTE]
-  > DO NOT edit directly the files `~/.config/waybar/config` and `~/.config/waybar/style.css` These two files are only symlinks to files in `~/.config/waybar/configs/` and `~/.config/waybar/styles/`
-
-#### ➰ waybar customizations (Hyprland Workspaces)
-  - plenty waybar hyprland/workspaces to choose from. Circle, Roman Number, Kanji pacman, and workspace number and icons. Assign accordingly on waybar configs of choice as per above. Check `~/.config/waybar/modules` for their modules names . i.e. `hyprland/workspaces#kanji`
-
-#### 🏖️ Weather app related for Waybar and Hyprlock
-- By default, Weather.sh is in use for weather module in waybar and so as data for hyprlock (lockscreen).
-- To change between Weather.sh and Weather.py, edit `~/.config/waybar/ModulesCustom` locate `custom/weather` line 15. Remove // on `//"exec": "~/.config/hypr/UserScripts/Weather.py",` and put // on line `"exec": "~/.config/hypr/UserScripts/Weather.sh",` . SUPER ALT R to refresh waybar
-- Weather.sh (Default weather app in waybar) edit `~/.config/hypr/UserScripts/Weather.sh` to add your city. Make sure a major city in your Area. Delete rbn folder in ~/.cache and refresh waybar, SUPER ALT R
-- Starting from v2.2.10, the python based Weather script (`~/.config/hypr/UserScripts/Weather.py`) needs some tinkering on changing desired city. Explanation on how to add location is on the script
-
-#### 🖼️ wallpaper / styling stuff
-  - > CTRL    ALT     w       *wallpaper shuffle* (right click on wallpaper   waybar module)
-  - > Super           w       *wallpaper select* (click on wallpaper waybar    module) add more wallpaper in ~/Pictures/wallpapers  
-  - right click on update   waybar module  *wallpaper cycle using swww* 
-  - for the wallpaper styles and configurations, you can watch my video about it *https://youtu.be/6ZGzOjMJBe4*
-  - scripts for wallpaper stuff are located in *~/.config/hypr/UserScripts* file names  `WallpaperAutoChange.sh` `WallpaperSelect.sh` `WallpaperRandom.sh` `WallpaperEffects.sh`
-  - if your wallpapers are on a different path, edit the scripts above.
-
 
 #### 💻 Monitor, executables, keybindings, window rules, 
   - files are located in *~/.config/hypr/UserConfigs* . View with SUPER E
@@ -362,6 +246,9 @@ for i in /sys/class/hwmon/hwmon*/temp*_input; do echo "$(<$(dirname $i)/name): $
   - a guide on wiki - https://wiki.hyprland.org/Nvidia/
 
 
+
+
+
 #### 🔔 SwayNC
   - if you only want to use notification part of swayNC, edit ~/.config/swaync/config.json
   - look at the widgets part. you can disable by putting /* <widget> */ i.e. /*"buttons-grid",*/ or delete that line. Then you can refresh with `SUPER ALT R`
@@ -390,7 +277,3 @@ for i in /sys/class/hwmon/hwmon*/temp*_input; do echo "$(<$(dirname $i)/name): $
 
 #### 🫥 Improving performance for Older Nvidia Cards using driver 470
   - [`SEE HERE`](https://github.com/JaKooLit/Hyprland-Dots/discussions/123#discussion-6035205)
-
-
-#### 🔒 hypridle and hyprlock
-  - All configs are in  `~/.config/hypr/`. `hypridle.conf` and `hyprlock.conf` . Edit as you see fit for your needs 
