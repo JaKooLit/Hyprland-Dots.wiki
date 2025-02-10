@@ -5,8 +5,7 @@
 - **[Packages Required](./Packages_Required)**
 
 ### FAQ & TIPS
-- **[FAQ](./FAQ)**
-- **[TIPS](./TIPS)**
+- **[FAQ, TIPS & TRICKS](./FAQ)**
 
 ### Keybinds
 - **[Keybinds](./Keybinds)**
