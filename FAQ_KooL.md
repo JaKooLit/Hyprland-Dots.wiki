@@ -14,11 +14,10 @@
 - Well as a start, if I put all the contents in one file, you will end up probably more than thousands of lines making it difficult to find which is which
 - To make it simplier, I broke down the variables, settings, decorations, animations, etc into different files making it easier to file
 - Oh to know which is which, I added some notes on hyprland.conf. But the file name should give you already a hint which is for. 
-- For example, WindowRules.conf is for Window Rules ; UserAnimations.conf is for Animations. Keyword is there
+- For example, `WindowRules.conf` is for `Window Rules` ; `UserAnimations.conf` is for `Animations`. Keyword is there
 - but, if you are still confused, you can just add last line in `~/.config/hypr/hyprland.conf` since hyprland is smart enough to load that especially if positioned last
 
 
-# KooL HYPRLAND
 #### 🙋 How to uninstall this 
 - As stated on each readme on Distro-hyprland install scripts
 > [!IMPORTANT]
