@@ -9,6 +9,9 @@
 - **[FAQ - Login & Login Managers](./FAQ_Login_Managers)**
 - **[FAQ - Waybar Related](./FAQ_Waybar)**
 - **[FAQ - Wallpaper Related](./FAQ_Wallpaper)**
+- **[FAQ - File-Managers Related](./FAQ_File_Manager)**
+- **[FAQ - Rofi Launcher Related](./FAQ_Rofi)**
+- **[FAQ - Theming & Decorations](./FAQ_Themes_and_Decorations)**
 
 ### Keybinds
 - **[Keybinds](./Keybinds)**

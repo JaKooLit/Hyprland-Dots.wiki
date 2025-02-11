@@ -50,10 +50,14 @@
    - Comment out or delete line 38 `exec-once = hypridle -q`
    - Alternatively, activate the idle_inbitor on your waybar. Thats the `  `
 
+#### 🐢 delayed launching of hyprlock (screen lock) 
+- configuration of hyprlock is in `~/.config/hypr/hyprlock.conf`
+[`hyprlock link`](https://wiki.hyprland.org/Hypr-Ecosystem/hyprlock/)
+
+
 #### ♨️ Don't like Rainbow borders?
 - KooL's Dots v2.3.4, rainbow colors will only be on active or focused window. If you wanted rainbow colors in all window as before, edit `~/.config/hypr/UserScripts/RainbowBorders.sh`
-- KooL's Dots v2.3.1, will be offered as optional during copy / installation.
-- Simplest way is to delete `~/.config/hypr/UserScripts/RainbowBorders.sh` 
+- Simplest way is to delete or rename `~/.config/hypr/UserScripts/RainbowBorders.sh` 
 - if you want to restore rainbow borders function, rename `~/.config/hypr/UserScripts/RainbowBorders.bak.sh` to `~/.config/hypr/UserScripts/RainbowBorders.sh` . Press `SUPER ALT R` to refresh and to take effect.
 
 #### ♨️ Changing border colors and decorations?
@@ -67,11 +71,6 @@
 - You can add your own animations in `~/.config/hypr/animations/` Choose via `SUPER SHIFT A`
 - You also edit `~/.config/hypr/UserConfigs/UserAnimations.conf` or `SUPER E Animations`. After you edit, you can copy in `~/.config/hypr/animations/` so you can load later on again fi desired.
 
-#### ♨️ Themes are broken when changing dark light or NO THEMES after installing even opted to install GTK Themes
-- Check contents of ~.themes and ~.icons . If no contents, you can download from here [`GTK Themes & Icons Link`](https://github.com/JaKooLit/GTK-themes-icons)
-- Press the dark light button on waybar "󰔎" to switch between dark or light and gtk theme to take effect. Or use nwg-look utility to adjust GTK settings.
-- If you opt for GTK themes, Bibata cursor was also downloaded in your system.
-- You can also install your own dark and light themes and icons. Just ensure to rename the themes icons  with -Dark or -Light as this is the reference keyword that script is looking for if you want to utilize the dark / light transition script.
 
 #### 💅 Change or adjust cursors
 - starting Hyprland-Dots v2.3.8, by default, if you opt for GTK theme, it will also default to Bibata Ice Cursor with hyprcursors.
@@ -94,10 +93,6 @@
 #### ⌨ Keyboard switching issue for multiple keyboard layouts
 - This [`POST`](https://github.com/JaKooLit/Hyprland-Dots/issues/422) maybe a fix
 
-#### ♨️ Wallust color changed on tty or kitty
-- starting Hyprland-Dots v2.2.11, the tty and kitty wallust color change are disabled by default. 
-- by running wallust run /path/wallpaper, it will change the tty immediately. To make it permanent, edit `~/.config/kitty/kitty.conf` & `remove # on line #include kitty-colors.conf`
-- to change tty colors after wallpaper change, edit the `~/.config/hypr/scripts/WallustSwww.sh` remove the -s in `wallust run "$wallpaper_path" -s &` (located at the end) 
 
 #### ❔ Some packages are opening on a specific workspaces
 - By default, some apps like discord, start and open on workspace 7. etc. You can change this behaviour by editing `~/.config/hypr/UserConfigs/WindowRules.conf` You will find a lines with `# windowrule v2 move to workspace` and `# windowrule v2 move to workspace (silent)` . Edit as per your preference
@@ -116,16 +111,6 @@
 
 #### 💥 AGS Overview too wide or too small
 - fixed by PR [`#434`](https://github.com/JaKooLit/Hyprland-Dots/pull/434)
-
-#### 🗒️ Neovim error when opening via thunar
-<p align="center">
-    <img align="center" width="49%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Errors/error-nvim.png" /> 
-
-- edit neovim.desktop either in `~/.local/share/applications or /usr/share/applications` 
-```
-Exec=kitty nvim %F
-Terminal=false
-```
 
 
 #### ♨️ Don't like pokemon-colorscripts?
@@ -175,38 +160,11 @@ Terminal=false
 - pls see this PR [`Pull Request #292`](https://github.com/JaKooLit/Hyprland-Dots/pull/292)
 - a note from author ["If the layout in the waybar does not match the current keyboard layout, run: echo "us" > ~./.cache/kb_layout instead of "us", put the identifier of the current keyboard layout, for example "ru" or "en" or "ua", etc."]
 
-#### 🐢 delayed launching of hyprlock (screen lock) 
-- ~~the weather module on hyprlock gives about 3-5 seconds of delay.~~  fixed on Hyprland-Dots v2.2.11
-- configuration of hyprlock is in `~/.config/hypr/hyprlock.conf`
-[`hyprlock link`](https://wiki.hyprland.org/Hypr-Ecosystem/hyprlock/)
-
-#### 🖕 Default rofi theme is messed up by Rofi Theme Selector
-- edit `~/.config/rofi/config.rasi` and delete the last line 
-- example `@theme "/usr/share/rofi/themes/xxxx.rasi"` DELETE this linee
-
-#### 🆕 Rofi not getting auto focus, or some weird things going on with rofi 
-- Make sure you installed the ROFI-WAYLAND. Rofi will work but you will have issues
-- ROFI-wayland [`LINK`](https://github.com/lbonn/rofi)
-- Note that rofi-wayland is compatible with x11 so you dont need to worry
-- instruction how to remove and install of rofi-wayland are stated on the Readme's on Distro-Hyprland install scripts. Look at the known issues sections
-
-#### 🫓 Flatpak apps not showing in rofi
-- Try logging out and back in.
-- [`THIS`](https://github.com/JaKooLit/Debian-Hyprland/issues/72#issuecomment-2118682548)  might help
-
-#### 🔑 installed zsh but no autostart of Hyprland after login
-- This was disabled a few days ago. (19 May 2024). This was because some users, after they used the Distro-Hyprland scripts with other DE (gnome-wayland or plasma-wayland), if they choose to login into gnome-wayland for example, Hyprland is starting. 
-- to avoid this, I disabled it. You can re-enable again by editing `~/.zprofile` . Remove all the # on the first lines
 
 #### ☀️ Cant control brightness of monitor on laptop
 - This might work for you especially if you have nvidia [`LINK`](https://github.com/JaKooLit/Arch-Hyprland/issues/82#issuecomment-2129291707)
 or this might help ['Arch Wiki Backlight'](https://wiki.archlinux.org/title/Backlight)
 
-
-#### 💢 zsh shell customization
-- if you opt for zsh, you have access to customize your zsh
-- keybind `super shift O` will pop up a menu for a premade zsh themes
-- preview of these themes is on this [LINK](https://github.com/ohmyzsh/ohmyzsh/wiki/Themes)
 
 #### 💌 Kwallet related
 - If you install alongside Plasma, you might get an issue with packages that uses kwallet
@@ -222,31 +180,8 @@ or this might help ['Arch Wiki Backlight'](https://wiki.archlinux.org/title/Back
     - > some additional actions at the clipboard manager entry (CTRL del or ALT del)
 
 
-#### ♨️ Adjusting fonts sizes and font scaling including waybar fonts
-- nwg-look is a very good app. Use it to adjust your own preference. 
-- for qt-apps, use qt5ct and/or qt6ct
-- HiDPI users, I suggest you do the following to have a better appearance.
-- > adjust scaling according to your taste by editing ~/.config/hypr/UserConfigs/Monitors.conf
-- > adjust font size using nwg-look (GTK Settings)
-- > You can tweak the fonts scaling in Font tab in nwg-look
-- > Lastly, if desired, adjust waybar fonts sizes in ~/.config/waybar/styles/ . NOT the styles.css since that is only a symlink to the styles in waybar styles folder 
-
-
-#### 💫 GTK and QT apps theming.
-  - for GTK apps theming, use nwg-look (GTK Settings) utility. Its a very powerful gtk utility theming. Take note that when changing from Dark Light using the waybar button dark-light, the DarkLight.sh (~/.config/hypr/scripts) will take over. The Darklight.sh is looking for "Light" and "Dark" keywords in ~/.themes, ~/.icons, waybar [Light] or [Dark], ~/Pictures/wallpapers/Dynamic-Wallpapers 
-  - For QT Apps theming, use qt5ct, and/or qt6ct and Kvantum Manager. By default, the qt-theme (set using kvantum), is set to Catpuccin-Mocha theme. You can change the qt apps theme using kvantum-manager.
-
-
 #### ⌨️ Keyboard passthrough for VM
   - kb_passthrough is disabled by default. To re-enable, edit `~/.config/hypr/UserConfigs/UserKeybinds.conf` At the bottom you will see the Keyboard passthrough
-
-
-#### 🧲 notes for nvidia gpu users
-  - Do note that you need to enable or disable some items in ENVariables.conf file located in `~/.config/hypr/UserConfigs/ENVariables.conf`
-  - a guide on wiki - https://wiki.hyprland.org/Nvidia/
-
-
-
 
 
 #### 🔔 SwayNC
@@ -269,11 +204,10 @@ or this might help ['Arch Wiki Backlight'](https://wiki.archlinux.org/title/Back
   - You can also refer to [`Hyprland Wiki`](https://wiki.hyprland.org/hyprland-wiki/pages/FAQ/#how-do-i-make-hyprland-draw-as-little-power-as-possible-on-my-laptop)
 
 
-#### 📦 Flatpak GTK Themes Dark & Light
-  - Using the Dark Light Theme switcher `` in the waybar (beside the calendar in Waybar Default Layout), you can switch your Flatpak apps to set the Dark / Light GTK themes. However, some system flatpak apps may not honor this
-  - work arounds: execute these two commands: in your tty (kitty)
-  - `sudo flatpak override --filesystem=$HOME/.themes`
-  - `sudo flatpak override --filesystem=$HOME/.themes`
+#### 🧲 notes for nvidia gpu users
+  - Do note that you need to enable or disable some items in ENVariables.conf file located in `~/.config/hypr/UserConfigs/ENVariables.conf`
+  - a guide on wiki - https://wiki.hyprland.org/Nvidia/
+
 
 #### 🫥 Improving performance for Older Nvidia Cards using driver 470
   - [`SEE HERE`](https://github.com/JaKooLit/Hyprland-Dots/discussions/123#discussion-6035205)

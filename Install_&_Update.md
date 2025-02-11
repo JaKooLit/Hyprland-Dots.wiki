@@ -28,6 +28,19 @@
 
 - for Debian and Ubuntu if you want to update from newest KooL's dots versions (main branch), after running copy.sh, you will have 100% error which will appear on top. However, Hyprland is very good in pin pointing those errors. 
 - You can simply just remove those lines or add # on those lines. Then, it should be ok.
+- For Ubuntu 24.04, you can update your dots from the Ubuntu-24.04-Dots branch of Hyprland-Dots
+```bash
+git clone --depth=1 https://github.com/JaKooLit/Hyprland-Dots.git -b Ubuntu-24.04-Dots
+cd Hyprland-Dots
+./copy.sh
+```
+
+- For Debian and other Ubuntu, you can update your dots from the Ubuntu-24.04-Dots branch of Hyprland-Dots
+```bash
+git clone --depth=1 https://github.com/JaKooLit/Hyprland-Dots.git -b Deb-Untu-Dots
+cd Hyprland-Dots
+./copy.sh
+```
 
 
 ## 🔔 Automatic copy of dotfiles / configurations
