@@ -28,7 +28,7 @@
 
 #### 🎗️ KooL Hyprland configurations
   - *Hyprland* configuration files are in `~/.config/hypr/UserConfigs` with some settings `~/.config/hypr/configs` in  Can view using SUPER E (by default, will be opened with nano. You can edit default editor by editing `~/.config/hypr/scripts/QuickEdit.sh`
-  - In Generaral, costumize your own dots in `~/.config/hypr/UserConfigs`
+  - In General, customize your own dots in `~/.config/hypr/UserConfigs`
   - files located in this folder can be edited using editor of your choice.
 
 
@@ -44,7 +44,7 @@
 #### ⌛ Automatic Screenlock
 - By default, it is configured that screen will lock in 10 mins.
    - To change this settings, edit `~/.config/hypr/hypridle.conf` 
-- If you don't want automatic screenlocking, 
+- If you don't want automatic screen locking, 
    - Edit `~/.config/hypr/UserConfigs/Startup_Apps.conf` 
    - Comment out or delete line 38 `exec-once = hypridle -q`
    - Alternatively, activate the idle_inbitor on your waybar. Thats the `  `
@@ -78,7 +78,7 @@
 
 #### ♨️ Adjusting fonts sizes and font scaling including waybar fonts and kitty (terminal)
 - nwg-look is a very good app. Use it to adjust your own preference. 
-- for qt-apps, use qt5ct and/or qt6ct and kvantum
+- for qt-apps, use qt5ct and/or qt6ct and Kvantum
 - HiDPI users, I suggest you do the following to have a better appearance.
 - > adjust scaling according to your taste by editing `~/.config/hypr/UserConfigs/Monitors.conf`
 - > adjust font size using nwg-look (GTK Settings)
@@ -91,7 +91,6 @@
 
 #### ⌨ Keyboard switching issue for multiple keyboard layouts
 - This [`POST`](https://github.com/JaKooLit/Hyprland-Dots/issues/422) maybe a fix
-
 
 #### ❔ Some packages are opening on a specific workspaces
 - By default, some apps like discord, start and open on workspace 7. etc. You can change this behaviour by editing `~/.config/hypr/UserConfigs/WindowRules.conf` You will find a lines with `# windowrule v2 move to workspace` and `# windowrule v2 move to workspace (silent)` . Edit as per your preference
@@ -111,7 +110,6 @@
 #### 💥 AGS Overview too wide or too small
 - fixed by PR [`#434`](https://github.com/JaKooLit/Hyprland-Dots/pull/434)
 
-
 #### ♨️ Don't like pokemon-colorscripts?
 - you can uninstall it. For arch - `sudo pacman -Rns pokemon-colorscripts-git` & edit `~/.zshrc`
 - other distro. Navigate to your downloaded <distro>-Hyprland folder. look for pokemon-colorscripts. cd into it. chmod +x uninstall.sh , then ./uninstall.sh
@@ -122,7 +120,6 @@
 - edit `~/.config/hypr/UserConfigs/ENVariables.conf` add `env = EDITOR, vim` (will be introduced in KooL's Dots v2.3.4 but disabled by default) 
 - above sample is making `vim` as default editor
 - Alternatively, edit `~/.config/hypr/UserScripts/QuickEdit.sh`
-
 
 #### 🔔 swaync no backlight
 - you might not have intel_backlight installed. Check [`HERE`](https://github.com/JaKooLit/Hyprland-Dots/issues/118)
@@ -143,7 +140,7 @@
 #### ⌨️ Added keybinds but does not work
 - Make sure that it does not conflict with other pre-defined keybinds in `~/.config/hypr/configs/Keybinds.conf`. 
 - If you think that I should change the pre-defined Keybinds due to conflict with i.e Global Shortcuts, let me know through github or on my Discord Server. Make sure to present a valid argument
-- Starting v2.2.2 add your own keybinds in `~/.config/hypr/UserConfigs/UserKeybinds.conf`
+- dd your own keybinds in `~/.config/hypr/UserConfigs/UserKeybinds.conf`
 
 #### 🎼 Cava and Waybar Cava does not work
 - Unmute the mic
@@ -159,11 +156,9 @@
 - pls see this PR [`Pull Request #292`](https://github.com/JaKooLit/Hyprland-Dots/pull/292)
 - a note from author ["If the layout in the waybar does not match the current keyboard layout, run: echo "us" > ~./.cache/kb_layout instead of "us", put the identifier of the current keyboard layout, for example "ru" or "en" or "ua", etc."]
 
-
 #### ☀️ Cant control brightness of monitor on laptop
 - This might work for you especially if you have nvidia [`LINK`](https://github.com/JaKooLit/Arch-Hyprland/issues/82#issuecomment-2129291707)
 or this might help ['Arch Wiki Backlight'](https://wiki.archlinux.org/title/Backlight)
-
 
 #### 💌 Kwallet related
 - If you install alongside Plasma, you might get an issue with packages that uses kwallet
@@ -178,10 +173,8 @@ or this might help ['Arch Wiki Backlight'](https://wiki.archlinux.org/title/Back
     - > click to select the clipboard. And paste as normal (CTRL V or right click menu)
     - > some additional actions at the clipboard manager entry (CTRL del or ALT del)
 
-
 #### ⌨️ Keyboard passthrough for VM
   - kb_passthrough is disabled by default. To re-enable, edit `~/.config/hypr/UserConfigs/UserKeybinds.conf` At the bottom you will see the Keyboard passthrough
-
 
 #### 🔔 SwayNC
   - if you only want to use notification part of swayNC, edit ~/.config/swaync/config.json
@@ -203,10 +196,10 @@ or this might help ['Arch Wiki Backlight'](https://wiki.archlinux.org/title/Back
   - You can also refer to [`Hyprland Wiki`](https://wiki.hyprland.org/hyprland-wiki/pages/FAQ/#how-do-i-make-hyprland-draw-as-little-power-as-possible-on-my-laptop)
 
 
+### NVIDIA
 #### 🧲 notes for nvidia gpu users
   - Do note that you need to enable or disable some items in ENVariables.conf file located in `~/.config/hypr/UserConfigs/ENVariables.conf`
   - a guide on wiki - https://wiki.hyprland.org/Nvidia/
-
 
 #### 🫥 Improving performance for Older Nvidia Cards using driver 470
   - [`SEE HERE`](https://github.com/JaKooLit/Hyprland-Dots/discussions/123#discussion-6035205)
