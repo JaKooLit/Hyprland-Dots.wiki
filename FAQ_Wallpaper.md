@@ -2,15 +2,10 @@
 
 #### ♨️ How to add your own wallpaper
 - Just add your wallpaper in ~/Pictures/wallpapers and choose it with SUPER W.
-
 - Dark & Light wallpapers are placed in `~/Pictures/wallpapers/Dynamic-Wallpapers/`
 
 #### 💻 Changing hyprlock default background
-- By default, hyprlock background will NOT follow current wallpaper.
 - To change hyprlock background, set a preferred wallpaper using `SUPER W`.
-- Once wallpaper changed, do `SUPER SHIFT W`. 
-  - Choose desired wallpaper effects. 
-  - Select "No effect" to set the hyprlock background to match the current wallpaper. 
 
 - To set another wallpaper, edit `~/.config/hypr/hyprlock.conf` . Look for path under background. Edit as desired. [`LINK for Configuring Hyprlock`](https://wiki.hyprland.org/Hypr-Ecosystem/hyprlock/)
 - if you want to change the hyprlock background to follow current wallpaper, edit `~/.config/hypr/hyprlock.conf` change the line `path = $HOME/.config/hypr/wallpaper_effects/.wallpaper_modified` to `path = $HOME/.config/hypr/wallpaper_effects/.wallpaper_current` (this line will be added to v2.3.3)
