@@ -7,6 +7,27 @@
 > What's new?
 - new Rofi Themes. Can now use Rofi-Theme-Selector or very own cooked script with Keybind `SUPER CTRL R` to change rofi theme so easily 
 
+> MR's
+- added -L on find command on some scripts [`MR #553`](https://github.com/JaKooLit/Hyprland-Dots/issues/553)
+
+
+> Keybinds changes:
+#### Changes on keybinds
+- SUPER E - Launch file manager (Thunar) - (previous SUPER T)
+- SUPER SHIFT E - Quick Settings - (Previous SUPER E)
+- SUPER CTRL ALT B - hide / unhide waybar - (previous SUPER B)
+- SUPER SHIFT O - toggle BLUR settings - (previously SUPER SHIFT B)
+- SUPER SHIFT F - Fullscreen - (Previous SUPER F)
+- SUPER ALT SPACEBAR toggle float (all window) - (Previous SUPER ALT F)
+- SUPER SPACEBAR toggle Float (single window) - (Previous SUPER SHIFT F)
+
+#### New Keybinds
+- SUPER B - Launch default browser.
+- SUPER CTRL R - Launch rofi menu theme (modified {NOT REALLY} Rofi-Theme-Selector)
+
+
+
+
 <h3 align="left">
 	<img src="https://github.com/JaKooLit/Telegram-Animated-Emojis/blob/main/Objects/Toolbox.webp" alt="Sparkles" width="24" height="24" />
 	v2.3.10
