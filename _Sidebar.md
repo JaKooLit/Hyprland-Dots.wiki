@@ -12,6 +12,7 @@
 - **[FAQ - File-Managers Related](./FAQ_File_Manager)**
 - **[FAQ - Rofi Launcher Related](./FAQ_Rofi)**
 - **[FAQ - Theming & Decorations](./FAQ_Themes_and_Decorations)**
+- **[FAQ - 3rd Party Packages Related](./FAQ_Packages)**
 
 ### Keybinds
 - **[Keybinds](./Keybinds)**
