@@ -25,8 +25,9 @@
 - SUPER B - Launch default browser.
 - SUPER CTRL R - Launch rofi menu theme (modified {NOT REALLY} Rofi-Theme-Selector)
 
-
-
+> Thanks to these beautiful people for donating / sponsoring for the past months
+- Pain (Ko-Fi - Monthly)
+- yeonatan (buy me coffee)
 
 <h3 align="left">
 	<img src="https://github.com/JaKooLit/Telegram-Animated-Emojis/blob/main/Objects/Toolbox.webp" alt="Sparkles" width="24" height="24" />
