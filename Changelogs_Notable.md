@@ -19,4 +19,4 @@
 - Can launch with Rofi-Theme-Selector or
 - SUPER CTRL R (preferred). Will explain on youtube video why it is preferred
 
-- Introduction of KooL's Dots notification. Note: This will only ran once you logged in KooL Hyprland and have a timeoutt response of 60s. If no action done, script will simply exit.
+- Introduction of KooL's Dots notification. Added beside swaync waybar module group. In this way, it will check first for update with user's choice and up to user to proceed with update or not.

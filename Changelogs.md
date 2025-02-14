@@ -6,7 +6,7 @@
 
 > What's new?
 - new Rofi Themes. Can now use Rofi-Theme-Selector or very own cooked script with Keybind `SUPER CTRL R` to change rofi theme so easily 
-- Introduction of KooL's Dots notification. Note: This will only ran once you logged in KooL Hyprland and have a timeoutt response of 60s. If no action done, script will simply exit.
+- Introduction of KooL's Dots notification. Added beside swaync waybar module group. In this way, it will check first for update with user's choice and up to user to proceed with update or not.
 
 > MR's
 - added -L on find command on some scripts [`MR #553`](https://github.com/JaKooLit/Hyprland-Dots/issues/553)
