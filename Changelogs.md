@@ -6,6 +6,7 @@
 
 > What's new?
 - new Rofi Themes. Can now use Rofi-Theme-Selector or very own cooked script with Keybind `SUPER CTRL R` to change rofi theme so easily 
+- Introduction of KooL's Dots notification. Note: This will only ran once you logged in KooL Hyprland and have a timeoutt response of 60s. If no action done, script will simply exit.
 
 > MR's
 - added -L on find command on some scripts [`MR #553`](https://github.com/JaKooLit/Hyprland-Dots/issues/553)

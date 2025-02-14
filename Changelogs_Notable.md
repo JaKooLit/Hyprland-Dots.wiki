@@ -18,3 +18,5 @@
 - Variety of ROFI THEMES 
 - Can launch with Rofi-Theme-Selector or
 - SUPER CTRL R (preferred). Will explain on youtube video why it is preferred
+
+- Introduction of KooL's Dots notification. Note: This will only ran once you logged in KooL Hyprland and have a timeoutt response of 60s. If no action done, script will simply exit.
