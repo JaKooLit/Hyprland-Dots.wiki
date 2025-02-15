@@ -1,4 +1,4 @@
-##  Terminal (Kitty) & Oh my ZSH related questions
+## 🖥️ Terminal (Kitty) & Oh my ZSH related questions
 
 # oh my zsh theme
 - if you want to change the theme, select theme wanted from [THIS](https://github.com/ohmyzsh/ohmyzsh/wiki/themes)
