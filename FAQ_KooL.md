@@ -31,7 +31,6 @@
   - In General, customize your own dots in `~/.config/hypr/UserConfigs`
   - files located in this folder can be edited using editor of your choice.
 
-
 #### 🖥️ Will it work on a VM, VMware, Virtualbox or any virtualization?
 - It's Hit and Miss. However, if you decided to try, make sure you have 3D Acceleration enabled
 - NOTE!!! VMware and Virtualbox have poor 3D acceleration support. 
@@ -53,7 +52,6 @@
 - configuration of hyprlock is in `~/.config/hypr/hyprlock.conf`
 [`hyprlock link`](https://wiki.hyprland.org/Hypr-Ecosystem/hyprlock/)
 
-
 #### ♨️ Don't like Rainbow borders?
 - KooL's Dots v2.3.4, rainbow colors will only be on active or focused window. If you wanted rainbow colors in all window as before, edit `~/.config/hypr/UserScripts/RainbowBorders.sh`
 - Simplest way is to delete or rename `~/.config/hypr/UserScripts/RainbowBorders.sh` 
@@ -69,7 +67,6 @@
 - starting Hyprland Dots v2.3.10, animation menu is introduced. `SUPER SHIFT A` default keybind
 - You can add your own animations in `~/.config/hypr/animations/` Choose via `SUPER SHIFT A`
 - You also edit `~/.config/hypr/UserConfigs/UserAnimations.conf` or `SUPER E Animations`. After you edit, you can copy in `~/.config/hypr/animations/` so you can load later on again fi desired.
-
 
 #### 💅 Change or adjust cursors
 - starting Hyprland-Dots v2.3.8, by default, if you opt for GTK theme, it will also default to Bibata Ice Cursor with hyprcursors.
@@ -88,9 +85,6 @@
 
 #### ♨️ Keyboard shortcuts or customized Keybinds are broken! 
 - copy over your previous Keybinds.conf from the hypr-backups in `~/.config/hypr/Userconfigs` 
-
-#### ⌨ Keyboard switching issue for multiple keyboard layouts
-- This [`POST`](https://github.com/JaKooLit/Hyprland-Dots/issues/422) maybe a fix
 
 #### ❔ Some packages are opening on a specific workspaces
 - By default, some apps like discord, start and open on workspace 7. etc. You can change this behaviour by editing `~/.config/hypr/UserConfigs/WindowRules.conf` You will find a lines with `# windowrule v2 move to workspace` and `# windowrule v2 move to workspace (silent)` . Edit as per your preference
@@ -121,9 +115,6 @@
 - edit `~/.config/hypr/UserConfigs/ENVariables.conf` add `env = EDITOR, vim` (will be introduced in KooL's Dots v2.3.4 but disabled by default) 
 - above sample is making `vim` as default editor
 - Alternatively, edit `~/.config/hypr/UserScripts/QuickEdit.sh`
-
-#### 🔔 swaync no backlight
-- you might not have intel_backlight installed. Check [`HERE`](https://github.com/JaKooLit/Hyprland-Dots/issues/118)
 
 #### 💻 Laptops, when lids closed, after a settings or automatic wallpaper change, the laptop display wake's up or is re-enabled.
 - Currently in v2.1.18 it's optional. 
@@ -157,6 +148,9 @@
 - pls see this PR [`Pull Request #292`](https://github.com/JaKooLit/Hyprland-Dots/pull/292)
 - a note from author ["If the layout in the waybar does not match the current keyboard layout, run: echo "us" > ~./.cache/kb_layout instead of "us", put the identifier of the current keyboard layout, for example "ru" or "en" or "ua", etc."]
 
+#### ⌨ Keyboard switching issue for multiple keyboard layouts
+- This [`POST`](https://github.com/JaKooLit/Hyprland-Dots/issues/422) maybe a fix
+
 #### ☀️ Cant control brightness of monitor on laptop
 - This might work for you especially if you have nvidia [`LINK`](https://github.com/JaKooLit/Arch-Hyprland/issues/82#issuecomment-2129291707)
 or this might help ['Arch Wiki Backlight'](https://wiki.archlinux.org/title/Backlight)
@@ -176,10 +170,6 @@ or this might help ['Arch Wiki Backlight'](https://wiki.archlinux.org/title/Back
 
 #### ⌨️ Keyboard passthrough for VM
   - kb_passthrough is disabled by default. To re-enable, edit `~/.config/hypr/UserConfigs/UserKeybinds.conf` At the bottom you will see the Keyboard passthrough
-
-#### 🔔 SwayNC
-  - if you only want to use notification part of swayNC, edit ~/.config/swaync/config.json
-  - look at the widgets part. you can disable by putting /* <widget> */ i.e. /*"buttons-grid",*/ or delete that line. Then you can refresh with `SUPER ALT R`
 
 #### 🎗️ other notes
   - *Multimedia keys* - may not work for every keyboard may need to hold down the function (`fn`) key

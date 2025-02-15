@@ -14,6 +14,7 @@
 - **[FAQ - Theming & Decorations](./FAQ_Themes_and_Decorations)**
 - **[FAQ - 3rd Party Packages Related](./FAQ_Packages)**
 - **[FAQ - Terminal Related](./FAQ_Terminal)**
+- **[FAQ - Notifications](./FAQ_Notification)**
 
 ### Keybinds
 - **[Keybinds](./Keybinds)**
