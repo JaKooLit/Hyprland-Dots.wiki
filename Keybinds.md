@@ -3,6 +3,9 @@
 > [!TIP]
 > KooL's Dots searchable keybind function via rofi. (SUPER SHIFT K) or right click the `HINTS` waybar button
 
+### Keybinds location
+- `~/.config/hypr/configs/Keybinds.conf` and `~/.config/hypr/UserConfigs/UserKeybinds.conf` if you want to edit / add your own keybinds
+
 > [!NOTE]
 > Super Key = Windows Key
 
