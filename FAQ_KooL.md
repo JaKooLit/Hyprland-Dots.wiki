@@ -103,9 +103,10 @@
 - uncomment the last part of that file (remove #) `exec-once = $scriptsDir/PortalHyprland.sh`
 
 #### 😵‍💫 Don't like opacity? 
-- SUPER E Decorations and Animations look for inactive_opacity change from 0.9 to 1.0. Or manually editing `~/.config/hypr/UserConfigs/UserDecorAnimation.conf`
+- SUPER E Animations look for inactive_opacity change from 0.9 to 1.0. Or manually editing `~/.config/hypr/UserConfigs/UserDecorations.conf`
 - You can also disable the opacity per application via editing opacity on window rules `~/.config/hypr/UserConfigs/WindowRules.conf` or(`SUPER E - edit Window-Rules`)
 - Or you can disable TEMPORARY the opacity of the active window with `SUPER ALT O`. Note that it is just temporary. Once your exit Hyprland with reboot or logout, window rule will take over over.
+- to change opacity on kitty terminal `~/.config/kitty/kitty.conf`
 
 #### 💥 AGS Overview too wide or too small
 - fixed by PR [`#434`](https://github.com/JaKooLit/Hyprland-Dots/pull/434)
