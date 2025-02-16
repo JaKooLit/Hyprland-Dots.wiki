@@ -12,11 +12,13 @@
 
 #### New Keybinds
 - SUPER B - Launch default browser.
-- SUPER CTRL R - Launch rofi menu theme (modified Rofi-Theme-Selector)
+- SUPER CTRL R - Launch rofi menu theme
+- SUPER CTRL SHIFT R - Launch modified Rofi Theme Selector
 
 ### 🥳 NOTABLE UPDATES / CHANGES 🥂
 - Variety of ROFI THEMES 
-- Can launch with Rofi-Theme-Selector or
+- Can change rofi themes with Rofi-Theme-Selector or
 - SUPER CTRL R (preferred). Will explain on youtube video why it is preferred
+- SUPER CTRL SHIFT R (preferred). modified Rofi Theme Selector
 
 - Introduction of KooL's Dots notification. Added beside swaync waybar module group. In this way, it will check first for update with user's choice and up to user to proceed with update or not.

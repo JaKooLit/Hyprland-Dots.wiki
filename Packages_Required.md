@@ -54,4 +54,4 @@
 ## Keybindings
 - `SUPER H` for a quick launch of keyhints which contains most used keybinds
 - `SUPER SHIFT K` to search configured keybinds
-- `SUPER E` - choose "View Keybinds" to view/edit Keybinds
+- `SUPER SHIFT E` - choose "View Keybinds" to view/edit Keybinds

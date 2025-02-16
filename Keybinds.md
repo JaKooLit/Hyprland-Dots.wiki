@@ -9,25 +9,27 @@
 > [!NOTE]
 > Super Key = Windows Key
 
-Some Default Keybinds
+Some Default Keybinds (note this is not extensive list)
+- `SUPER SHIFT K` to search via ROFI all keybinds
+
 <div align="left">
 
 | Keys | Action |
 | :--- | :--- |
 | <kbd>Super</kbd> + <kbd>H</kbd> | Launch Hint / Help File |
 | <kbd>Super</kbd> + <kbd>D</kbd> | Launch application launcher (rofi) |
-| <kbd>Super</kbd> + <kbd>E</kbd> | Quick Edit / View Hyprland Settings / Keybinds |
+| <kbd>Super</kbd> + <kbd>SHIFT</kbd> + <kbd>E</kbd> | Quick Edit / View Hyprland Settings / Keybinds |
 | <kbd>Super</kbd> + <kbd>Enter</kbd> | Launch terminal emulator (kitty) |
 | <kbd>Super</kbd> + <kbd>Q</kbd> | Close active / focused window |
 | <kbd>Super</kbd> + <kbd>Shift</kbd> + <kbd>Q</kbd> | Close window |
 | <kbd>CTRL</kbd> + <kbd>ALT</kbd> + <kbd>Del</kbd> | Kill Hyprland session (Exit) |
 | <kbd>CTRL</kbd> + <kbd>ALT</kbd> + <kbd>P</kbd> | Launch Logout Menu (Wlogout) |
-| <kbd>Super</kbd> + <kbd>Shift</kbd> + <kbd>F</kbd> | Toggle single window float |
-| <kbd>Super</kbd> + <kbd>Alt</kbd> + <kbd>F</kbd> | Toggle all window float |
+| <kbd>Super</kbd> + <kbd>SPACEBAR</kbd> | Toggle single window float |
+| <kbd>Super</kbd> + <kbd>Alt</kbd> + <kbd>SPACEBAR</kbd> | Toggle all window float |
 | <kbd>Super</kbd> + <kbd>G</kbd> | Toggle the window between focus and group |
-| <kbd>Super</kbd> + <kbd>F</kbd> | Toggle the window between focus and fullscreen |
+| <kbd>Super</kbd> + <kbd>SHIFT</kbd> + <kbd>F</kbd> | Toggle the window between focus and fullscreen |
 | <kbd>CTRL</kbd> + <kbd>ALT</kbd> + <kbd>L</kbd> | Launch lock screen |
-| <kbd>Super</kbd> + <kbd>T</kbd> | Launch file manager (thunar) |
+| <kbd>Super</kbd> + <kbd>E</kbd> | Launch file manager (thunar) |
 | <kbd>Super</kbd> + <kbd>SHIFT</kbd> + <kbd>N</kbd> | Launch Notification Panel (swaync) |
 </div>
 
@@ -38,7 +40,7 @@ Added Features
 | :--- | :--- |
 | <kbd>Super</kbd> + <kbd>Alt</kbd> + <kbd>L</kbd> | Toggle Dwindle or Master Layout |
 | <kbd>Super</kbd> + <kbd>Z</kbd> | Zoom Desktop (pyprland) (See note below -1) |
-| <kbd>Super</kbd> + <kbd>SHIFT</kbd> + <kbd>B</kbd> | Toggle Blur |
+| <kbd>Super</kbd> + <kbd>ALT</kbd> + <kbd>O</kbd> | Toggle Blur |
 | <kbd>Super</kbd> + <kbd>SHIFT</kbd> + <kbd>G</kbd> | Gamemode (all animations off) |
 | <kbd>Super</kbd> + <kbd>S</kbd> | Google Search (rofi + browser) |
 | <kbd>Super</kbd> + <kbd>ALT</kbd> + <kbd>V</kbd> | Clipboard Manager (rofi) |
@@ -46,13 +48,16 @@ Added Features
 | <kbd>Super</kbd> + <kbd>ALT</kbd> + <kbd>C</kbd> | Rofi-Calculator (rofi+qalculate-gtk) |
 | <kbd>Super</kbd> + <kbd>SHIFT</kbd> + <kbd>M</kbd> | RofiBeats - Online / Offline Music (rofi + mpv) |
 | <kbd>Super</kbd> + <kbd>SHIFT</kbd> + <kbd>O</kbd> | Oh my ZSH theme switcher (rofi) |
-| <kbd>ALT_L</kbd> + <kbd>SHIFT</kbd> | Switch Keyboard Layout |
+| <kbd>ALT_L</kbd> + <kbd>SHIFT_L</kbd> | Switch Keyboard Layout |
 | <kbd>Super</kbd> + <kbd>Shift</kbd> + <kbd>Enter</kbd> | Drop down Terminal (pyprland) (See note below -2) |
 | <kbd>Super</kbd> + <kbd>A</kbd> | Windows Overview (ags) |
-| <kbd>Super</kbd> + <kbd>ALT</kbd> + <kbd>O</kbd> | Toggle Opaque/Opacity |
+| <kbd>Super</kbd> + <kbd>CTRL</kbd> + <kbd>O</kbd> | Toggle Opaque/Opacity |
 | <kbd>Super</kbd> + <kbd>SHIFT</kbd> + <kbd>K</kbd> | Searchable Keybindings via rofi |
 | <kbd>Super</kbd> + <kbd>SHIFT</kbd> + <kbd>I</kbd> | togglesplit (only works with dwindle layout) |
 | <kbd>Super</kbd> + <kbd>SHIFT</kbd> + <kbd>A</kbd> | Animation Menu via rofi |
+| <kbd>Super</kbd> + <kbd>CTRL</kbd> + <kbd>R</kbd> | Rofi Themes Menu via rofi |
+| <kbd>Super</kbd> + <kbd>CTRL</kbd> + <kbd>SHIFT</kbd> + <kbd>R</kbd> | Animation Menu via modified rofi theme selector |
+
 
 </div>
 
@@ -111,7 +116,7 @@ Workspaces, Window related
 
 
 - All multimedia keys, Brightness controls, Airplane mode, should work OOB
-- `SUPER E` to view Additional Keybinds / View Hyprland Settings
+- `SUPER SHIFT E` to view Additional Keybinds / View Hyprland Settings
 
 #### 📔	NOTES:
 - Note 1 & 2 (pyprland)- These features are not available for Debian and Ubuntu since pyprland does not work properly 

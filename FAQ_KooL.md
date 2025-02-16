@@ -27,7 +27,7 @@
 > Main reason why I have not included an uninstall script is simple. Some packages maybe already installed on your system by default. If I create an uninstall script with packages that I have set to install, you may end up a unrecoverable system. 
 
 #### 🎗️ KooL Hyprland configurations
-  - *Hyprland* configuration files are in `~/.config/hypr/UserConfigs` with some settings `~/.config/hypr/configs` in  Can view using SUPER E (by default, will be opened with nano. You can edit default editor by editing `~/.config/hypr/scripts/QuickEdit.sh`
+  - *Hyprland* configuration files are in `~/.config/hypr/UserConfigs` with some settings `~/.config/hypr/configs` in  Can view using SUPER SHIFT E (by default, will be opened with nano. You can edit default editor by editing `~/.config/hypr/scripts/QuickEdit.sh`
   - In General, customize your own dots in `~/.config/hypr/UserConfigs`
   - files located in this folder can be edited using editor of your choice.
 
@@ -58,7 +58,7 @@
 - if you want to restore rainbow borders function, rename `~/.config/hypr/UserScripts/RainbowBorders.bak.sh` to `~/.config/hypr/UserScripts/RainbowBorders.sh` . Press `SUPER ALT R` to refresh and to take effect.
 
 #### ♨️ Changing border colors and decorations?
-- `SUPER E`  Decoration. 
+- `SUPER SHIFT E`  Decoration. 
 - File to edit if you want to do it manually is `~/.config/hypr/UserConfigs/UserDecorationss.conf`
 - Note that by default is sourcing colors from wallust. If you dont want the wallust color, around line 8 delete or put # on `source = $HOME/.config/hypr/wallust/wallust-hyprland.conf` . 
 - all the one with $color0-15 are from wallust-colors. Set colors how ever you want. [`Hyprland WIKI`](https://wiki.hyprland.org/Configuring/Variables)
@@ -66,7 +66,7 @@
 #### 🕷 Hyprland Animations
 - starting Hyprland Dots v2.3.10, animation menu is introduced. `SUPER SHIFT A` default keybind
 - You can add your own animations in `~/.config/hypr/animations/` Choose via `SUPER SHIFT A`
-- You also edit `~/.config/hypr/UserConfigs/UserAnimations.conf` or `SUPER E Animations`. After you edit, you can copy in `~/.config/hypr/animations/` so you can load later on again fi desired.
+- You also edit `~/.config/hypr/UserConfigs/UserAnimations.conf` or `SUPER SHIFT E Animations`. After you edit, you can copy in `~/.config/hypr/animations/` so you can load later on again fi desired.
 
 #### 💅 Change or adjust cursors
 - starting Hyprland-Dots v2.3.8, by default, if you opt for GTK theme, it will also default to Bibata Ice Cursor with hyprcursors.
@@ -88,17 +88,17 @@
 
 #### ❔ Some packages are opening on a specific workspaces
 - By default, some apps like discord, start and open on workspace 7. etc. You can change this behaviour by editing `~/.config/hypr/UserConfigs/WindowRules.conf` You will find a lines with `# windowrule v2 move to workspace` and `# windowrule v2 move to workspace (silent)` . Edit as per your preference
-- or SUPER E choose window rules
+- or SUPER SHIFT E choose window rules
 
 #### ©️ Force starting of xdg-desktop-portal-hyprland
 - By default, it should be automatically started when needed.
 - You can force start when starting your system
-- `SUPER E` choose edit startup_apps
+- `SUPER SHIFT E` choose edit startup_apps
 - uncomment the last part of that file (remove #) `exec-once = $scriptsDir/PortalHyprland.sh`
 
 #### 😵‍💫 Don't like opacity? 
-- SUPER E Animations look for inactive_opacity change from 0.9 to 1.0. Or manually editing `~/.config/hypr/UserConfigs/UserDecorations.conf`
-- You can also disable the opacity per application via editing opacity on window rules `~/.config/hypr/UserConfigs/WindowRules.conf` or(`SUPER E - edit Window-Rules`)
+- SUPER SHIFT E Animations look for inactive_opacity change from 0.9 to 1.0. Or manually editing `~/.config/hypr/UserConfigs/UserDecorations.conf`
+- You can also disable the opacity per application via editing opacity on window rules `~/.config/hypr/UserConfigs/WindowRules.conf` or(`SUPER SHIFT E - edit Window-Rules`)
 - Or you can disable TEMPORARY the opacity of the active window with `SUPER ALT O`. Note that it is just temporary. Once your exit Hyprland with reboot or logout, window rule will take over over.
 - to change opacity on kitty terminal `~/.config/kitty/kitty.conf`
 
@@ -110,7 +110,7 @@
 - other distro. Navigate to your downloaded <distro>-Hyprland folder. look for pokemon-colorscripts. cd into it. chmod +x uninstall.sh , then ./uninstall.sh
 - or if you just want to disable it, edit your ~/.zshrc . Comment out (#) the pokemon part.
 
-#### ♨️ Don't like nano or kitty for Quick Editor or `Super E`? (quick editor)
+#### ♨️ Don't like nano or kitty for Quick Editor or `SUPER SHIFT E`? (quick editor)
 - Set your default EDITOR
 - edit `~/.config/hypr/UserConfigs/ENVariables.conf` add `env = EDITOR, vim` (will be introduced in KooL's Dots v2.3.4 but disabled by default) 
 - above sample is making `vim` as default editor
@@ -160,7 +160,7 @@ or this might help ['Arch Wiki Backlight'](https://wiki.archlinux.org/title/Back
 - From a [BLOG POST](https://blog.geoffcorey.com/hyprland-arch-linux/) by geoffcorey is a nice how to fix that issue
 
 #### 💻 Monitor, executables, keybindings, window rules, 
-  - files are located in *~/.config/hypr/UserConfigs* . View with SUPER E
+  - files are located in *~/.config/hypr/UserConfigs* . View with SUPER SHIFT E
   - Keybindings file is located here *~/.config/hypr/UserConfigs/UserKeybinds.conf* & *~/.config/hypr/configs/Keybinds.conf*
 
 #### 🎗️ clipboard manager (cliphist)
