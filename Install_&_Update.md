@@ -55,16 +55,21 @@ cd Hyprland-Dots
 ```
 
 After cloning and CD into Hyprland-Dots
-to copy from main or upstream
+
+to copy from main or upstream (recommended way)
 ```bash
 chmod +x copy.sh
 ./copy.sh
 ```
-to copy from releases (stable)
+
+to copy from releases
 ```bash
 chmod +x release.sh
 ./release.sh
 ```
+> [!NOTE]
+> When running release.sh, it will be 1 version older
+
 
 to have a guided upgrade (experimental) 
 ```bash
@@ -74,6 +79,8 @@ chmod +x upgrade.sh
 > [!NOTE]
 > The upgrade function script has exclusion folders
 - For example, ~/.config/hypr/UserConfigs and UserScripts are excluded. Use the upgrade.sh with caution
+
+
 
 #### 🗒️ Manual copy (not recommended for newbies) as I may have missed something
 

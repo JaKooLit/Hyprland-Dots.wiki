@@ -1,5 +1,52 @@
 Created this for easy reference rather than clicking each releases
 
+# v2.3.10
+Well, I have this because it seems there is small bug in v2.3.9, in which somebody uses release.sh :)
+
+But, this also serve as a backup.
+
+My v2.3.11 will come out soon anyway.
+
+Anyway, huge thanks to All :)
+
+Take good care and have a nice day!
+
+# v2.3.9
+same as v2.38, Im just doing this for a backup purpose.
+
+Now that Vaxry have released Hyprland v.0.47 , it just timing for me to start a new version :)
+
+
+> Changes / Updates:
+- added hyprland-qt-support (as per wiki)
+- added betterbird on windowrules, ags icom, workspace rw
+- Searchable keybinds correction. Pressing `SUPER SHIFT K` again  will close rofi
+- added CachyOS browsers on workspace waybar and window rules
+- tweaked refresh.sh cause wallust color does not apply to waybar sometimes
+- tweaked initial-boot.sh - dark theme was not loaded since it is not available at the GTK-themes-icons repo
+- some changes on scripts which depends on rofi. Downside is only way to close the rofi is pressing esc button. However, you can execute immediately the script. ie., rofi menu is opened, by pressing Super W, it will execute wallpaper menu immediately.
+- added `hyprpolkitagent` support
+- some scripts are tweaked to get a better notification
+- Rofi changed font to Jetbrains Mono Nerd font from fira code and some minor tweaks
+- some settings from `UserSettings.conf` are moved to `DecorAnimations.conf`
+- adjusted some waybar style fonts
+- minor hyprlock colors update
+- Separated vertical waybar modules
+- added waybar style Latte-Wallust v2 (continous bar)
+
+> fixes / done from issues & discussions
+- fixed switching of multiple keyboard layout  [Fix](https://github.com/JaKooLit/Ubuntu-Hyprland/issues/33)
+
+> MR's
+- Improved screenshot notifications. Thanks to @SherLock707 [`MR #515`](https://github.com/JaKooLit/Hyprland-Dots/pull/515)
+
+
+> changes on my distro-hyprland install scripts which pull this repo (only major changes)
+- switched to final version of ags v1 (v1.9.0)
+- switched default oh-my-zsh styles to `funky`
+- added some modified fastfetch-compact logo as per distro
+
+
 # v2.3.8
 Well, my video was just out about few hours about the changes
 
