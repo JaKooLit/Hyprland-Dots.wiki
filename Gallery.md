@@ -1,8 +1,9 @@
 # The Gallery
 
+### Waybar Styles 
 <details>
 <summary>
-	Waybar Styles 
+	Waybar Styles - Click to expand
 	<img src="https://github.com/JaKooLit/Telegram-Animated-Emojis/blob/main/Travel and Places/Rocket.webp" alt="Sparkles" width="38" height="38" />
 </summary>
 
@@ -78,9 +79,10 @@
 
 </details>
 
+### Waybar Styles
 <details>
 <summary>
-	Waybar Layouts / Styles 
+	Waybar Layouts - Click to expand
 	<img src="https://github.com/JaKooLit/Telegram-Animated-Emojis/blob/main/Symbols/Cool Button.webp" alt="Sparkles" width="38" height="38" />
 </summary>
 
@@ -130,9 +132,10 @@
 
 </details>
 
+### Rofi Themes (v2.3.11)
 <details>
 <summary>
-	Rofi Themes 
+	Rofi Themes - Click to expand 
 	<img src="https://github.com/JaKooLit/Telegram-Animated-Emojis/blob/main/Activity/Magic Wand.webp" alt="Sparkles" width="38" height="38" />
 </summary>
 
