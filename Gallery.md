@@ -129,3 +129,68 @@
 </div>
 
 </details>
+
+<details>
+<summary>
+	Rofi Themes 
+	<img src="https://github.com/JaKooLit/Telegram-Animated-Emojis/blob/main/Symbols/Cool Button.webp" alt="Sparkles" width="38" height="38" />
+</summary>
+
+
+### KooL_Loner0rz
+<img align="center" width="100%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/gallery/rofi/KooL_Style1.png" />
+
+### KooL_Style1
+<img align="center" width="100%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/gallery/rofi/Style1.png" />
+
+### KooL_Style2-Dark
+<img align="center" width="100%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/gallery/rofi/Style2-Dark.png" />
+
+### KooL_Style2-Light
+<img align="center" width="100%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/gallery/rofi/Style2-Light.png" />
+
+### KooL_Style3-Fullscreen-v1
+<img align="center" width="100%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/gallery/rofi/Style3-Fullscreen-v1.png" />
+
+### KooL_Style3-Fullscreen-v2
+<img align="center" width="100%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/gallery/rofi/Style3-Fullscreen-v2.png" />
+
+### KooL_Style4
+<img align="center" width="100%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/gallery/rofi/Style4.png" />
+
+### KooL_Style5
+<img align="center" width="100%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/gallery/rofi/Style5.png" />
+
+### KooL_Style6
+<img align="center" width="100%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/gallery/rofi/Style6.png" />
+
+### KooL_Style7
+<img align="center" width="100%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/gallery/rofi/Style7.png" />
+
+### KooL_Style8
+<img align="center" width="100%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/gallery/rofi/Style8.png" />
+
+### KooL_Style9
+<img align="center" width="100%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/gallery/rofi/Style9.png" />
+
+### KooL_Style10-Fancy
+<img align="center" width="100%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/gallery/rofi/Style10-Fancy.png" />
+
+### KooL_Style10-Fancy-v2
+<img align="center" width="100%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/gallery/rofi/Style10-Fancy-v2.png" />
+
+### KooL_Style11-Dark
+<img align="center" width="100%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/gallery/rofi/Style11-Dark.png" />
+
+### KooL_Style11-Light
+<img align="center" width="100%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/gallery/rofi/Style11-light.png" />
+
+### KooL_Style12-TOP-Docu
+<img align="center" width="100%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/gallery/rofi/Style10-TOP-Docu.png" />
+
+<div align="right">
+  <br>
+  <a href="https://github.com/JaKooLit/Hyprland-Dots/wiki/Gallery"><kbd> <br> Back to Top ⬆️ <br> </kbd></a>
+</div>
+
+</details>
