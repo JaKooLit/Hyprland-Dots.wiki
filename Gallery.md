@@ -133,12 +133,12 @@
 <details>
 <summary>
 	Rofi Themes 
-	<img src="https://github.com/JaKooLit/Telegram-Animated-Emojis/blob/main/Symbols/Cool Button.webp" alt="Sparkles" width="38" height="38" />
+	<img src="https://github.com/JaKooLit/Telegram-Animated-Emojis/blob/main/Activity/Magic Wand.webp" alt="Sparkles" width="38" height="38" />
 </summary>
 
 
 ### KooL_Loner0rz
-<img align="center" width="100%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/gallery/rofi/KooL_Style1.png" />
+<img align="center" width="100%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/gallery/rofi/KooL_Loner0rZ.png" />
 
 ### KooL_Style1
 <img align="center" width="100%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/gallery/rofi/Style1.png" />
@@ -147,7 +147,7 @@
 <img align="center" width="100%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/gallery/rofi/Style2-Dark.png" />
 
 ### KooL_Style2-Light
-<img align="center" width="100%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/gallery/rofi/Style2-Light.png" />
+<img align="center" width="100%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/gallery/rofi/Style2-light.png" />
 
 ### KooL_Style3-Fullscreen-v1
 <img align="center" width="100%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/gallery/rofi/Style3-Fullscreen-v1.png" />
@@ -183,10 +183,10 @@
 <img align="center" width="100%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/gallery/rofi/Style11-Dark.png" />
 
 ### KooL_Style11-Light
-<img align="center" width="100%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/gallery/rofi/Style11-light.png" />
+<img align="center" width="100%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/gallery/rofi/Style11-Light.png" />
 
 ### KooL_Style12-TOP-Docu
-<img align="center" width="100%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/gallery/rofi/Style10-TOP-Docu.png" />
+<img align="center" width="100%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/gallery/rofi/Style12-TOP-Docu.png" />
 
 <div align="right">
   <br>
