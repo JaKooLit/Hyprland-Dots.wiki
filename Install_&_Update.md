@@ -48,50 +48,57 @@ cd Hyprland-Dots
 > 🔣 Hyprland-Dots Related
 > Below are for copying, and upgrading of KooL's dotfiles / configurations
 
-clone this repo by using git. Change directory, make executable and run the script
+> [!IMPORTANT]
+> if you already have Hyprland-Dots directory, you can just cd into it and ran git stash && git pull
+
+
+- clone this repo by using git. Change directory, make executable and run the script
+- Please see the Important note above. Or better remove that directory first by typing in your terminal `rm rf Hyprland-Dots`
+
 ```bash
 git clone --depth=1 https://github.com/JaKooLit/Hyprland-Dots.git
 cd Hyprland-Dots
 ```
 
-After cloning and CD into Hyprland-Dots
+- After cloning and CD into Hyprland-Dots
 
-to copy from main or upstream (recommended way)
+- to copy from main or upstream (recommended way)
 ```bash
 chmod +x copy.sh
 ./copy.sh
 ```
 
-to copy from releases
+- to copy from releases
+> [!NOTE]
+> When running release.sh, it will be 1 version older
+
 ```bash
 chmod +x release.sh
 ./release.sh
 ```
-> [!NOTE]
-> When running release.sh, it will be 1 version older
 
-
-to have a guided upgrade (experimental) 
-```bash
-chmod +x upgrade.sh
-./upgrade.sh
-```
+- to have a guided upgrade (experimental) 
 > [!NOTE]
 > The upgrade function script has exclusion folders
 - For example, ~/.config/hypr/UserConfigs and UserScripts are excluded. Use the upgrade.sh with caution
 
-
+```bash
+chmod +x upgrade.sh
+./upgrade.sh
+```
 
 #### 🗒️ Manual copy (not recommended for newbies) as I may have missed something
-
+- Make sure you have the necessary packages as stated [HERE](https://github.com/JaKooLit/Hyprland-Dots/wiki/Packages_Required)
 - Backup your existing folders in ~/.config (advisable)
 - copy all contents of configs into ~/.config, overwriting all
 - copy contents of wallpapers into ~/Pictures/wallpapers/ (create wallpapers folder if required)
 - make the Hyprland scripts executable 
+
 ```bash
 chmod +x $HOME/.config/hypr/scripts/*
+chmod +x $HOME/.config/hypr/UserScripts/*
 ```
-- Make sure to execute initial symlinks else dunst, rofi and waybar will fail to launch
+- Make sure to execute initial symlinks else some apps will fail to launch
 ```bash
 ln -sf "$HOME/.config/waybar/configs/<any waybar config of choice>" "$HOME/.config/waybar/config"
 ln -sf "$HOME/.config/waybar/style/<any waybar style of choice>" "$HOME/.config/waybar/style.css"
@@ -99,11 +106,20 @@ ln -sf "$HOME/.config/waybar/style/<any waybar style of choice>" "$HOME/.config/
 - NOTE: for the above commands, you should navigate in waybar configs & styles directories and choose layout and styles of choice. YOu can symlink any of the configs and styles of choice.
 
 - after that initialize wallust with
-```wallust run path/wallpaper```
+```bash
+wallust run path/wallpaper
+```
+
+- create a symlink for rofi themes into .local directory (necessary so rofi themes can be detected by Rofi-Theme-Selector)
+```bash
+ln -snf ~/.config/rofi/themes/* ~/.local/share/rofi/themes/
+```
+
+Log out and Re-log in
 
 ### 💔 Updating dots
 >[!NOTE]
-> Be sure to check the created the backup folders in ~/Pictures and ~/.config and delete as required. Hyprland-Dots v2.2 creates a backup whenever you ran either copy.sh or release.sh or even the distro-Hyprland install scripts 
+> Be sure to check the created the backup folders in ~/.config and delete as required. Hyprland-Dots v2.2 creates a backup whenever you ran either copy.sh or release.sh or even the distro-Hyprland install scripts. This is especially if you choose not to delete the backups when you are offered during running copy.sh
 
 - at the moment, to update dots is to ran the automatic copy of dots (see above)
 - after copy, log-out/log-in and then restore some settings from the created -backup folders in ~/.config/ . 
