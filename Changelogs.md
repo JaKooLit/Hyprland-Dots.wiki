@@ -1,6 +1,6 @@
 <h3 align="left">
 	<img src="https://github.com/JaKooLit/Telegram-Animated-Emojis/blob/main/Objects/Toolbox.webp" alt="Sparkles" width="24" height="24" />
-	v2.3.11 (development)
+	v2.3.11
 	<img src="https://github.com/JaKooLit/Telegram-Animated-Emojis/blob/main/Objects/Toolbox.webp" alt="Sparkles" width="24" height="24" />
 </h3>
 
@@ -10,7 +10,7 @@
 
 > MR's
 - added -L on find command on some scripts [`MR #553`](https://github.com/JaKooLit/Hyprland-Dots/issues/553)
-
+- new waybar style Chroma Tally v2. Thanks to @prateekshukla1108 for this [`MR #555`](https://github.com/JaKooLit/Hyprland-Dots/pull/555)
 
 > Keybinds changes:
 #### Changes on keybinds
@@ -29,6 +29,8 @@
 > Thanks to these beautiful people for donating / sponsoring for the past months
 - Pain (Ko-Fi - Monthly)
 - yeonatan (buy me coffee)
+
+- [Youtube Video Presenting new version](https://youtu.be/Vft48floYyM?si=hfIpJHQ6jRqYDy3v) 
 
 <h3 align="left">
 	<img src="https://github.com/JaKooLit/Telegram-Animated-Emojis/blob/main/Objects/Toolbox.webp" alt="Sparkles" width="24" height="24" />

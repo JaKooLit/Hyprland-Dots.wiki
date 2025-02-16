@@ -22,3 +22,5 @@
 - SUPER CTRL SHIFT R (preferred). modified Rofi Theme Selector
 
 - Introduction of KooL's Dots notification. Added beside swaync waybar module group. In this way, it will check first for update with user's choice and up to user to proceed with update or not.
+
+- [Youtube Video Presenting new version](https://youtu.be/Vft48floYyM?si=hfIpJHQ6jRqYDy3v) 
