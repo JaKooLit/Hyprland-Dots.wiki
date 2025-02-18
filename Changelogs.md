@@ -32,7 +32,8 @@
 - Pain (Ko-Fi - Monthly)
 - yeonatan (buy me coffee)
 
-- [Youtube Video Presenting new version](https://youtu.be/Vft48floYyM?si=hfIpJHQ6jRqYDy3v) 
+
+### [Youtube Video Presenting new version](https://youtu.be/Vft48floYyM?si=hfIpJHQ6jRqYDy3v) 
 
 <h3 align="left">
 	<img src="https://github.com/JaKooLit/Telegram-Animated-Emojis/blob/main/Objects/Toolbox.webp" alt="Sparkles" width="24" height="24" />
