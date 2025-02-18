@@ -4,6 +4,11 @@
 - Just add your wallpaper in ~/Pictures/wallpapers and choose it with SUPER W.
 - Dark & Light wallpapers are placed in `~/Pictures/wallpapers/Dynamic-Wallpapers/`
 
+#### 🐢 Slow loading of wallpapers via Wallpaper Menu
+- That is because rofi need to load the picture.
+- 3rd party wallpaper setter like waypaper or waytrogen are pre-caching, pre-loading.
+- If you want you can install waypaper or any wallpaper setter you want and edit the keybinds in `~/.config/hypr/UserConfigs/UserKeybinds.conf`
+
 #### 💻 Changing hyprlock default background
 - To change hyprlock background, set a preferred wallpaper using `SUPER W`.
 
