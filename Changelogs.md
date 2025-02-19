@@ -30,7 +30,9 @@
 
 > Thanks to these beautiful people for donating / sponsoring for the past months
 - Pain (Ko-Fi - Monthly)
+- skarpass (Kofi)
 - yeonatan (buy me coffee)
+- solomon (buy me coffee)
 
 
 ### [Youtube Video Presenting KooL Hyprland v2.3.11](https://youtu.be/Vft48floYyM?si=hfIpJHQ6jRqYDy3v) 
