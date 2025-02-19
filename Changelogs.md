@@ -10,6 +10,8 @@
     <img align="center" width="75%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Changelogs-Screenshots/2.3.12/rofi-wallpaper.png" />
 
 - added some waybar styles and layouts
+- rofi tweaked
+- added rofi-vertical
 
 
 <h3 align="left">
