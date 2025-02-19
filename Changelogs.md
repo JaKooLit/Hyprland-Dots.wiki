@@ -1,5 +1,19 @@
 <h3 align="left">
 	<img src="https://github.com/JaKooLit/Telegram-Animated-Emojis/blob/main/Objects/Toolbox.webp" alt="Sparkles" width="24" height="24" />
+	v2.3.12 (development)
+	<img src="https://github.com/JaKooLit/Telegram-Animated-Emojis/blob/main/Objects/Toolbox.webp" alt="Sparkles" width="24" height="24" />
+</h3>
+
+> What's new?
+- improvement of aesthetics for the rofi-wallpaper menu
+<p align="left">
+    <img align="center" width="75%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Changelogs-Screenshots/2.3.12/rofi-wallpaper.png" />
+
+- added some waybar styles and layouts
+
+
+<h3 align="left">
+	<img src="https://github.com/JaKooLit/Telegram-Animated-Emojis/blob/main/Objects/Toolbox.webp" alt="Sparkles" width="24" height="24" />
 	v2.3.11
 	<img src="https://github.com/JaKooLit/Telegram-Animated-Emojis/blob/main/Objects/Toolbox.webp" alt="Sparkles" width="24" height="24" />
 </h3>
