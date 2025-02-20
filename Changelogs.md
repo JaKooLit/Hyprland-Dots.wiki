@@ -12,7 +12,7 @@
 - added some waybar styles and layouts
 - rofi tweaked
 - added rofi-vertical
-
+- integration of nwg-displays for monitor and workspaces handling (NOTE: you need nwg-displays installed)
 
 <h3 align="left">
 	<img src="https://github.com/JaKooLit/Telegram-Animated-Emojis/blob/main/Objects/Toolbox.webp" alt="Sparkles" width="24" height="24" />
