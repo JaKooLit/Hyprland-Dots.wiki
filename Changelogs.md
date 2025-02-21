@@ -12,7 +12,19 @@
 - added some waybar styles and layouts
 - rofi tweaked
 - added rofi-vertical
-- integration of nwg-displays for monitor and workspaces handling (NOTE: you need nwg-displays installed)
+- added nwg-displays to handle monitor configuration ( you need to install nwg-displays)
+- improved copy.sh will restore automatically previous wallpaper, waybar styles and layouts
+- added an option to create and save `Monitor Profiles`.
+
+#### expanded functionality of `SUPER SHIFT E`
+- Choosing Hyprland Animations
+- Choosing Rofi Themes
+- Choosing Monitor Profiles
+- Added the `Search Keybinds` function
+
+
+> fixes / done from issues & discussions
+- added an option to create and save `Monitor Profiles`
 
 <h3 align="left">
 	<img src="https://github.com/JaKooLit/Telegram-Animated-Emojis/blob/main/Objects/Toolbox.webp" alt="Sparkles" width="24" height="24" />

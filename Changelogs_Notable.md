@@ -1,5 +1,17 @@
 ## This is where I will put the notable updates 👏🏼 and some "Breaking Changes" 😡 
 
+## v2.3.12 (development)
+- added nwg-displays to handle monitor configuration
+- improved copy.sh will restore automatically previous wallpaper, waybar styles and layouts
+- added an option to create and save `Monitor Profiles`.
+
+#### expanded functionality of `SUPER SHIFT E`
+- Choosing Hyprland Animations
+- Choosing Rofi Themes
+- Choosing Monitor Profiles
+- Added the `Search Keybinds` function
+
+
 ## v2.3.11 
 #### Keybinds changes:
 - SUPER E - Launch file manager (Thunar) - (previous SUPER T)
