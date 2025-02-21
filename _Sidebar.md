@@ -25,7 +25,7 @@
 
 ### Changelogs & Release Notes
 - **[Changelogs](./Changelogs)**
-- **[Breaking Changelogs](./Changelogs_Notable)**
+- **[Notable Changelogs](./Changelogs_Notable)**
 - **[Release Notes](./Dots_release_notes)**
 
 ### Other Distros

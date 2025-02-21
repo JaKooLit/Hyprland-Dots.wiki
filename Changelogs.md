@@ -7,7 +7,7 @@
 > What's new?
 - improvement of aesthetics for the rofi-wallpaper menu
 <p align="left">
-    <img align="center" width="75%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Changelogs-Screenshots/2.3.12/rofi-wallpaper.png" />
+    <img align="center" width="75%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Changelogs-Screenshots/2.3.12/rofi-wallpaper2.png" />
 
 - added some waybar styles and layouts
 - rofi tweaked
@@ -25,6 +25,7 @@
 
 > fixes / done from issues & discussions
 - added an option to create and save `Monitor Profiles`
+
 
 <h3 align="left">
 	<img src="https://github.com/JaKooLit/Telegram-Animated-Emojis/blob/main/Objects/Toolbox.webp" alt="Sparkles" width="24" height="24" />
