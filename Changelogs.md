@@ -34,6 +34,12 @@
 > MR's
 - auto location detection of Weather.py . Thanks to @brockar for this [`MR #574`](https://github.com/JaKooLit/Hyprland-Dots/pull/574)
 
+> Thanks to these beautiful people for donating / sponsoring for the past months
+- Pain (Ko-Fi - Monthly)
+- skarpass (Kofi)
+- yeonatan (buy me coffee)
+- solomon (buy me coffee)
+- lurifos (Ko-Fi)
 
 <h3 align="left">
 	<img src="https://github.com/JaKooLit/Telegram-Animated-Emojis/blob/main/Objects/Toolbox.webp" alt="Sparkles" width="24" height="24" />
