@@ -44,6 +44,8 @@
 > MR's
 - added -L on find command on some scripts [`MR #553`](https://github.com/JaKooLit/Hyprland-Dots/issues/553)
 - new waybar style Chroma Tally v2. Thanks to @prateekshukla1108 for this [`MR #555`](https://github.com/JaKooLit/Hyprland-Dots/pull/555)
+- auto location detection of Weather.py . Thanks to @brockar for this [`MR #574`](https://github.com/JaKooLit/Hyprland-Dots/pull/574)
+
 
 > Keybinds changes:
 #### Changes on keybinds
