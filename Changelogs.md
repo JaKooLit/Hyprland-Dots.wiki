@@ -10,13 +10,15 @@
     <img align="center" width="75%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Changelogs-Screenshots/2.3.12/rofi-wallpaper2.png" />
 
 - added some waybar styles and layouts
-- rofi tweaked
+- rofi themes and configs tweaked
 - added rofi-vertical
 - added nwg-displays to handle monitor configuration ( you need to install nwg-displays)
 - improved copy.sh will restore automatically previous wallpaper, waybar styles and layouts
 - added an option to create and save `Monitor Profiles`.
 - can now change the kb_layout (if you have more than 1 kb_layout set of course) even on screenlocked (hyprlock)
 - featuring rofi style 9 for this release. A modified version of rofi style provided by @lonerOrz
+- Rainbow borders behaviour will now appear on inactive window
+- Default weather provider is now the python based since it is now getting user location automatically thanks to latest MR. 
 
 #### expanded functionality of `SUPER SHIFT E`
 - Choosing Hyprland Animations
@@ -27,6 +29,9 @@
 
 > fixes / done from issues & discussions
 - added an option to create and save `Monitor Profiles`
+
+> MR's
+- auto location detection of Weather.py . Thanks to @brockar for this [`MR #574`](https://github.com/JaKooLit/Hyprland-Dots/pull/574)
 
 
 <h3 align="left">
@@ -45,8 +50,6 @@
 > MR's
 - added -L on find command on some scripts [`MR #553`](https://github.com/JaKooLit/Hyprland-Dots/issues/553)
 - new waybar style Chroma Tally v2. Thanks to @prateekshukla1108 for this [`MR #555`](https://github.com/JaKooLit/Hyprland-Dots/pull/555)
-- auto location detection of Weather.py . Thanks to @brockar for this [`MR #574`](https://github.com/JaKooLit/Hyprland-Dots/pull/574)
-
 
 > Keybinds changes:
 #### Changes on keybinds
