@@ -1,5 +1,9 @@
 ## 👣 Known issues and possible fixes to be posted here
 
+### 📝 Setting of SDDM wallpaper
+- Setting of Wallpaper as default background requires 2 times at the beginning. (Starting KooL dots version 2.3.11)
+- You just need to select twice the wallpaper, until it shows that SDDM background have been changed (granted you have typed in your password)
+
 ### Waybar- Cava
 - When you have cava running in waybar, no tooltips on waybar
 

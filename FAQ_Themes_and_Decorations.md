@@ -40,3 +40,9 @@
 - Press the dark light button on waybar "󰔎" to switch between dark or light and gtk theme to take effect. Or use nwg-look utility to adjust GTK settings.
 - If you opt for GTK themes, Bibata cursor was also downloaded in your system.
 - You can also install your own dark and light themes and icons. Just ensure to rename the themes icons  with -Dark or -Light as this is the reference keyword that script is looking for if you want to utilize the dark / light transition script.
+
+#### 😵‍💫 Don't like opacity? 
+- SUPER SHIFT E Animations look for inactive_opacity change from 0.9 to 1.0. Or manually editing `~/.config/hypr/UserConfigs/UserDecorations.conf`
+- You can also disable the opacity per application via editing opacity on window rules `~/.config/hypr/UserConfigs/WindowRules.conf` or(`SUPER SHIFT E - edit Window-Rules`)
+- Or you can disable TEMPORARY the opacity of the active window with `SUPER ALT O`. Note that it is just temporary. Once your exit Hyprland with reboot or logout, window rule will take over over.
+- to change opacity on kitty terminal `~/.config/kitty/kitty.conf`

@@ -37,4 +37,6 @@
 
 - minor breaking changes. New wallpaper menu needs package `bc` to calculate for icon size. If you are facing issue, install `bc` . See [THIS ISSUE](https://github.com/JaKooLit/Hyprland-Dots/issues/562)
 
+- Move some keybinds from `~/.config/hypr/configs/keybinds.conf` into `~/.config/hypr/UserConfigs/UserKeybiinds.conf`
+
 - [Youtube Video Presenting new version](https://youtu.be/Vft48floYyM?si=hfIpJHQ6jRqYDy3v) 

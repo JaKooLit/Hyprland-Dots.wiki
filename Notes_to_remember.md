@@ -1,5 +1,4 @@
-### 💥 Backups Created starting Hyprland-Dots v2.2
-- Starting v2.2, a more robust and better backup functionality introduce. It will now backup with timestamps. Make sure to check and clean-up the backups created in ~/Pictures and ~/.config before re-running either the distro-hyprland install scripts or Hyprland-Dots auto copy function.
+## This is where I put on some important Notes to remember
 
 ### 🟩 🟩 FOr OpenSUSE TW
 - OpenSUSE has the habit of installing EXTRA Unneeded STUFF during upgrade... if you ran an upgrade and if you noticed that there is an update on waybar, Opensuse will also install SWAY, SWAYBG, all apps related to SWAY.

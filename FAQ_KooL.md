@@ -18,7 +18,7 @@
 - but, if you are still confused, you can just add last line in `~/.config/hypr/hyprland.conf` since hyprland is smart enough to load that especially if positioned last
 
 
-#### 🙋 How to uninstall this 
+#### 🙋 How to uninstall KooL Dots? 
 - As stated on each readme on Distro-hyprland install scripts
 > [!IMPORTANT]
 > install a backup tool like `snapper` or `timeshift`. and Backup your system before installing hyprland using this script. This script does NOT include an uninstall of Hyprland packages
@@ -27,8 +27,8 @@
 > Main reason why I have not included an uninstall script is simple. Some packages maybe already installed on your system by default. If I create an uninstall script with packages that I have set to install, you may end up a unrecoverable system. 
 
 #### 🎗️ KooL Hyprland configurations
-  - *Hyprland* configuration files are in `~/.config/hypr/UserConfigs` with some settings `~/.config/hypr/configs` in  Can view using SUPER SHIFT E (by default, will be opened with nano. You can edit default editor by editing `~/.config/hypr/scripts/QuickEdit.sh`
-  - In General, customize your own dots in `~/.config/hypr/UserConfigs`
+  - *Hyprland* configuration files are in `~/.config/hypr/` in.  Can view using SUPER SHIFT E (by default, will be opened with nano. You can edit default editor by editing `~/.config/hypr/scripts/QuickEdit.sh`
+  - In General, customize your own dots in `~/.config/hypr/`
   - files located in this folder can be edited using editor of your choice.
 
 #### 🖥️ Will it work on a VM, VMware, Virtualbox or any virtualization?
@@ -36,6 +36,9 @@
 - NOTE!!! VMware and Virtualbox have poor 3D acceleration support. 
 - If you want to try in a VM, recommend it to try using QEMU with Libvirt. 
 - Here are the list of libvirt clients which manages QEMU virtualization [Arch Wiki link](https://wiki.archlinux.org/title/Libvirt#Client) 
+
+#### ⌨️ Keyboard passthrough for VM
+  - kb_passthrough is disabled by default. To re-enable, edit `~/.config/hypr/UserConfigs/UserKeybinds.conf` At the bottom you will see the Keyboard passthrough
 
 #### 🔒 hypridle and hyprlock
   - All configs are in  `~/.config/hypr/`. `hypridle.conf` and `hyprlock.conf` . Edit as you see fit for your needs 
@@ -96,14 +99,6 @@
 - `SUPER SHIFT E` choose edit startup_apps
 - uncomment the last part of that file (remove #) `exec-once = $scriptsDir/PortalHyprland.sh`
 
-#### 😵‍💫 Don't like opacity? 
-- SUPER SHIFT E Animations look for inactive_opacity change from 0.9 to 1.0. Or manually editing `~/.config/hypr/UserConfigs/UserDecorations.conf`
-- You can also disable the opacity per application via editing opacity on window rules `~/.config/hypr/UserConfigs/WindowRules.conf` or(`SUPER SHIFT E - edit Window-Rules`)
-- Or you can disable TEMPORARY the opacity of the active window with `SUPER ALT O`. Note that it is just temporary. Once your exit Hyprland with reboot or logout, window rule will take over over.
-- to change opacity on kitty terminal `~/.config/kitty/kitty.conf`
-
-#### 💥 AGS Overview too wide or too small
-- fixed by PR [`#434`](https://github.com/JaKooLit/Hyprland-Dots/pull/434)
 
 #### ♨️ Don't like pokemon-colorscripts?
 - you can uninstall it. For arch - `sudo pacman -Rns pokemon-colorscripts-git` & edit `~/.zshrc`
@@ -168,10 +163,7 @@ or this might help ['Arch Wiki Backlight'](https://wiki.archlinux.org/title/Back
     - > click to select the clipboard. And paste as normal (CTRL V or right click menu)
     - > some additional actions at the clipboard manager entry (CTRL del or ALT del)
 
-#### ⌨️ Keyboard passthrough for VM
-  - kb_passthrough is disabled by default. To re-enable, edit `~/.config/hypr/UserConfigs/UserKeybinds.conf` At the bottom you will see the Keyboard passthrough
-
-#### 🎗️ other notes
+#### 🎗️ Multimedia Keys
   - *Multimedia keys* - may not work for every keyboard may need to hold down the function (`fn`) key
   - Follow the wiki - https://wiki.hyprland.org/
   - Follow the github - https://github.com/hyprwm/Hyprland

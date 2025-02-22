@@ -1,5 +1,8 @@
 ## 🎗️ Log in including Log in Managers (SDDM, GDM etc)
 
+#### SDDM Sequoia virtual keyboards.
+- see [Instruction](https://codeberg.org/minMelody/sddm-sequoia#on-screen-keyboard) from the author if you want to use virtual keyboards on your SDDM
+
 #### 🔑 installed zsh but no autostart of Hyprland after login
 - This was disabled a few days ago. (19 May 2024). This was because some users, after they used the Distro-Hyprland scripts with other DE (gnome-wayland or plasma-wayland), if they choose to login into gnome-wayland for example, Hyprland is starting. 
 - to avoid this, I disabled it. You can re-enable again by editing `~/.zprofile` . Remove all the # on the first lines

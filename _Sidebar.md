@@ -19,14 +19,12 @@
 ### Keybinds
 - **[Keybinds](./Keybinds)**
 
-### Known Issues & Notes to remember
-- **[Known Issues](./Known_Issues)**
-- **[NOTES to remember](./Notes_to_remember)**
-
-### Changelogs & Release Notes
+### Changelogs, Known Issues, Release Notes & Some Notes
 - **[Changelogs](./Changelogs)**
 - **[Notable Changelogs](./Changelogs_Notable)**
 - **[Release Notes](./Dots_release_notes)**
+- **[Known Issues](./Known_Issues)**
+- **[NOTES to remember](./Notes_to_remember)**
 
 ### Other Distros
 - **[Other Distros](./Other_Distros)**

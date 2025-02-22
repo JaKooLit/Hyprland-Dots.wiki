@@ -15,6 +15,7 @@
 - added nwg-displays to handle monitor configuration ( you need to install nwg-displays)
 - improved copy.sh will restore automatically previous wallpaper, waybar styles and layouts
 - added an option to create and save `Monitor Profiles`.
+- can now change the kb_layout (if you have more than 1 kb_layout set of course) even on screenlocked (hyprlock)
 
 #### expanded functionality of `SUPER SHIFT E`
 - Choosing Hyprland Animations
@@ -38,6 +39,7 @@
 - Introduction of KooL's Dots notification. Added beside swaync waybar module group. In this way, it will check first for update with user's choice and up to user to proceed with update or not.
 - added `TOP - Simpliest waybar layout`
 - updated wallpaper rofi-menu. Idea from @Abhra00. Note it requires package `bc`
+- Move some keybinds from `~/.config/hypr/configs/keybinds.conf` into `~/.config/hypr/UserConfigs/UserKeybiinds.conf`
 
 > MR's
 - added -L on find command on some scripts [`MR #553`](https://github.com/JaKooLit/Hyprland-Dots/issues/553)
