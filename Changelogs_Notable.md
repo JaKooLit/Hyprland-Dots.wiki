@@ -2,7 +2,7 @@
 
 ## v2.3.12 (development)
 - added nwg-displays to handle monitor configuration
-- improved copy.sh will restore automatically previous wallpaper, waybar styles and layouts
+- improved copy.sh that will restore automatically previous wallpaper set, waybar styles and waybar layouts. (This is good news for those who ran an update)
 - added an option to create and save `Monitor Profiles`.
 
 #### expanded functionality of `SUPER SHIFT E`
