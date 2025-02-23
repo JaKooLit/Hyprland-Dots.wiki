@@ -19,7 +19,7 @@
 <h3 align="left">
 	<img src="https://github.com/JaKooLit/Telegram-Animated-Emojis/blob/main/Flags/Chequered Flag.webp" alt="Sparkles" width="38" height="50" /> 
 ❗❗❗  
-It is highly recommend, that in order to update to newer dot files KooL Hyprland-Dots, RE-DOWNLOAD and RE-RUN the <distro>-Hyprland scripts above. This is because to ensure that apps or packages are properly installed. You will get the latest version of the KooL Hyprland dotfiles.
+ To update to current Hyprland Dots, it is HIGHLY recommended to re-download the above Distro-Hyprland install scripts. This is because to ensure newest packages required for the changes are installed. The script is adjusted so you will get the latest Dots
 ❗❗❗
 </h3>
 
