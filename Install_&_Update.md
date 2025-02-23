@@ -18,11 +18,10 @@
 
 <h3 align="left">
 	<img src="https://github.com/JaKooLit/Telegram-Animated-Emojis/blob/main/Flags/Chequered Flag.webp" alt="Sparkles" width="38" height="50" /> 
-- It is highly recommend, that in order to update to newer dot files (Hyprland-Dots), RE-DOWNLOAD and RE-RUN the <distro>-Hyprland scripts above. 
-- This is because to ensure that apps / packages are properly installed. You will get the latest version of the KooL Hyprland dotfiles.
+ $${\color{yellow} It is highly recommend, that in order to update to newer dot files KooL Hyprland-Dots, RE-DOWNLOAD and RE-RUN the <distro>-Hyprland scripts above. This is because to ensure that apps / packages are properly installed. You will get the latest version of the KooL Hyprland dotfiles.}$$
 </h3>
 
-# 🏴‍☠️🏴‍☠️🏴‍☠️🏴‍☠️  *** DEBIAN and UBUNTU Hyprland Dots UPDATING NOTES *** 🏴‍☠️🏴‍☠️🏴‍☠️🏴‍☠️🏴‍☠️
+## 🏴‍☠️🏴‍☠️🏴‍☠️🏴‍☠️  *** DEBIAN and UBUNTU Hyprland Dots UPDATING NOTES *** 🏴‍☠️🏴‍☠️🏴‍☠️🏴‍☠️🏴‍☠️
 > [!IMPORTANT]
 > This is very Important for Debian and Ubuntu Dots
 - Some parts of KooL's Dots are not compatible on Debian and Ubuntu especially the hyprland settings. 
