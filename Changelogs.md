@@ -18,7 +18,7 @@
 - added rofi-vertical
 - added nwg-displays to handle monitor configuration ( you need to install nwg-displays)
 - improved copy.sh: will restore automatically previous wallpaper
-- improved copy.sh: will restore unique waybar styles and configs created in their respective directories. (This is only done if user chose to overwrite waybar directory of course)
+- improved copy.sh: will restore unique waybar styles and configs created in their respective directories. (This is only done if user chose to overwrite waybar directory of course). Well atleast it will try to. It is very inconsistent on my test. Sometimes it does restore sometimes it does not.
 - added an option to create and save `Monitor Profiles`.
 - can now change the kb_layout (if you have more than 1 kb_layout set of course) even on screenlocked (hyprlock)
 - featuring rofi style 9 for this release. A modified version of rofi style provided by @lonerOrz

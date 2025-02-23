@@ -3,7 +3,7 @@
 ## v2.3.12 (development)
 - added nwg-displays to handle monitor configuration
 - improved copy.sh: will restore automatically previous wallpaper
-- improved copy.sh: will restore unique waybar styles and configs created in their respective directories. (This is only done if user chose to overwrite waybar directory of course)
+- improved copy.sh: will restore unique waybar styles and configs created in their respective directories. (This is only done if user chose to overwrite waybar directory of course). Well atleast it will try to. It is very inconsistent on my test. Sometimes it does restore sometimes it does not.
 - added an option to create and save `Monitor Profiles`.
 
 #### expanded functionality of `SUPER SHIFT E`
@@ -11,6 +11,12 @@
 - Choosing Rofi Themes
 - Choosing Monitor Profiles
 - Added the `Search Keybinds` function
+
+#### Not really breaking but something worth to mention
+- If you are just updating the Dots, you need the following:
+- `nwg-displays` - for Monitor Configurations
+- `Victor Mono Font` - for new hyplock look
+- `Fantas Sans Mono Nerd Font` - for Kitty 
 
 
 ## v2.3.11 
