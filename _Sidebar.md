@@ -6,15 +6,26 @@
 
 ### FAQ 
 - **[FAQ - KooL Hyprland Related](./FAQ_KooL)**
+
 - **[FAQ - Login & Login Managers](./FAQ_Login_Managers)**
+
 - **[FAQ - Waybar Related](./FAQ_Waybar)**
+
 - **[FAQ - Wallpaper Related](./FAQ_Wallpaper)**
+
 - **[FAQ - File-Managers Related](./FAQ_File_Manager)**
+
 - **[FAQ - Rofi Launcher Related](./FAQ_Rofi)**
+
 - **[FAQ - Theming & Decorations](./FAQ_Themes_and_Decorations)**
+
 - **[FAQ - 3rd Party Packages Related](./FAQ_Packages)**
+
 - **[FAQ - Terminal Related](./FAQ_Terminal)**
+
 - **[FAQ - Notifications](./FAQ_Notification)**
+
+- **[FAQ - Mmonitor Configuration](./FAQ_Monitors)**
 
 ### Keybinds
 - **[Keybinds](./Keybinds)**

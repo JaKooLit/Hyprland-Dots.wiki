@@ -7,7 +7,7 @@
 - nwg-look is a very good app. Use it to adjust your own preference. 
 - for qt-apps, use qt5ct and/or qt6ct
 - HiDPI users, I suggest you do the following to have a better appearance.
-- > adjust scaling according to your taste by editing ~/.config/hypr/UserConfigs/Monitors.conf
+- > adjust scaling according to your taste by editing ~/.config/hypr/monitors.conf or use nwg-displays
 - > adjust font size using nwg-look (GTK Settings)
 - > You can tweak the fonts scaling in Font tab in nwg-look
 - > Lastly, if desired, adjust waybar fonts sizes in ~/.config/waybar/styles/ . NOT the styles.css since that is only a symlink to the styles in waybar styles folder 
