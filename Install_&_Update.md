@@ -16,11 +16,11 @@
 - Just a small note regarding Ubuntu Hyprland Github Project. Branches contains and as per Ubuntu Versions. Refer to branches Readme for installations
 - Ubuntu 24.04 LTS will pull from releases and rest will pull from branches. This was due to Ubuntu 24.04 can only install a very old version of Hyprland in which some Hyprland settings are not compatible
 
-### 🔁 It is highly recommend, that in order to update to newer dot files (Hyprland-Dots), re-download and re-run the <distro>-Hyprland scripts above. 
-- This is because to ensure that apps / packages are properly installed. You will get the latest released version of the dotfiles.
+# 🔁 It is highly recommend, that in order to update to newer dot files (Hyprland-Dots), RE-DOWNLOAD and RE-RUN the <distro>-Hyprland scripts above. 
+- This is because to ensure that apps / packages are properly installed. You will get the latest version of the KooL Hyprland dotfiles.
 
 
-### 🛎 *** DEBIAN and UBUNTU Hyprland Dots UPDATING NOTES ***
+# 🛎 *** DEBIAN and UBUNTU Hyprland Dots UPDATING NOTES ***
 > [!IMPORTANT]
 > This is very Important for Debian and Ubuntu Dots
 - Some parts of KooL's Dots are not compatible on Debian and Ubuntu especially the hyprland settings. 
@@ -43,6 +43,8 @@ git clone --depth=1 https://github.com/JaKooLit/Hyprland-Dots.git -b Deb-Untu-Do
 cd ~/Deb-Ubuntu-Hyprland
 ./copy.sh
 ```
+
+- But then again as I mentioned above, it is alot less hassle for you to just RE-DOWNLOAD and RE-RUN the <distro>-Hyprland scripts above as I mentioned above
 
 
 ## 🔔 Automatic copy of dotfiles / configurations
