@@ -1,4 +1,44 @@
-Created this for easy reference rather than clicking each releases
+# Created this for easy reference rather than clicking each releases
+
+# v2.3.11
+Well folks, 2.3.11 have some significant changes and improvements and some breaking changelogs as well.
+
+You can view the breaking changelog [HERE](https://github.com/JaKooLit/Hyprland-Dots/wiki/Changelogs_Notable)
+
+> What's new?
+- new Rofi Themes. Can now use Rofi-Theme-Selector or very own cooked script with Keybind `SUPER CTRL R` to change rofi theme so easily 
+- Introduction of KooL's Dots notification. Added beside swaync waybar module group. In this way, it will check first for update with user's choice and up to user to proceed with update or not.
+- added `TOP - Simpliest waybar layout`
+- updated wallpaper rofi-menu. Idea from @Abhra00. Note it requires package `bc`
+- Move some keybinds from `~/.config/hypr/configs/keybinds.conf` into `~/.config/hypr/UserConfigs/UserKeybiinds.conf`
+
+> MR's
+- added -L on find command on some scripts [`MR #553`](https://github.com/JaKooLit/Hyprland-Dots/issues/553)
+- new waybar style Chroma Tally v2. Thanks to @prateekshukla1108 for this [`MR #555`](https://github.com/JaKooLit/Hyprland-Dots/pull/555)
+
+> Keybinds changes:
+#### Changes on keybinds
+- SUPER E - Launch file manager (Thunar) - (previous SUPER T)
+- SUPER SHIFT E - Quick Settings - (Previous SUPER E)
+- SUPER CTRL ALT B - hide / unhide waybar - (previous SUPER B)
+- SUPER SHIFT O - toggle BLUR settings - (previously SUPER SHIFT B)
+- SUPER SHIFT F - Fullscreen - (Previous SUPER F)
+- SUPER ALT SPACEBAR toggle float (all window) - (Previous SUPER ALT F)
+- SUPER SPACEBAR toggle Float (single window) - (Previous SUPER SHIFT F)
+
+#### New Keybinds
+- SUPER B - Launch default browser.
+- SUPER CTRL R - Launch rofi menu theme (modified {NOT REALLY} Rofi-Theme-Selector)
+
+> Thanks to these beautiful people for donating / sponsoring for the past months
+- Pain (Ko-Fi - Monthly)
+- skarpass (Kofi)
+- yeonatan (buy me coffee)
+- solomon (buy me coffee)
+
+
+### [Youtube Video Presenting KooL Hyprland v2.3.11](https://youtu.be/Vft48floYyM?si=hfIpJHQ6jRqYDy3v)
+
 
 # v2.3.10
 Well, I have this because it seems there is small bug in v2.3.9, in which somebody uses release.sh :)
