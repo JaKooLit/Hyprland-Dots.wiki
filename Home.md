@@ -23,7 +23,7 @@
 > Ubuntu - Hyprland Project
 - Just a small note regarding Ubuntu Hyprland Github Project. Branches contains and as per Ubuntu Versions. Refer to branches Readme for installations 
 
-### 🛎 *** DEBIAN and UBUNTU Hyprland Dots UPDATING NOTES ***
+## 🛎 *** DEBIAN and UBUNTU Hyprland Dots UPDATING NOTES ***
 > [!IMPORTANT]
 > This is very Important for Debian and Ubuntu Dots
 - Some parts of KooL's Dots are not compatible on Debian and Ubuntu especially the hyprland settings. 
@@ -33,12 +33,12 @@
 - You can simply just remove those lines or add # on those lines. Then, it should be ok.
 
 
-### 👉 Most of the notable updates are posted on my youtube Channel. Please subscribe 😎
+## 👉 Most of the notable updates are posted on my youtube Channel. Please subscribe 😎
 - [LINK](https://www.youtube.com/@Ja.Koolit)
 
 
-#### 💥 Updates and changes, are posted on the changelog section
+## 💥 Updates and changes, are posted on the changelog section
 - [`Changelogs`](https://github.com/JaKooLit/Hyprland-Dots/wiki/Changelogs)
 
 
-#### 🔥 If you have additional questions or you cant find information anywhere within this WIKI including the subpages, that concerns these dotfiles or configurations, you can submit an issue on my github. Or you can reach me in or join my Discord Server - link https://discord.gg/9JEgZsfhex  
+## 🔥 If you have additional questions or you cant find information anywhere within this WIKI including the subpages, that concerns these dotfiles or configurations, you can submit an issue on my github. Or you can reach me in or join my Discord Server - link https://discord.gg/9JEgZsfhex  
