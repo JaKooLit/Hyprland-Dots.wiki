@@ -5,6 +5,9 @@
 </h3>
 
 > What's new?
+- Hyprlock removal of the picture, move down the date and added some other fonts as well
+<p align="left">
+    <img align="center" width="75%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Changelogs-Screenshots/2.3.12/screenlock.png" />
 - improvement of aesthetics for the rofi-wallpaper menu
 <p align="left">
     <img align="center" width="75%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Changelogs-Screenshots/2.3.12/rofi-wallpaper2.png" />
