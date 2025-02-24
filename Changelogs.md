@@ -13,6 +13,10 @@
 <p align="left">
     <img align="center" width="75%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Changelogs-Screenshots/2.3.12/rofi-wallpaper2.png" />
 
+- new wlogout styte. This should cover all resolutions. Beside, my old wlogout is old
+<p align="left">
+    <img align="center" width="75%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Changelogs-Screenshots/2.3.12/wlogout.png" />
+
 - added some waybar styles and layouts
 - rofi themes and configs tweaked
 - added rofi-vertical
@@ -24,7 +28,7 @@
 - can now change the kb_layout (if you have more than 1 kb_layout set of course) even on screenlocked (hyprlock)
 - featuring rofi style 9 for this release. A modified version of rofi style provided by @lonerOrz
 - Rainbow borders behaviour will now appear on inactive window
-- Default weather provider is now the python based since it is now getting user location automatically thanks to latest MR. 
+- Default weather provider is now the python based since it is now getting user location automatically thanks to latest MR.
 
 #### expanded functionality of `SUPER SHIFT E`
 - Choosing Hyprland Animations
