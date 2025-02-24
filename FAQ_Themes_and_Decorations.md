@@ -7,6 +7,7 @@
 - nwg-look is a very good app. Use it to adjust your own preference. 
 - for qt-apps, use qt5ct and/or qt6ct
 - HiDPI users, I suggest you do the following to have a better appearance.
+- > adjust font size for kitty in ~/.config/kitty/kitty.conf
 - > adjust scaling according to your taste by editing ~/.config/hypr/monitors.conf or use nwg-displays
 - > adjust font size using nwg-look (GTK Settings)
 - > You can tweak the fonts scaling in Font tab in nwg-look
