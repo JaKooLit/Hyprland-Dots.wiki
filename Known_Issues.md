@@ -1,8 +1,9 @@
 ## 👣 Known issues and possible fixes to be posted here
 
-### 📝 Setting of SDDM wallpaper
-- Setting of Wallpaper as default background requires 2 times at the beginning. (Starting KooL dots version 2.3.11)
-- You just need to select twice the wallpaper, until it shows that SDDM background have been changed (granted you have typed in your password)
+### 📝 Setting of SDDM wallpaper~~~
+~~- Setting of Wallpaper as default background requires 2 times at the beginning. (Starting KooL dots version 2.3.11)~~
+~~- You just need to select twice the wallpaper, until it shows that SDDM background have been changed (granted you have typed in your password)~~
+- fixed by this [COMMIT](https://github.com/JaKooLit/Hyprland-Dots/commit/4f20f0630fb41bcf53a6801d01c94e39593cce08). Thanks to skarpass at Discord for the idea.
 
 ### Waybar- Cava
 - When you have cava running in waybar, no tooltips on waybar
