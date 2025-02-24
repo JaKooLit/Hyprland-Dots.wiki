@@ -1,8 +1,10 @@
 ### [Home](Home)
 
 ### Installation
-- **[Installation Copy & Update](./Install_&_Update)**
 - **[Packages Required](./Packages_Required)**
+
+- **[Installation Copy & Update](./Install_&_Update)**
+
 
 ### FAQ 
 - **[FAQ - KooL Hyprland Related](./FAQ_KooL)**
