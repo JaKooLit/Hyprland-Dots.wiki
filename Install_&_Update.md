@@ -94,6 +94,10 @@ chmod +x upgrade.sh
 ./upgrade.sh
 ```
 
+> [!NOTE]
+> In order for the script to correctly restore your waybar, before running copy.sh, you need to select first your waybar styles and configs. In that way, the symlinks will be updated.
+
+
 #### 🗒️ Manual copy (not recommended for newbies) as I may have missed something
 - Make sure you have the necessary packages as stated [HERE](https://github.com/JaKooLit/Hyprland-Dots/wiki/Packages_Required)
 - Backup your existing folders in ~/.config (advisable)
@@ -148,3 +152,4 @@ chmod +× copy.sh
 ```
 
 - The development branch is use for PR, new features, etc, to test before pushing to main branch
+
