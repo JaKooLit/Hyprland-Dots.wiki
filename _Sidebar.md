@@ -34,9 +34,13 @@
 
 ### Changelogs, Known Issues, Release Notes & Some Notes
 - **[Changelogs](./Changelogs)**
+
 - **[Notable Changelogs](./Changelogs_Notable)**
+
 - **[Release Notes](./Dots_release_notes)**
+
 - **[Known Issues](./Known_Issues)**
+
 - **[NOTES to remember](./Notes_to_remember)**
 
 ### Other Distros
@@ -44,6 +48,7 @@
 
 ### Gallery & Youtube Videos
 - **[Gallery](./Gallery)**
+
 - **[Youtube Videos](./Youtube_Videos)**
 
 ### HOW TO's (Costumization on KooL's Dots)

@@ -7,7 +7,7 @@
 > What's new?
 - Hyprlock removal of the picture, move down the date and added some other fonts as well
 <p align="left">
-    <img align="center" width="75%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Changelogs-Screenshots/2.3.12/screenlock.png" />
+    <img align="center" width="75%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Changelogs-Screenshots/2.3.12/screenlock1.png" />
 
 - improvement of aesthetics for the rofi-wallpaper menu
 <p align="left">
@@ -15,7 +15,7 @@
 
 - new wlogout styte. This should cover all resolutions. Beside, my old wlogout is old
 <p align="left">
-    <img align="center" width="75%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Changelogs-Screenshots/2.3.12/wlogout.png" />
+    <img align="center" width="75%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Changelogs-Screenshots/2.3.12/wlogout1.png" />
 
 - added some waybar styles and layouts
 - rofi themes and configs tweaked
