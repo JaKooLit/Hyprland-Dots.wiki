@@ -24,7 +24,7 @@
 
 - added nwg-displays to handle monitor configuration ( you need to install nwg-displays)
 - added an option to create and save `Monitor Profiles`.
-- added Modules_Extras in waybar. Basically this is where users add their own waybar modules. copy.sh will restore this file so it is paramount that it should not be renamed
+- added UserModules in waybar. Basically this is where users add their own waybar modules. copy.sh will restore this file so it is paramount that it should not be renamed
 
 - can now change the kb_layout (if you have more than 1 kb_layout set of course) even on screenlocked (hyprlock)
 - Default weather provider is now the python based since it is now getting user location automatically thanks to latest MR.
