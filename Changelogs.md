@@ -20,15 +20,18 @@
 - added some waybar styles and layouts
 - rofi themes and configs tweaked
 - added rofi-vertical
-- added nwg-displays to handle monitor configuration ( you need to install nwg-displays)
-- improved copy.sh: will restore automatically previous wallpaper
-- improved copy.sh: will restore unique waybar styles and configs created in their respective directories. (This is only done if user chose to overwrite waybar directory of course). 
-- improved copy.sh: will restore unique rofi themes in ~/.config/rofi/themes. So you can load again your own rofi themes
-- added an option to create and save `Monitor Profiles`.
-- can now change the kb_layout (if you have more than 1 kb_layout set of course) even on screenlocked (hyprlock)
 - featuring rofi style 9 for this release. A modified version of rofi style provided by @lonerOrz
-- Rainbow borders behaviour will now appear on inactive window
+
+- added nwg-displays to handle monitor configuration ( you need to install nwg-displays)
+- added an option to create and save `Monitor Profiles`.
+- added Modules_Extras in waybar. Basically this is where users add their own waybar modules. copy.sh will restore this file so it is paramount that it should not be renamed
+
+- can now change the kb_layout (if you have more than 1 kb_layout set of course) even on screenlocked (hyprlock)
 - Default weather provider is now the python based since it is now getting user location automatically thanks to latest MR.
+
+- improved copy.sh: will restore automatically previous wallpaper
+- improved copy.sh: will restore unique waybar styles and configs created in their respective directories. (This is only done if user chose to overwrite waybar directory of course). NOTE: User need to choose waybar styles and layouts before running copy.sh. This is to refresh the symlinks
+- improved copy.sh: will restore unique rofi themes in ~/.config/rofi/themes. So you can load again your own rofi themes
 
 #### expanded functionality of `SUPER SHIFT E`
 - Choosing Hyprland Animations
