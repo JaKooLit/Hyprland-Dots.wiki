@@ -23,6 +23,12 @@
 ❗❗❗
 </h3>
 
+> [!TIP]
+If you do not want to re-download Distro-Hyprland scripts above and use your old download Distro-Hyprland install scripts, you just need to update your old scripts with
+```bash
+git stash && git pull
+```
+
 ## 🏴‍☠️🏴‍☠️🏴‍☠️🏴‍☠️  *** DEBIAN and UBUNTU Hyprland Dots UPDATING NOTES *** 🏴‍☠️🏴‍☠️🏴‍☠️🏴‍☠️🏴‍☠️
 > [!IMPORTANT]
 > This is very Important for Debian and Ubuntu Dots
