@@ -20,6 +20,13 @@
 - `Fantas Sans Mono Nerd Font` - for Kitty 
 
 
+last minute push after publish [YT video](https://youtu.be/oBJb1qMNKY0?si=seepWXfIj0kVIMdv)
+- added rofi shared-fonts.rasi and will be restored when running copy.sh. Basically this is where you can change fonts and sizes
+- This mean that all rofi themes are altered. But should not affect much by setting a global font
+- added rofi style 14
+- added yad timeout of 10secs for setting the sddm background
+
+
 ## v2.3.11 
 #### Keybinds changes:
 - SUPER E - Launch file manager (Thunar) - (previous SUPER T)
