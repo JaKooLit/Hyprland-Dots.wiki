@@ -26,14 +26,6 @@
 - added UserModules in waybar. Basically this is where users add their own waybar modules. copy.sh will restore this file so it is paramount that it should not be renamed
 - can now change the kb_layout (if you have more than 1 kb_layout set of course) even on screenlocked (hyprlock)
 - Default weather provider is now the python based since it is now getting user location automatically thanks to latest MR.
-
-
-last minute push after publish [YT video](https://youtu.be/oBJb1qMNKY0?si=seepWXfIj0kVIMdv)
-- added rofi shared-fonts.rasi and will be restored when running copy.sh. Basically this is where you can change fonts and sizes
-- This mean that all rofi themes are altered. But should not affect much by setting a global font
-- added rofi style 14
-- added yad timeout of 10secs for setting the sddm background
-
 - improved copy.sh: will restore automatically previous wallpaper
 - improved copy.sh: will restore unique waybar styles and configs created in their respective directories. (This is only done if user chose to overwrite waybar directory of course). NOTE: User need to choose waybar styles and layouts before running copy.sh. This is to refresh the symlinks
 - improved copy.sh: will restore unique rofi themes in ~/.config/rofi/themes. So you can load again your own rofi themes
@@ -43,6 +35,12 @@ last minute push after publish [YT video](https://youtu.be/oBJb1qMNKY0?si=seepWX
 - Choosing Rofi Themes
 - Choosing Monitor Profiles
 - Added the `Search Keybinds` function
+
+last minute push after publish [YT video](https://youtu.be/oBJb1qMNKY0?si=seepWXfIj0kVIMdv)
+- added rofi shared-fonts.rasi and will be restored when running copy.sh. Basically this is where you can change fonts and sizes
+- This mean that all rofi themes are altered. But should not affect much by setting a global font
+- added rofi style 14
+- added yad timeout of 10secs for setting the sddm background
 
 
 > fixes / done from issues & discussions
