@@ -13,9 +13,14 @@
 <p align="left">
     <img align="center" width="75%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Changelogs-Screenshots/2.3.12/rofi-wallpaper2.png" />
 
-- new wlogout styte. This should cover all resolutions. Beside, my old wlogout is old
+- 28-Feb-205 returned old wlogout styte. >1080p
 <p align="left">
-    <img align="center" width="75%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Changelogs-Screenshots/2.3.12/wlogout1.png" />
+    <img align="center" width="75%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Changelogs-Screenshots/2.3.12/>1080p.png" />
+
+- 28-Feb-205 returned old wlogout styte. <1080p
+<p align="left">
+    <img align="center" width="75%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Changelogs-Screenshots/2.3.12/<1080p.png" />
+
 
 - added some waybar styles and layouts
 - rofi themes and configs tweaked
