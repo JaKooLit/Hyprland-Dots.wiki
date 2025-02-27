@@ -49,6 +49,7 @@ last minute push after publish [YT video](https://youtu.be/oBJb1qMNKY0?si=seepWX
 
 > MR's
 - auto location detection of Weather.py . Thanks to @brockar for this [`MR #574`](https://github.com/JaKooLit/Hyprland-Dots/pull/574)
+- added a limit of 30fps for waybar-cava.sh as it helps reducing cpu usage. Thanks to @dwilliams62 for [`MR #587`](https://github.com/JaKooLit/Hyprland-Dots/pull/587) and idea from @Packss [Enhancement Request](https://github.com/JaKooLit/Hyprland-Dots/issues/586)
 
 > Thanks to these beautiful people for donating / sponsoring for the past months
 - Pain (Ko-Fi - Monthly)
