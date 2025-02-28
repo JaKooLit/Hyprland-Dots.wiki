@@ -51,6 +51,8 @@ last minute push after publish [YT video](https://youtu.be/oBJb1qMNKY0?si=seepWX
 > fixes / done from issues & discussions
 - added an option to create and save `Monitor Profiles`
 - Fixed SDDM setting of background from v2.3.11. Thanks to skarpass from Discord for the idea. Kindly note SDDM wallpaper background is ONLY supported for Sequoia_2 theme which I set to install, if you opted to install SDDM theme
+- Fixed pixelated wallpaper on wallpaper menu for lower resolutions. [ISSUE #589](https://github.com/JaKooLit/Hyprland-Dots/issues/589)
+
 
 > MR's
 - auto location detection of Weather.py . Thanks to @brockar for this [`MR #574`](https://github.com/JaKooLit/Hyprland-Dots/pull/574)
