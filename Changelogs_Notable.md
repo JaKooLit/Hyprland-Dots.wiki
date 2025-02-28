@@ -1,5 +1,11 @@
 ## This is where I will put the notable updates 👏🏼 and some "Breaking Changes" 😡 
 
+## v2.3.13-dev (development)
+- HEADS up some minor keybinds and script change (not really)
+- The KooL Hyprland Settings Menu (SUPER SHIFT E) is moved into scripts directory. This is because I will expand this at later stage.
+- Keybinds remain unchanged by it is now added in `default keybinds.conf`, taken out from `UserKeybinds.conf`
+- Introduction of `01-UserDefaults.conf` file on UserConfigs, for users to state their default terminal, file manager including search engine. The file `~/.config/hypr/UserConfigs/01-UserDefaults.conf` have some added comments so even a 5 yrs old kid can understand. 
+
 ## v2.3.12
 - added nwg-displays to handle monitor configuration
 - improved copy.sh: will restore automatically previous wallpaper

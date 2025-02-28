@@ -1,5 +1,19 @@
 <h3 align="left">
 	<img src="https://github.com/JaKooLit/Telegram-Animated-Emojis/blob/main/Objects/Toolbox.webp" alt="Sparkles" width="24" height="24" />
+	v2.3.13-dev
+	<img src="https://github.com/JaKooLit/Telegram-Animated-Emojis/blob/main/Objects/Toolbox.webp" alt="Sparkles" width="24" height="24" />
+</h3>
+
+- HEADS up some minor keybinds and script change (not really)
+- The KooL Hyprland Settings Menu (SUPER SHIFT E) is moved into scripts directory. This is because I will expand this at later stage.
+- Keybinds remain unchanged by it is now added in `default keybinds.conf`, taken out from `UserKeybinds.conf`
+- Introduction of `01-UserDefaults.conf` file on UserConfigs, for users to state their default terminal, file manager including search engine. The file `~/.config/hypr/UserConfigs/01-UserDefaults.conf` have some added comments so even a 5 yrs old kid can understand.
+- copy.sh is modified to offer restore of `01-UserDefaults.conf` 
+
+
+
+<h3 align="left">
+	<img src="https://github.com/JaKooLit/Telegram-Animated-Emojis/blob/main/Objects/Toolbox.webp" alt="Sparkles" width="24" height="24" />
 	v2.3.12
 	<img src="https://github.com/JaKooLit/Telegram-Animated-Emojis/blob/main/Objects/Toolbox.webp" alt="Sparkles" width="24" height="24" />
 </h3>
@@ -52,6 +66,7 @@ last minute push after publish [YT video](https://youtu.be/oBJb1qMNKY0?si=seepWX
 - added an option to create and save `Monitor Profiles`
 - Fixed SDDM setting of background from v2.3.11. Thanks to skarpass from Discord for the idea. Kindly note SDDM wallpaper background is ONLY supported for Sequoia_2 theme which I set to install, if you opted to install SDDM theme
 - Fixed pixelated wallpaper on wallpaper menu for lower resolutions. [ISSUE #589](https://github.com/JaKooLit/Hyprland-Dots/issues/589)
+- added initial prompts to release.sh and upgrade.sh scripts [DISCUSSION #573](https://github.com/JaKooLit/Hyprland-Dots/discussions/573)
 
 
 > MR's
