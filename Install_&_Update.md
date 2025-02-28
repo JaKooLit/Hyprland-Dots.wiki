@@ -29,6 +29,10 @@ If you do not want to re-download Distro-Hyprland scripts above and use your old
 git stash && git pull
 ```
 
+### Updating your KooL Dots using the Distro-Hyprland scripts above
+- after you ran install.sh from the Distro-Hyprland scripts, you dont have to necessary select Y to all again (apart from KooL Hyprland Dots of course 😒). For things like Thunar, bluetooth, zsh, sddm etc, Since the updated packages are added and will be installed automatically.
+- If you select N to KooL Hyprland Dots part, your Dots will not be updated.
+
 ## 🏴‍☠️🏴‍☠️🏴‍☠️🏴‍☠️  *** DEBIAN and UBUNTU Hyprland Dots UPDATING NOTES *** 🏴‍☠️🏴‍☠️🏴‍☠️🏴‍☠️🏴‍☠️
 > [!IMPORTANT]
 > This is very Important for Debian and Ubuntu Dots
