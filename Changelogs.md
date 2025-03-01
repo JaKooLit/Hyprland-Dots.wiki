@@ -9,7 +9,9 @@
 - Keybinds remain unchanged by it is now added in `default keybinds.conf`, taken out from `UserKeybinds.conf`
 - Introduction of `01-UserDefaults.conf` file on UserConfigs, for users to state their default terminal, file manager including search engine. The file `~/.config/hypr/UserConfigs/01-UserDefaults.conf` have some added comments so even a 5 yrs old kid can understand.
 - copy.sh is modified to offer restore of `01-UserDefaults.conf` 
-
+- Added Prismatic Glow Waybar Style
+- Added Top and Bot, Summit split v2 waybar layout
+- Adjusted Select Wallpaper and effects yad notification for SDDM setter to avoid multiple yad notifications
 
 
 <h3 align="left">
