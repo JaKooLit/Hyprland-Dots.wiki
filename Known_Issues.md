@@ -7,6 +7,7 @@
 
 ### Waybar- Cava
 - When you have cava running in waybar, no tooltips on waybar
+- cava only plays on 1 monitor
 
 ### 🌈 Cava error
 <img align="center" width="50%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Errors/cava.png" /> 
