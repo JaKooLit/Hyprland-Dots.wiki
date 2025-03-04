@@ -89,7 +89,7 @@ Waybar related
 
 | Keys | Action |
 | :--- | :--- |
-| <kbd>Super</kbd> + <kbd>B</kbd> | Toggle waybar (hide or unhide Not Kill) |
+| <kbd>Super</kbd> + <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>B</kbd> | Toggle waybar (hide or unhide Not Kill) |
 | <kbd>Super</kbd> + <kbd>CTRL</kbd> + <kbd>B</kbd> | Toggle Waybar Style Menu (rofi) |
 | <kbd>Super</kbd> + <kbd>ALT</kbd> + <kbd>B</kbd> | Toggle Waybar Config Menu (rofi) ||
 </div>
