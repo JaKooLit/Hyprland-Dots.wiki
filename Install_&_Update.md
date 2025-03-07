@@ -57,7 +57,7 @@ cd ~/Deb-Ubuntu-Hyprland
 ./copy.sh
 ```
 
-- But then again as I mentioned above, it is alot less hassle for you to just RE-DOWNLOAD and RE-RUN the <distro>-Hyprland scripts above as I mentioned above
+- But then again as I mentioned above, it is a lot less hassle for you to just RE-DOWNLOAD and RE-RUN the <distro>-Hyprland scripts above as I mentioned above
 
 
 ## 🔔 Automatic copy of dotfiles / configurations
@@ -66,10 +66,25 @@ cd ~/Deb-Ubuntu-Hyprland
 > Below are for copying, and upgrading of KooL's dotfiles / configurations
 
 > [!IMPORTANT]
-> if you already have Hyprland-Dots directory, you can just cd into it and ran git stash && git pull
+> if you already have Hyprland-Dots directory, you can just cd into it and ran `git stash && git pull`
+
+## Recommended upgrade method for Hyprland-Dots
+
+- Go to the `Hyprland-Dots` directory.  Which could be in your home directory or below the Hyprland installation dir.
+- Run `git stash && git pull`  This will download the current Hyprland Dotfiles 
+- Make sure the `copy.sh` script is executable.  `chmod +x ./copy.sh` 
+- Run `./copy.sh`  Follow the instructions to update to the latest version of the dotfiles. 
 
 
-- clone this repo by using git. Change directory, make executable and run the script
+## Cloning the dotfiles and using `copy.sh` to install the Hyprland config.
+
+- This can be used on distros that already have Hyprland installed but may not have a Hyprland Package Installer. I.e. Gentoo
+
+1.  Clone the Hyprland dotfiles repo by using git. 
+2.  Change directory `cd ~/Hyprland-Dots` 
+3.  Make `copy.sh` executable 
+4.  Run the `copy.sh` script
+
 - Please see the Important note above. Or better remove that directory first by typing in your terminal `rm rf Hyprland-Dots`
 
 ```bash
