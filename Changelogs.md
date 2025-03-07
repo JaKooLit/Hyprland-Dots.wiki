@@ -12,6 +12,7 @@
 - Added Prismatic Glow Waybar Style
 - Added Top and Bot, Summit split v2 waybar layout
 - Adjusted Select Wallpaper and effects yad notification for SDDM setter to avoid multiple yad notifications
+- reduced yad timeout for applying SDDM background to 5 secs from 10 secs
 
 
 <h3 align="left">
