@@ -1,6 +1,6 @@
 <h3 align="left">
 	<img src="https://github.com/JaKooLit/Telegram-Animated-Emojis/blob/main/Objects/Toolbox.webp" alt="Sparkles" width="24" height="24" />
-	v2.3.13-dev
+	v2.3.13
 	<img src="https://github.com/JaKooLit/Telegram-Animated-Emojis/blob/main/Objects/Toolbox.webp" alt="Sparkles" width="24" height="24" />
 </h3>
 
@@ -13,6 +13,14 @@
 - Added Top and Bot, Summit split v2 waybar layout
 - Adjusted Select Wallpaper and effects yad notification for SDDM setter to avoid multiple yad notifications
 - reduced yad timeout for applying SDDM background to 5 secs from 10 secs
+
+> Thanks to these beautiful people for donating / sponsoring for the past months
+- Pain (Ko-Fi - Monthly)
+- skarpass (Kofi)
+- yeonatan (buy me coffee)
+- solomon (buy me coffee)
+- lurifos (Ko-Fi)
+- dwilliams (Ddubs) (Ko-Fi)
 
 
 <h3 align="left">
