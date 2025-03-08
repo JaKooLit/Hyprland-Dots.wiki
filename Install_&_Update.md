@@ -7,6 +7,8 @@
 
 - [OpenSUSE Tumbleweed](https://github.com/JaKooLit/OpenSuse-Hyprland)
 
+- [NixOS](https://github.com/JaKooLit/NixOS-Hyprland) * see note below for updating.
+
 - [Debian Trixie and SID Linux](https://github.com/JaKooLit/Debian-Hyprland) - pulled from different branch
 
 - [Ubuntu Linux](https://github.com/JaKooLit/Ubuntu-Hyprland) - pulled from different branch / release. See note below
@@ -122,6 +124,9 @@ chmod +x upgrade.sh
 > [!NOTE]
 > In order for the script to correctly restore your waybar, before running copy.sh, you need to select first your waybar styles and configs. In that way, the symlinks will be updated.
 
+
+### For NixOS ONLY
+- To update your dots, you simply just add necessary packages in your `packages-fonts.nix` and then ran the `copy.sh` as per above. 
 
 #### 🗒️ Manual copy (not recommended for newbies) as I may have missed something
 - Make sure you have the necessary packages as stated [HERE](https://github.com/JaKooLit/Hyprland-Dots/wiki/Packages_Required)
