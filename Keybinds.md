@@ -18,7 +18,7 @@ Some Default Keybinds (note this is not extensive list)
 | :--- | :--- |
 | <kbd>Super</kbd> + <kbd>H</kbd> | Launch Hint / Help File |
 | <kbd>Super</kbd> + <kbd>D</kbd> | Launch application launcher (rofi) |
-| <kbd>Super</kbd> + <kbd>SHIFT</kbd> + <kbd>E</kbd> | Quick Edit / View Hyprland Settings / Keybinds |
+| <kbd>Super</kbd> + <kbd>SHIFT</kbd> + <kbd>E</kbd> | KooL Hyprland Settings / View Hyprland Settings / Keybinds |
 | <kbd>Super</kbd> + <kbd>Enter</kbd> | Launch terminal emulator (kitty) |
 | <kbd>Super</kbd> + <kbd>Q</kbd> | Close active / focused window |
 | <kbd>Super</kbd> + <kbd>Shift</kbd> + <kbd>Q</kbd> | Close window |

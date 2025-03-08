@@ -27,7 +27,7 @@
 > Main reason why I have not included an uninstall script is simple. Some packages maybe already installed on your system by default. If I create an uninstall script with packages that I have set to install, you may end up a unrecoverable system. 
 
 #### 🎗️ KooL Hyprland configurations
-  - *Hyprland* configuration files are in `~/.config/hypr/` in.  Can view using SUPER SHIFT E (by default, will be opened with nano. You can edit default editor by editing `~/.config/hypr/scripts/QuickEdit.sh`
+  - *Hyprland* configuration files are in `~/.config/hypr/` in.  Can view using SUPER SHIFT E (by default, will be opened with nano. You can edit default editor by editing `~/.config/hypr/UserConfigs/01-UserDefaults.conf`
   - In General, customize your own dots in `~/.config/hypr/`
   - files located in this folder can be edited using editor of your choice.
 
@@ -105,11 +105,10 @@
 - other distro. Navigate to your downloaded <distro>-Hyprland folder. look for pokemon-colorscripts. cd into it. chmod +x uninstall.sh , then ./uninstall.sh
 - or if you just want to disable it, edit your ~/.zshrc . Comment out (#) the pokemon part.
 
-#### ♨️ Don't like nano or kitty for Quick Editor or `SUPER SHIFT E`? (quick editor)
+#### ♨️ Don't like nano or kitty for Quick Editor or `SUPER SHIFT E`? (Kool Hyprland Settings)
 - Set your default EDITOR
-- edit `~/.config/hypr/UserConfigs/ENVariables.conf` add `env = EDITOR, vim` (will be introduced in KooL's Dots v2.3.4 but disabled by default) 
+- edit `~/.config/hypr/UserConfigs/01-UserDefaults.conf` edit the line `env = EDITOR, vim` replace the vim with what you text editor you wanted
 - above sample is making `vim` as default editor
-- Alternatively, edit `~/.config/hypr/UserScripts/QuickEdit.sh`
 
 #### 💻 Laptops, when lids closed, after a settings or automatic wallpaper change, the laptop display wake's up or is re-enabled.
 - Currently in v2.1.18 it's optional. 
