@@ -23,6 +23,18 @@
 > Ubuntu - Hyprland Project
 - Just a small note regarding Ubuntu Hyprland Github Project. Branches contains and as per Ubuntu Versions. Refer to branches Readme for installations 
 
+
+## Auto Distro-Hyprland install scripts cloning and starting
+- NOTE: you need package `curl` for this to work
+
+```bash
+sh <(curl -L https://raw.githubusercontent.com/JaKooLit/Hyprland-Dots/main/Distro-Hyprland.sh)
+```
+
+- you can now use above command to automatically clone the Distro-Hyprland install scripts below
+- it will clone the install scripts and start the `install.sh` 😎
+
+
 ## 🛎 *** DEBIAN and UBUNTU Hyprland Dots UPDATING NOTES ***
 > [!IMPORTANT]
 > This is very Important for Debian and Ubuntu Dots
