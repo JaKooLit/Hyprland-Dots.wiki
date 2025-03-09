@@ -1,4 +1,4 @@
-## Auto Distro-Hyprland install scripts cloning and starting
+## 🚩 🏁 Auto Distro-Hyprland install scripts cloning and starting 🇵🇭
 - NOTE: you need package `curl` for this to work
 
 ```bash

@@ -24,7 +24,7 @@
 - Just a small note regarding Ubuntu Hyprland Github Project. Branches contains and as per Ubuntu Versions. Refer to branches Readme for installations 
 
 
-## Auto Distro-Hyprland install scripts cloning and starting
+## 🚩 🏁 Auto Distro-Hyprland install scripts cloning and starting 🇵🇭
 - NOTE: you need package `curl` for this to work
 
 ```bash
