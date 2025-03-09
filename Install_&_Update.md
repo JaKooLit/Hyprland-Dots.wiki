@@ -1,3 +1,14 @@
+## Auto Distro-Hyprland install scripts cloning and starting
+- NOTE: you need package `curl` for this to work
+
+```bash
+sh <(curl -L https://raw.githubusercontent.com/JaKooLit/Hyprland-Dots/main/Distro-Hyprland.sh)
+```
+
+- you can now use above command to automatically clone the Distro-Hyprland install scripts below
+- it will clone the install scripts and start the `install.sh` 😎
+
+
 > [!TIP]
 > 🌐 KooL's Hyprland-Dots are being pulled by these Hyprland-Install Scripts below
 
