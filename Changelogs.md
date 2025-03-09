@@ -14,6 +14,7 @@
 - Adjusted Select Wallpaper and effects yad notification for SDDM setter to avoid multiple yad notifications
 - reduced yad timeout for applying SDDM background to 5 secs from 10 secs
 - updated startup_apps.conf. remove & on most of the startup
+- corrected some items in hyprlock.conf
 
 > Thanks to these beautiful people for donating / sponsoring for the past months
 - Pain (Ko-Fi - Monthly)
