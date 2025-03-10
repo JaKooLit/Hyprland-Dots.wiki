@@ -1,5 +1,15 @@
 <h3 align="left">
 	<img src="https://github.com/JaKooLit/Telegram-Animated-Emojis/blob/main/Objects/Toolbox.webp" alt="Sparkles" width="24" height="24" />
+	v2.3.14-dev
+	<img src="https://github.com/JaKooLit/Telegram-Animated-Emojis/blob/main/Objects/Toolbox.webp" alt="Sparkles" width="24" height="24" />
+</h3>
+
+- dropped pyprland in favor of Hyprland built in tool.
+- Desktop zoom or magnifier will now be `SUPER ALT mouse middle scroll up or down` so yeah keybind change :)
+- drop down terminal will still be `SUPER SHIFT Return` but to exit is drop down terminal is `SUPER Q`
+
+<h3 align="left">
+	<img src="https://github.com/JaKooLit/Telegram-Animated-Emojis/blob/main/Objects/Toolbox.webp" alt="Sparkles" width="24" height="24" />
 	v2.3.13
 	<img src="https://github.com/JaKooLit/Telegram-Animated-Emojis/blob/main/Objects/Toolbox.webp" alt="Sparkles" width="24" height="24" />
 </h3>

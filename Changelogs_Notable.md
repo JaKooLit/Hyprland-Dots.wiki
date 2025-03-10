@@ -1,6 +1,11 @@
 ## This is where I will put the notable updates 👏🏼 and some "Breaking Changes" 😡 
 
-## v2.3.13-dev (development)
+## v2.3.14-dev (development branch)
+- dropped pyprland in favor of Hyprland built in tool.
+- Desktop zoom or magnifier will now be `SUPER ALT mouse middle scroll up or down` so yeah keybind change :)
+- drop down terminal will still be `SUPER SHIFT Return` but to exit is drop down terminal is `SUPER Q`
+
+## v2.3.13
 - HEADS up some minor keybinds and script change (not really)
 - The KooL Hyprland Settings Menu (SUPER SHIFT E) is moved into scripts directory. This is because I will expand this at later stage.
 - Keybinds remain unchanged by it is now added in `default keybinds.conf`, taken out from `UserKeybinds.conf`
