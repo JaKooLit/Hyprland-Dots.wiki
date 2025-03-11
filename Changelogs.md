@@ -32,7 +32,7 @@
 - updated startup_apps.conf. remove & on most of the startup
 - corrected some items in hyprlock.conf
 - added gamemode on KooDotSettings-Menu
-- added Rofi - solarized theme
+- added Rofi Style 15 - solarized theme
 - Added a universal Distro-Hyprland install script on Dots, which will clone and download appropriate Distros. See README for details
 
 
