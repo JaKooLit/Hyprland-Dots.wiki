@@ -5,9 +5,14 @@
 </h3>
 
 - dropped pyprland in favor of Hyprland built in tool.
+- dopping pyprland means I will not include anymore in the list of packages of packages to install and I will not include in the backup process.
+- Previous pyprland `SUPER Z` zoom will be removed as well.
 - Desktop zoom or magnifier will now be `SUPER ALT mouse middle scroll up or down` so yeah keybind change :)
 - drop down terminal will still be `SUPER SHIFT Return` but to exit the drop down terminal is `SUPER Q` or by typing `exit`
-- added waybar style [Extra] Neon Cicuit
+- added `waybar style [Extra] Neon Cicuit`
+
+- Along with this release will be uninstall script on `Distro-Hyprland install scripts`. Mind you that this could make your system unstable.
+- You are given choices which packages to uninstall and configs to remove.
 
 <h3 align="left">
 	<img src="https://github.com/JaKooLit/Telegram-Animated-Emojis/blob/main/Objects/Toolbox.webp" alt="Sparkles" width="24" height="24" />
