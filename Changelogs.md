@@ -15,6 +15,7 @@
 - expanded KooL Settings Rofi menu - added Gamemode
 - expanded KooL Settings Rofi menu - added User-Defaults
 - edited Dark-Light.sh to not close kitty during theme switch
+- added tooltip on mpris, updated waybar 0-ja-0 layout
 
 - Along with this release will be uninstall script on `Distro-Hyprland install scripts`. Mind you that this could make your system unstable.
 - You are given choices which packages to uninstall and configs to remove.
