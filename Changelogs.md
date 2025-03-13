@@ -4,6 +4,7 @@
 	<img src="https://github.com/JaKooLit/Telegram-Animated-Emojis/blob/main/Objects/Toolbox.webp" alt="Sparkles" width="24" height="24" />
 </h3>
 
+- default rofi style is Style-4 . You can change to a new rofi theme with `SUPER CTL R` or `SUPER CTRL SHIFT R` 
 - dropped pyprland in favor of Hyprland built in tool.
 - dopping pyprland means I will not include anymore in the list of packages to install and I will not include in the backup process.
 - Previous pyprland `SUPER Z` zoom will be removed as well.
