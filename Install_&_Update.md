@@ -124,7 +124,7 @@ chmod +x release.sh
 
 - to have a guided upgrade (experimental) 
 > [!NOTE]
-> The upgrade function script has exclusion folders
+> The upgrade function script has exclusion directories
 - For example, ~/.config/hypr/UserConfigs and UserScripts are excluded. Use the upgrade.sh with caution
 
 ```bash
@@ -141,9 +141,9 @@ chmod +x upgrade.sh
 
 #### 🗒️ Manual copy (not recommended for newbies) as I may have missed something
 - Make sure you have the necessary packages as stated [HERE](https://github.com/JaKooLit/Hyprland-Dots/wiki/Packages_Required)
-- Backup your existing folders in ~/.config (advisable)
+- Backup your existing directories in ~/.config (advisable)
 - copy all contents of configs into ~/.config, overwriting all
-- copy contents of wallpapers into ~/Pictures/wallpapers/ (create wallpapers folder if required)
+- copy contents of wallpapers into ~/Pictures/wallpapers/ (create wallpapers directory if required)
 - make the Hyprland scripts executable 
 
 ```bash
@@ -171,10 +171,10 @@ Log out and Re-log in
 
 ### 💔 Updating dots
 >[!NOTE]
-> Be sure to check the created the backup folders in ~/.config and delete as required. Hyprland-Dots v2.2 creates a backup whenever you ran either copy.sh or release.sh or even the distro-Hyprland install scripts. This is especially if you choose not to delete the backups when you are offered during running copy.sh
+> Be sure to check the created the backup directories in ~/.config and delete as required. Hyprland-Dots v2.2 creates a backup whenever you ran either copy.sh or release.sh or even the distro-Hyprland install scripts. This is especially if you choose not to delete the backups when you are offered during running copy.sh
 
 - at the moment, to update dots is to ran the automatic copy of dots (see above)
-- after copy, log-out/log-in and then restore some settings from the created -backup folders in ~/.config/ . 
+- after copy, log-out/log-in and then restore some settings from the created -backup directories in ~/.config/ . 
 
 >[!TIP]
 > KooL's dots v2.3.8, it will offer to restore all the files in `~/.config/hypr/UserConfigs/` and `~/.config/hypr/UserScripts/` directory.

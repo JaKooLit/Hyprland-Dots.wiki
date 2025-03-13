@@ -11,7 +11,7 @@
 - > adjust scaling according to your taste by editing ~/.config/hypr/monitors.conf or use nwg-displays
 - > adjust font size using nwg-look (GTK Settings)
 - > You can tweak the fonts scaling in Font tab in nwg-look
-- > Lastly, if desired, adjust waybar fonts sizes in ~/.config/waybar/styles/ . NOT the styles.css since that is only a symlink to the styles in waybar styles folder 
+- > Lastly, if desired, adjust waybar fonts sizes in ~/.config/waybar/styles/ . NOT the styles.css since that is only a symlink to the styles in waybar styles directory 
 
 #### 💫 GTK and QT apps theming.
   - for GTK apps theming, use nwg-look (GTK Settings) utility. Its a very powerful gtk utility theming. Take note that when changing from Dark Light using the waybar button dark-light, the DarkLight.sh (~/.config/hypr/scripts) will take over. The Darklight.sh is looking for "Light" and "Dark" keywords in ~/.themes, ~/.icons, waybar [Light] or [Dark], ~/Pictures/wallpapers/Dynamic-Wallpapers 

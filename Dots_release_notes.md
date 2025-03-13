@@ -406,7 +406,7 @@ And so the tweaking never ends :)
 - Oh and the initial wallpaper was one of the effects :) (Edge Detect) 
 - To launch the wallpaper effects options (SUPER Shift W)
 - This cool effects requires Imagemagick 7. Debian and Ubuntu users, you need to update your ImageMagick software. I have already edited the Debian-Hyprland and Ubuntu-Hyprland so you just need to download and install using this procedure
-- After updating repo. cd Debian or Ubuntu - Hyprland. execute this command `./install-scripts/imagemagick.sh` . Again DO NOT CD in install-scripts. You can also just ran the ./install.sh instead once Debian and Ubuntu Hyprland folders are updated.
+- After updating repo. cd Debian or Ubuntu - Hyprland. execute this command `./install-scripts/imagemagick.sh` . Again DO NOT CD in install-scripts. You can also just ran the ./install.sh instead once Debian and Ubuntu Hyprland directories are updated.
 
 
 

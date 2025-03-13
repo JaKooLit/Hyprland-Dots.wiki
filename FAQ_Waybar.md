@@ -17,7 +17,7 @@
 - unwanted waybar module:
 - Simplest is to edit `~/.config/waybar/modules` . Put // before or delete that module.
 - Or you dont really need to worry about since the modules not defined on waybar configs are not loaded.
-- So best and recommended to is to edit both the configs and styles that you prefer on configs and styles folder in  `~/.config/waybar` . Then simply load it. 
+- So best and recommended to is to edit both the configs and styles that you prefer on configs and styles directory in  `~/.config/waybar` . Then simply load it. 
 
 - See [HERE](https://github.com/JaKooLit/Hyprland-Dots/wiki/Customizing_waybar) for customizing your waybar 
 
@@ -31,7 +31,7 @@
 #### 🏖️ Weather app related for Waybar and Hyprlock
 - By default, Weather.py is in use for weather module in waybar and so as data for hyprlock (lockscreen).
 - To change between Weather.sh and Weather.py, edit `~/.config/waybar/ModulesCustom` locate `custom/weather` line 15. Remove // on `//"exec": "~/.config/hypr/UserScripts/Weather.sh",` and put // on line `"exec": "~/.config/hypr/UserScripts/Weather.py",` . If you have chosen Weather.sh, make sure to remove as well the `// on exec-if: ping wttr.in`. Then `SUPER ALT R` to refresh waybar
-- Weather.sh - edit `~/.config/hypr/UserScripts/Weather.sh` to add your city. Make sure a major city in your Area. Delete rbn folder in `~/.cache/rbn` and refresh waybar, SUPER ALT R
+- Weather.sh - edit `~/.config/hypr/UserScripts/Weather.sh` to add your city. Make sure a major city in your Area. Delete rbn directory in `~/.cache/rbn` and refresh waybar, SUPER ALT R
 - Starting from v2.3.12, the python based Weather script (`~/.config/hypr/UserScripts/Weather.py`) will be a default and it picks up your location (latitude and longitude automatically. If you want to tweak more, you can edit `~/.config/hypr/UserScripts/Weather.py` Explanation on the file
 
 #### 🖼️ wallpaper / styling stuff

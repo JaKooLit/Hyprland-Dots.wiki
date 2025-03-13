@@ -29,7 +29,7 @@
 #### 🎗️ KooL Hyprland configurations
   - *Hyprland* configuration files are in `~/.config/hypr/` in.  Can view using SUPER SHIFT E (by default, will be opened with nano. You can edit default editor by editing `~/.config/hypr/UserConfigs/01-UserDefaults.conf`
   - In General, customize your own dots in `~/.config/hypr/`
-  - files located in this folder can be edited using editor of your choice.
+  - files located in this directory can be edited using editor of your choice.
 
 #### 🖥️ Will it work on a VM, VMware, Virtualbox or any virtualization?
 - It's Hit and Miss. However, if you decided to try, make sure you have 3D Acceleration enabled
@@ -83,7 +83,7 @@
 - > adjust scaling according to your taste by editing `~/.config/hypr/monitors.conf` or use `nwg-displays`
 - > adjust font size using nwg-look (GTK Settings)
 - > You can tweak the fonts scaling in Font tab in nwg-look
-- > Lastly, if desired, adjust waybar fonts sizes in `~/.config/waybar/styles/` . NOT the styles.css since that is only a symlink to the styles in waybar styles folder 
+- > Lastly, if desired, adjust waybar fonts sizes in `~/.config/waybar/styles/` . NOT the styles.css since that is only a symlink to the styles in waybar styles directory 
 - to adjust Kitty fonts, edit `~/.config/kitty/kitty.conf`. 
 
 #### ♨️ Keyboard shortcuts or customized Keybinds are broken! 
@@ -102,7 +102,7 @@
 
 #### ♨️ Don't like pokemon-colorscripts?
 - you can uninstall it. For arch - `sudo pacman -Rns pokemon-colorscripts-git` & edit `~/.zshrc`
-- other distro. Navigate to your downloaded <distro>-Hyprland folder. look for pokemon-colorscripts. cd into it. chmod +x uninstall.sh , then ./uninstall.sh
+- other distro. Navigate to your downloaded <distro>-Hyprland directory. look for pokemon-colorscripts. cd into it. chmod +x uninstall.sh , then ./uninstall.sh
 - or if you just want to disable it, edit your ~/.zshrc . Comment out (#) the pokemon part.
 
 #### ♨️ Don't like nano or kitty for Quick Editor or `SUPER SHIFT E`? (Kool Hyprland Settings)

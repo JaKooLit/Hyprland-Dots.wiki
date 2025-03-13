@@ -624,8 +624,8 @@ https://github.com/JaKooLit/Hyprland-Dots/assets/85185940/6e5701f3-ffbc-404b-889
 ### v2.2.3
 - Some keybinds changes. Like Rofi beats is now super shift M, SUPER ALT L for changing layout.. etc etc.. be sure to check the updated Hints and of course keybinds.
 - Added custom waybar module called cava_mviz
-- ~~Start to work on upgrade script to only not touch UserConfigs and UserScripts folder inside hypr folder~~
-- Upgrade script will be offered in v2.2.4 as small re-constructing about UserConfigs and UserCripts folder.
+- ~~Start to work on upgrade script to only not touch UserConfigs and UserScripts directory inside hypr directory~~
+- Upgrade script will be offered in v2.2.4 as small re-constructing about UserConfigs and UserCripts directory.
 - Some scripts are moved into UserScripts since this are the things that probably users needed to edit. Like weather location, or rofi-beats stations.. etc etc
 - slight adjustment on copy.sh to use localectl first then setxkbmap if localectl not available for auto detect kb_layout
 - small adjustment on wlogout for 4k Monitor
@@ -637,7 +637,7 @@ https://github.com/JaKooLit/Hyprland-Dots/assets/85185940/6e5701f3-ffbc-404b-889
 - Screenshot active window (ALT PrintScr)
 - Cleaned up keybinds. Removal of all the vim style functions
 - Added window mode in rofi menu
-- Restructure of Hypr folder in ~/.config/hypr to prepare for future upgrade plans
+- Restructure of Hypr directory in ~/.config/hypr to prepare for future upgrade plans
 - Added templates for contributing, bug report, etc
 - change of default wallpaper and waybar style
 - implementating swaync in favor of dunst (Sceenshot below)
@@ -659,7 +659,7 @@ https://github.com/JaKooLit/Hyprland-Dots/assets/85185940/6e5701f3-ffbc-404b-889
 - > Tweaked some waybar styles
 - > waybar modules tweaked / updated, added some tooltips
 - New features added. Change Oh-my-zsh theme menu (SUPER SHIFT O) Thanks to @hyprhex
-- Random wallpaper changer (CTRL ALT W) will also now search wallpaper inside Dynamic-Wallpapers Folder, Dark and Light wallpapers
+- Random wallpaper changer (CTRL ALT W) will also now search wallpaper inside Dynamic-Wallpapers directory, Dark and Light wallpapers
 - Disabled keyboard passthrough by default. Will add in tips section how to re-enable
 
 ### v2.2 , v2.2-1, v2.2-2
@@ -822,7 +822,7 @@ https://github.com/JaKooLit/Hyprland-Dots/assets/85185940/6e5701f3-ffbc-404b-889
 
 - more rofi screenshots [`Link`](https://github.com/JaKooLit/screenshots/tree/main/Changelogs-Screenshots/rofi-23-11-23) 
 
-- Notes if manual upgrading.. To enable the semi transparent on the rofi themes, you need to copy the wal folder into your ~/.config . After that, choose wallpaper.. and once you relaunch rofi, you will get the semi-transparent.
+- Notes if manual upgrading.. To enable the semi transparent on the rofi themes, you need to copy the wal directory into your ~/.config . After that, choose wallpaper.. and once you relaunch rofi, you will get the semi-transparent.
 
 - network speed waybar indicator module created called network#speed. NOTE!!!! that this is only available in Default layout! If you require on other layout, just add network#speed on which layout you wanted to appear
 <p align="center">
