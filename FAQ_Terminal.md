@@ -12,3 +12,8 @@
 - read [HERE][https://github.com/fastfetch-cli/fastfetch?tab=readme-ov-file#customization]
 - the config is located at `~/.config/fastfetch`
 
+#### terminal is hidden after launching an app (useful when you are debugging)
+- https://github.com/JaKooLit/Hyprland-Dots/discussions/617
+- SUPER SHIFT E - User Settings
+- under misc . you can ether comment `enable_swallow = true` or `swallow_regex = ^(kitty)$`
+- Probably best to comment this `swallow_regex = ^(kitty)$` 
