@@ -21,7 +21,7 @@
 - You are given choices which packages to uninstall and configs to remove.
 
 > fixes / done from issues & discussions
-- Fixed some user settings issues. [ISSUE #623](https://github.com/JaKooLit/Hyprland-Dots/issues/623)
+- Fixed some UserSettings.conf variables. [ISSUE #623](https://github.com/JaKooLit/Hyprland-Dots/issues/623)
 
 > MR's
 - Japanese Readme Translation. Huge thanks to @mio-dokuhaki [`MR #622`](https://github.com/JaKooLit/Hyprland-Dots/pull/622)
