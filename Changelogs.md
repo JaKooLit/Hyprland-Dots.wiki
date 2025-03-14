@@ -20,6 +20,22 @@
 - Along with this release will be uninstall script on `Distro-Hyprland install scripts`. Mind you that this could make your system unstable.
 - You are given choices which packages to uninstall and configs to remove.
 
+> fixes / done from issues & discussions
+- Fixed some user settings issues. [ISSUE #623](https://github.com/JaKooLit/Hyprland-Dots/issues/623)
+
+> MR's
+- Japanese Readme Translation. Huge thanks to @mio-dokuhaki [`MR #622`](https://github.com/JaKooLit/Hyprland-Dots/pull/622)
+
+> Thanks to these beautiful people for donating / sponsoring for the past months
+- Pain (Ko-Fi - Monthly)
+- skarpass (Kofi)
+- yeonatan (buy me coffee)
+- solomon (buy me coffee)
+- lurifos (Ko-Fi)
+- dwilliams (Ddubs) (Ko-Fi)
+- zotrix (Ko-Fi)
+
+
 <h3 align="left">
 	<img src="https://github.com/JaKooLit/Telegram-Animated-Emojis/blob/main/Objects/Toolbox.webp" alt="Sparkles" width="24" height="24" />
 	v2.3.13
