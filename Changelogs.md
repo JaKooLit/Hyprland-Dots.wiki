@@ -25,6 +25,8 @@
 
 > MR's
 - Japanese Readme Translation. Huge thanks to @mio-dokuhaki [`MR #622`](https://github.com/JaKooLit/Hyprland-Dots/pull/622)
+- Added some icons on waybar workspaces#rw. Thanks to @brockar [`NR #628`](https://github.com/JaKooLit/Hyprland-Dots/pull/628)
+
 
 > Thanks to these beautiful people for donating / sponsoring for the past months
 - Pain (Ko-Fi - Monthly)
