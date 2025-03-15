@@ -5,6 +5,7 @@
 	<img src="https://github.com/JaKooLit/Telegram-Animated-Emojis/blob/main/Activity/Sparkles.webp" alt="Sparkles" width="38" height="50" />
  </h3>
 
+---
 ### 👉 These dotfiles or configurations are being pulled by these Hyprland-Install Scripts
 
 - [Fedora-Linux](https://github.com/JaKooLit/Fedora-Hyprland)
@@ -23,17 +24,15 @@
 > Ubuntu - Hyprland Project
 - Just a small note regarding Ubuntu Hyprland Github Project. Branches contains and as per Ubuntu Versions. Refer to branches Readme for installations 
 
-
+---
 ### 🚩 🏁 Auto Distro-Hyprland install scripts cloning and starting 🇵🇭
 - NOTE: you need package `curl` for this to work
-
 ```bash
 sh <(curl -L https://raw.githubusercontent.com/JaKooLit/Hyprland-Dots/main/Distro-Hyprland.sh)
 ```
-
 - you can now use above command to automatically clone the Distro-Hyprland install scripts below
 - it will clone the install scripts and start the `install.sh` 😎
-
+---
 
 ### 🛎 *** DEBIAN and UBUNTU Hyprland Dots UPDATING NOTES ***
 > [!IMPORTANT]
@@ -42,7 +41,7 @@ sh <(curl -L https://raw.githubusercontent.com/JaKooLit/Hyprland-Dots/main/Distr
 - That is the reason the DOTS for those distro's are "fixed" and they are being pulled on different branch of KooL Dots.
 
 - To update your KooL's Dots follow this [WIKI](https://github.com/JaKooLit/Hyprland-Dots/wiki/Install_&_Update#%EF%B8%8F%EF%B8%8F%EF%B8%8F%EF%B8%8F---debian-and-ubuntu-hyprland-dots-updating-notes--%EF%B8%8F%EF%B8%8F%EF%B8%8F%EF%B8%8F%EF%B8%8F)
-
+---
 
 ### 👉 Most of the notable updates are posted on my youtube Channel. Please subscribe 😎
 - [LINK](https://www.youtube.com/@Ja.Koolit)
