@@ -24,7 +24,7 @@
 - Just a small note regarding Ubuntu Hyprland Github Project. Branches contains and as per Ubuntu Versions. Refer to branches Readme for installations 
 
 
-## 🚩 🏁 Auto Distro-Hyprland install scripts cloning and starting 🇵🇭
+### 🚩 🏁 Auto Distro-Hyprland install scripts cloning and starting 🇵🇭
 - NOTE: you need package `curl` for this to work
 
 ```bash
@@ -35,7 +35,7 @@ sh <(curl -L https://raw.githubusercontent.com/JaKooLit/Hyprland-Dots/main/Distr
 - it will clone the install scripts and start the `install.sh` 😎
 
 
-## 🛎 *** DEBIAN and UBUNTU Hyprland Dots UPDATING NOTES ***
+### 🛎 *** DEBIAN and UBUNTU Hyprland Dots UPDATING NOTES ***
 > [!IMPORTANT]
 > This is very Important for Debian and Ubuntu Dots
 - Some parts of KooL's Hyprland Dots [`LINK`](https://github.com/JaKooLit/Hyprland-Dots) are not compatible on Debian and Ubuntu especially the hyprland settings. 
@@ -44,12 +44,12 @@ sh <(curl -L https://raw.githubusercontent.com/JaKooLit/Hyprland-Dots/main/Distr
 - To update your KooL's Dots follow this [WIKI](https://github.com/JaKooLit/Hyprland-Dots/wiki/Install_&_Update#%EF%B8%8F%EF%B8%8F%EF%B8%8F%EF%B8%8F---debian-and-ubuntu-hyprland-dots-updating-notes--%EF%B8%8F%EF%B8%8F%EF%B8%8F%EF%B8%8F%EF%B8%8F)
 
 
-## 👉 Most of the notable updates are posted on my youtube Channel. Please subscribe 😎
+### 👉 Most of the notable updates are posted on my youtube Channel. Please subscribe 😎
 - [LINK](https://www.youtube.com/@Ja.Koolit)
 
 
-## 💥 Updates and changes, are posted on the changelog section
+### 💥 Updates and changes, are posted on the changelog section
 - [`Changelogs`](https://github.com/JaKooLit/Hyprland-Dots/wiki/Changelogs)
 
 
-## 🔥 If you have additional questions or you cant find information anywhere within this WIKI including the subpages, that concerns these dotfiles or configurations, you can submit an issue on my github. Or you can reach me in or join my Discord Server - link https://discord.gg/kool-tech-world  
+### 🔥 If you have additional questions or you cant find information anywhere within this WIKI including the subpages, that concerns these dotfiles or configurations, you can submit an issue on my github. Or you can reach me in or join my Discord Server - [link](https://discord.gg/kool-tech-world)
