@@ -1,11 +1,17 @@
 ## This is where I will put the notable updates 👏🏼 and some "Breaking Changes" 😡 
 
+# NOTE THIS IS MOVED [`HERE`](https://github.com/JaKooLit/Hyprland-Dots/issues/631)
 ## v2.3.14
 - dropped pyprland in favor of Hyprland built in tool.
 - Desktop zoom or magnifier will now be `SUPER ALT mouse middle scroll up or down` so yeah keybind change :)
 - drop down terminal will still be `SUPER SHIFT Return` but to exit the drop down terminal is `SUPER Q` or by typing `exit`
 - expanded KooL Settings Rofi menu - added Dark Light theme switcher
 - expanded KooL Settings Rofi menu - added Gamemode
+
+- User Settings changes: ~/.config/hypr/UserConfigs/UserSettings.conf 
+- NOTE: may affect some packages behaviour like pyprland
+- misc:enable_swallow = off
+- touchpad:natural_scroll = true
 
 ## v2.3.13
 - HEADS up some minor keybinds and script change (not really)
