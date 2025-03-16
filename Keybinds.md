@@ -122,3 +122,8 @@ Workspaces, Window related
   <br>
   <a href="https://github.com/JaKooLit/Hyprland-Dots"><kbd> <br> Back to Main 🔙 <br> </kbd></a>
 </div>
+
+<div align="left">
+  <br>
+  <a href="https://github.com/JaKooLit/Hyprland-Dots/wiki"><kbd> <br> Back to WIKI 🔙 <br> </kbd></a>
+</div>
