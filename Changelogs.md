@@ -3,7 +3,6 @@
 - added mpvpaper support. See [`HERE`](https://github.com/JaKooLit/Hyprland-Dots/issues/631#issuecomment-2727228118)
 
 
-
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=22&pause=1000&color=F7077E&width=435&lines=v2.3.14)](https://git.io/typing-svg)
 
 - default rofi style is Style-4 . You can change to a new rofi theme with `SUPER CTL R` or `SUPER CTRL SHIFT R` 
@@ -18,6 +17,7 @@
 - expanded KooL Settings Rofi menu - added User-Defaults
 - edited Dark-Light.sh to not close kitty during theme switch
 - added tooltip on mpris, updated waybar 0-ja-0 layout
+- added apps in the waybar-menu as some people seem to have no idea what the hyprland icon is
 
 - User Settings changes: ~/.config/hypr/UserConfigs/UserSettings.conf 
 - NOTE: may affect some packages behaviour like pyprland
