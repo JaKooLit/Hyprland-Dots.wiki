@@ -118,12 +118,11 @@ Workspaces, Window related
 - All multimedia keys, Brightness controls, Airplane mode, should work OOB
 - `SUPER SHIFT E` to view Additional Keybinds / View Hyprland Settings
 
-<div align="right">
-  <br>
-  <a href="https://github.com/JaKooLit/Hyprland-Dots"><kbd> <br> Back to Main 🔙 <br> </kbd></a>
-</div>
-
-<div align="left">
-  <br>
-  <a href="https://github.com/JaKooLit/Hyprland-Dots/wiki"><kbd> <br> Back to WIKI 🔙 <br> </kbd></a>
+<div style="display: flex; justify-content: space-between; width: 100%;">
+  <a href="https://github.com/JaKooLit/Hyprland-Dots" style="text-align: left;">
+    <kbd>Back to Main 🔙</kbd>
+  </a>
+  <a href="https://github.com/JaKooLit/Hyprland-Dots/wiki" style="text-align: right;">
+    <kbd>Back to WIKI 🔙</kbd>
+  </a>
 </div>
