@@ -17,6 +17,7 @@
 - expanded KooL Settings Rofi menu - added User-Defaults
 - edited Dark-Light.sh to not close kitty during theme switch
 - added tooltip on mpris, updated waybar 0-ja-0 layout
+- added [Extra] ML4W waybar starter style
 
 - User Settings changes: ~/.config/hypr/UserConfigs/UserSettings.conf 
 - NOTE: may affect some packages behaviour like pyprland
