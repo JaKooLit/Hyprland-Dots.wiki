@@ -57,7 +57,7 @@
 
 #### ♨️ Don't like Rainbow borders?
 - KooL's Dots v2.3.4, rainbow colors will only be on active or focused window. If you wanted rainbow colors in all window as before, edit `~/.config/hypr/UserScripts/RainbowBorders.sh`
-- Simplest way is to delete or rename `~/.config/hypr/UserScripts/RainbowBorders.sh` 
+- Simplest way is to delete `~/.config/hypr/UserScripts/RainbowBorders.sh` or rename to `~/.config/hypr/UserScripts/RainbowBorders.bak.sh`. Then edit `~/.config/hypr/UserConfigs/Startup_Apps.conf`. Comment (add #) or remove the line `exec-once = $UserScripts/RainbowBorders.sh`.
 - if you want to restore rainbow borders function, rename `~/.config/hypr/UserScripts/RainbowBorders.bak.sh` to `~/.config/hypr/UserScripts/RainbowBorders.sh` . Press `SUPER ALT R` to refresh and to take effect.
 
 #### ♨️ Changing border colors and decorations?
