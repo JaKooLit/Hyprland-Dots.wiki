@@ -16,6 +16,8 @@
 - expanded KooL Settings Rofi menu - added Dark Light theme switcher
 - expanded KooL Settings Rofi menu - added Gamemode
 - expanded KooL Settings Rofi menu - added User-Defaults
+- expanded KooL Settings Rofi menu - added nwg-look, qt6ct & qt5ct on KooL Hyprland Settings. 
+- added `cursor_trail 1` to kitty.conf.
 - edited Dark-Light.sh to not close kitty during theme switch
 - added tooltip on mpris, updated waybar 0-ja-0 layout
 - added [Extra] ML4W waybar starter style
