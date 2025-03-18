@@ -13,6 +13,7 @@
 - the config is located at `~/.config/fastfetch`
 
 #### 🤖 Changing kitty terminal to something else
+- NOTE: This will be implemented on KooL Hyprland Dots v2.3.15
 - First, you need to implement [`THIS`](https://github.com/JaKooLit/Hyprland-Dots/commit/51b04af8b39201a86d1c095bde51d4019ccef796) commit in your KooL Hyprland Dots
 - Change the default value of $term in `~/.config/hypr/UserConfigs/01-UserDefaults.conf`
 - Refresh waybar and Hyprland with `SUPER ALT R`
