@@ -17,3 +17,8 @@
 - SUPER SHIFT E - User Settings
 - under misc . you can ether comment `enable_swallow = true` or `swallow_regex = ^(kitty)$`
 - Probably best to comment this `swallow_regex = ^(kitty)$` 
+
+#### Changing kitty terminal to something else
+- First, you need to implement [`THIS`](https://github.com/JaKooLit/Hyprland-Dots/commit/51b04af8b39201a86d1c095bde51d4019ccef796) commit in your KooL Hyprland Dots
+- Change the default value of $term in `~/.config/hypr/UserConfigs/01-UserDefaults.conf`
+- Refresh waybar and Hyprland with `SUPER ALT R`
