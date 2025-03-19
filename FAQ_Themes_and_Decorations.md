@@ -47,3 +47,9 @@
 - You can also disable the opacity per application via editing opacity on window rules `~/.config/hypr/UserConfigs/WindowRules.conf` or(`SUPER SHIFT E - edit Window-Rules`)
 - Or you can disable TEMPORARY the opacity of the active window with `SUPER ALT O`. Note that it is just temporary. Once your exit Hyprland with reboot or logout, window rule will take over over.
 - to change opacity on kitty terminal `~/.config/kitty/kitty.conf`
+
+#### ♨️ Changing border colors and decorations?
+- `SUPER SHIFT E`  Decoration. 
+- File to edit if you want to do it manually is `~/.config/hypr/UserConfigs/UserDecorationss.conf`
+- Note that by default is sourcing colors from wallust. If you dont want the wallust color, around line 8 delete or put # on `source = $HOME/.config/hypr/wallust/wallust-hyprland.conf` . 
+- all the one with $color0-15 are from wallust-colors. Set colors how ever you want. [`Hyprland WIKI`](https://wiki.hyprland.org/Configuring/Variables)

@@ -25,7 +25,7 @@ gradient_color_6 = '#6F887C'
 gradient_color_7 = '#9D8B6E'
 gradient_color_8 = '#cdc9c3'
 ```
-- edit as well `~/.config/hypr/scripts Refresh.sh and RefreshNoWayba.sh` and comment or delete the cava part
+- edit as well `~/.config/hypr/scripts Refresh.sh and RefreshNoWaybar.sh` and comment or delete the cava part
 - edit as well `~/.config/wallust/wallust.toml` . Under templates comment or delete the 2 cava lines
 
 
