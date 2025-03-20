@@ -7,6 +7,12 @@
 - Note regarding the kitty themes selector. You MUST replace kitty config dir. There are lines needed in kitty.conf and themes are in that directory. 
 - `Kool Hyprland Settings` updated due to these "expansions"
 
+
+> MR's
+- added video wallpaper preview for the Wallpaper Menu. Thanks to @lonerOrz [MR #637](https://github.com/JaKooLit/Hyprland-Dots/pull/637)
+
+
+
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=22&pause=1000&color=F7077E&width=435&lines=v2.3.14)](https://git.io/typing-svg)
 
 - default rofi style is Style-4 . You can change to a new rofi theme with `SUPER CTL R` or `SUPER CTRL SHIFT R` 

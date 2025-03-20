@@ -50,6 +50,8 @@
 
 #### ♨️ Changing border colors and decorations?
 - `SUPER SHIFT E`  Decoration. 
-- File to edit if you want to do it manually is `~/.config/hypr/UserConfigs/UserDecorationss.conf`
-- Note that by default is sourcing colors from wallust. If you dont want the wallust color, around line 8 delete or put # on `source = $HOME/.config/hypr/wallust/wallust-hyprland.conf` . 
+- File to edit if you want to do it manually is `~/.config/hypr/UserConfigs/UserDecorations.conf`
+- Note that by default is sourcing colors from wallust. If you dont want the wallust color, around line 9 delete or put # on `source = $HOME/.config/hypr/wallust/wallust-hyprland.conf` . 
 - all the one with $color0-15 are from wallust-colors. Set colors how ever you want. [`Hyprland WIKI`](https://wiki.hyprland.org/Configuring/Variables)
+> [!NOTE]
+> In order for this to take effect, you need to disable the Rainbow Colors. See [`HERE`](https://github.com/JaKooLit/Hyprland-Dots/wiki/FAQ_KooL#%EF%B8%8F-dont-like-rainbow-borders)
