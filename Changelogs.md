@@ -6,6 +6,7 @@
 - Added Kitty Themes selector from downloaded theme from [`HERE`](https://github.com/dexpota/kitty-themes). Added in KooL Hyprland Settings `SUPER SHIFT E`
 - Note regarding the kitty themes selector. You MUST replace kitty config dir. There are lines needed in kitty.conf and themes are in that directory. 
 - `Kool Hyprland Settings` updated due to these "expansions"
+- moved `Kitty-wallust-colors`to kitty themes. User's can easily switch themes by choosing `01-Wallust` on kitty-themes-selector.  
 
 
 > MR's
