@@ -11,6 +11,8 @@
 
 > MR's
 - added video wallpaper preview for the Wallpaper Menu. Thanks to @lonerOrz [MR #637](https://github.com/JaKooLit/Hyprland-Dots/pull/637)
+- added wl-copy to swappy. Thanks to @Dolbaeb777K [MR #641](https://github.com/JaKooLit/Hyprland-Dots/pull/641)
+- added German README translation. Thanks to @mio-dokuhaki and his friend [MR #640](https://github.com/JaKooLit/Hyprland-Dots/pull/640)
 
 
 
