@@ -20,5 +20,5 @@
 
 
 #### 🕳 Animated Cursor on Kitty
-- Was recently added
+- Was recently added feature
 - To disable, edit `~.config/kitty/kitty.conf` remove or add # on line cursor_trails 1
