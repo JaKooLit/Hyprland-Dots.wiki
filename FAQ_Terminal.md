@@ -17,3 +17,8 @@
 - First, you need to implement/Change [`THIS`](https://github.com/JaKooLit/Hyprland-Dots/commit/51b04af8b39201a86d1c095bde51d4019ccef796) commit in your KooL Hyprland Dots
 - Change the default value of $term in `~/.config/hypr/UserConfigs/01-UserDefaults.conf`
 - Refresh waybar and Hyprland with `SUPER ALT R`
+
+
+#### 🕳 Animated Cursor on Kitty
+- Was recently added
+- To disable, edit `~.config/kitty/kitty.conf` remove or add # on line cursor_trails 1
