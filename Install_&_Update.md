@@ -1,4 +1,7 @@
 ## 🚩 🏁 Auto Distro-Hyprland install scripts cloning and starting 🇵🇭
+> [!CAUTION] 
+> If you are using FISH SHELL, DO NOT use this function. Clone and ran install.sh instead
+
 - NOTE: you need package `curl` for this to work
 
 ```bash
