@@ -1,4 +1,4 @@
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=22&pause=1000&color=F7077E&width=435&lines=v2.3.15-DEV)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=22&pause=1000&color=F7077E&width=435&lines=v2.3.15)](https://git.io/typing-svg)
 
 - added mpvpaper support. See [`HERE`](https://github.com/JaKooLit/Hyprland-Dots/issues/631#issuecomment-2727228118)
 - Added `WindowRules-new.conf` in preparation for deprecation of windowrule v2
@@ -6,7 +6,8 @@
 - Added Kitty Themes selector from downloaded theme from [`HERE`](https://github.com/dexpota/kitty-themes). Added in KooL Hyprland Settings `SUPER SHIFT E`
 - Note regarding the kitty themes selector. You MUST replace kitty config dir. There are lines needed in kitty.conf and themes are in that directory. 
 - `Kool Hyprland Settings` updated due to these "expansions"
-- moved `Kitty-wallust-colors`to kitty themes. User's can easily switch themes by choosing `01-Wallust` on kitty-themes-selector.  
+- moved `Kitty-wallust-colors`to kitty themes. User's can easily switch themes by choosing `01-Wallust` on kitty-themes-selector.
+- adjusted copy.sh to work with some shell like fish  
 
 
 > MR's
