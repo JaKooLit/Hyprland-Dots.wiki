@@ -8,7 +8,7 @@
 
 - waybar font too big or too small. Edit the font-size in waybar styles located in ~/.config/waybar/styles/ . By default, it is set to 97%. After adjusting the GTK font scaling to your liking, edit all the waybar styles. Reduce or increase according to your needs. NOTE that its on percent %. You can also change to px whichever suits you. Note: This corresponds well with nwg-look (GTK Settings). So suggest to adjust first your font settings using nwg-look. And then adjust the waybar.
 
-- if you want 12h format instead of 24H format, edit the ~/.config/waybar/modules look for clock. for 12h format, should be like %I:%M%P; for 24H format, %H:%M:%S.. ensure to disable one format by adding // before that line. For clock formatting, you can use website: https://help.gnome.org/users/gthumb/stable/gthumb-date-formats.html.en
+- if you want 12h format instead of 24H format, edit the ~/.config/waybar/Modules look for clock. for 12h format, should be like %I:%M%P; for 24H format, %H:%M:%S.. ensure to disable one format by adding // before that line. For clock formatting, you can use website: https://help.gnome.org/users/gthumb/stable/gthumb-date-formats.html.en
 
 - NOTE!!! some waybars layouts have a separate modules baked into their respective configs (ie Peony, Chrysanthemum, Camelia, etc) and does not get all modules from main waybar modules file. Edit each configs accordingly to your liking (~/.config/waybar/configs)
 
@@ -67,7 +67,7 @@ sudo localectl set-locale LANG=en_US.UTF-8
 
 
 #### ♨ Waybar CPU Showing Wrong Temperature 
-- to change from deg C to deg F , edit the ~/.config/waybar/modules look for "temperature". Change the format to "format": "{temperatureF}°F {icon}",
+- to change from deg C to deg F , edit the ~/.config/waybar/Modules look for "temperature". Change the format to "format": "{temperatureF}°F {icon}",
 - to fix the temperature if not showing correctly, edit the hwmon-path accordingly and/or thermal_zone in `~/.config/waybar/Modules`
 - To list all the zone types, run 
 ```bash
