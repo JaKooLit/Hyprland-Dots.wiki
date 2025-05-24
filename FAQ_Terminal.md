@@ -22,3 +22,7 @@
 #### 🕳 Animated Cursor on Kitty
 - Was recently added feature
 - To disable, edit `~.config/kitty/kitty.conf` remove or add # on line cursor_trails 1
+
+#### 🐾 Kitty terminal themes
+- SUPER Shit E - Kitty Terminal Theme
+- Choose and Enter to preview, CTRL S to apply the theme selected
