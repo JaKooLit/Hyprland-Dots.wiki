@@ -8,12 +8,21 @@
 - `Kool Hyprland Settings` updated due to these "expansions"
 - moved `Kitty-wallust-colors`to kitty themes. User's can easily switch themes by choosing `01-Wallust` on kitty-themes-selector.
 - adjusted copy.sh to work with some shell like fish  
+- updated hyprlock configs - Repositioned and resize keyboard layouts
 
 
 > MR's
 - added video wallpaper preview for the Wallpaper Menu. Thanks to @lonerOrz [MR #637](https://github.com/JaKooLit/Hyprland-Dots/pull/637)
 - added wl-copy to swappy. Thanks to @Dolbaeb777K [MR #641](https://github.com/JaKooLit/Hyprland-Dots/pull/641)
 - added German README translation. Thanks to @mio-dokuhaki and his friend [MR #640](https://github.com/JaKooLit/Hyprland-Dots/pull/640)
+- added Keyboard Layout on hyprland. Thanks to @vailrahmatulin [MR #661](https://github.com/JaKooLit/Hyprland-Dots/pull/661)
+- Weather.py bug fix. Thanks to @mio-dokuhaki [MR #663](https://github.com/JaKooLit/Hyprland-Dots/pull/663)
+- Hyprpolkit bug fix. Thanks to @running4ever [MR #670](https://github.com/JaKooLit/Hyprland-Dots/pull/670)
+- Screenshot.sh bug fix. Thanks to @69MichelleDB [MR #680](https://github.com/JaKooLit/Hyprland-Dots/pull/680)
+- Roribeats.sh additional stop music function. Thanks to Mtp81 [MR #691](https://github.com/JaKooLit/Hyprland-Dots/pull/691)
+- Waybar bug fix - correct week no.s . Thank to @Urkrathos [MR #693](https://github.com/JaKooLit/Hyprland-Dots/pull/693)
+- Better Kitty theme switcher. Thanks to @tnfru [MR #694](https://github.com/JaKooLit/Hyprland-Dots/pull/694)
+- Weather.sh minor bug fix. Thanks to @ItsChoudhry [MR #689](https://github.com/JaKooLit/Hyprland-Dots/pull/689Main t)
 
 > Thanks to these beautiful people for donating / sponsoring for the past months
 - Pain (Ko-Fi - Monthly)
@@ -61,13 +70,11 @@
 
 
 > Thanks to these beautiful people for donating / sponsoring for the past months
-- Pain (Ko-Fi - Monthly)
-- skarpass (Kofi)
-- yeonatan (buy me coffee)
-- solomon (buy me coffee)
-- lurifos (Ko-Fi)
-- dwilliams (Ddubs) (Ko-Fi)
-- zotrix (Ko-Fi)
+- EdvardMajakari (Kofi)
+- ThreeFatPandas (Kofi)
+- Wan.w (Buymecoffee)
+- ChrisPaine (Buymecoffee)
+- BrunoCorreia (Buymecoffee)
 
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=22&pause=1000&color=F7077E&width=435&lines=v2.3.13)](https://git.io/typing-svg)
