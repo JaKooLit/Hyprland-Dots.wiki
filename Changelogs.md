@@ -25,13 +25,12 @@
 - Weather.sh minor bug fix. Thanks to @ItsChoudhry [MR #689](https://github.com/JaKooLit/Hyprland-Dots/pull/689Main t)
 
 > Thanks to these beautiful people for donating / sponsoring for the past months
-- Pain (Ko-Fi - Monthly)
-- skarpass (Kofi)
-- yeonatan (buy me coffee)
-- solomon (buy me coffee)
-- lurifos (Ko-Fi)
-- dwilliams (Ddubs) (Ko-Fi)
-- zotrix (Ko-Fi)
+- EdvardMajakari (Kofi)
+- ThreeFatPandas (Kofi)
+- Wan.w (Buymecoffee)
+- ChrisPaine (Buymecoffee)
+- BrunoCorreia (Buymecoffee)
+
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=22&pause=1000&color=F7077E&width=435&lines=v2.3.14)](https://git.io/typing-svg)
 
@@ -68,13 +67,14 @@
 - Japanese Readme Translation. Huge thanks to @mio-dokuhaki [`MR #622`](https://github.com/JaKooLit/Hyprland-Dots/pull/622)
 - Added some icons on waybar workspaces#rw. Thanks to @brockar [`NR #628`](https://github.com/JaKooLit/Hyprland-Dots/pull/628)
 
-
 > Thanks to these beautiful people for donating / sponsoring for the past months
-- EdvardMajakari (Kofi)
-- ThreeFatPandas (Kofi)
-- Wan.w (Buymecoffee)
-- ChrisPaine (Buymecoffee)
-- BrunoCorreia (Buymecoffee)
+- Pain (Ko-Fi - Monthly)
+- skarpass (Kofi)
+- yeonatan (buy me coffee)
+- solomon (buy me coffee)
+- lurifos (Ko-Fi)
+- dwilliams (Ddubs) (Ko-Fi)
+- zotrix (Ko-Fi)
 
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=22&pause=1000&color=F7077E&width=435&lines=v2.3.13)](https://git.io/typing-svg)
