@@ -5,12 +5,17 @@
 - adjusted copy.sh to for new quickshell
 - disabled explicit_sync by default
 - Added battery info on Hyprlock (only for laptop)
+- Added hyprpicker in waybar. However, not planning to add hyprpicker in the packages to install
+- Improved response for monitor brightness script
+- adjusted copy.sh to work with simple_sddm_2
 
 - > MR's
 - added hyprlock battery information to hyprlock. Thanks to @aditya-an1l [MR #705](https://github.com/JaKooLit/Hyprland-Dots/pull/705)
 - quickshell config. Huge Thanks to Kiran @SherLock707 [MR #737](https://github.com/JaKooLit/Hyprland-Dots/pull/737)
 - improved drop down terminal to behave like pyprland. Huge Thanks to Kira @SherLock707 [MR #723](https://github.com/JaKooLit/Hyprland-Dots/pull/723)
 - Added Romanian, Russian and Ukrainian translation for Readme file. Thanks to @CristianSw [MR #729](https://github.com/JaKooLit/Hyprland-Dots/pull/729)
+- Added hyprpicker in waybar. Thanks to @IT-ess [MR #675](https://github.com/JaKooLit/Hyprland-Dots/pull/675)
+- Improve monitor brightness control response?. Thanks to @lonerOrz [MR #750](https://github.com/JaKooLit/Hyprland-Dots/pull/750)
 
 > Thanks to these beautiful people for donating / sponsoring for the 3 months
 - zotrix (Kofi)
