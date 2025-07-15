@@ -1,11 +1,19 @@
 Development [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=22&pause=1000&color=F7077E&width=435&lines=v2.3.16)](https://git.io/typing-svg)
 
+> What's new? & changes
+- introduction of quickshell (alternative to AGS overview)
+- adjusted copy.sh to for new quickshell
+
 - > MR's
 - added hyprlock battery information to hyprlock. Thanks to @aditya-an1l [MR #705](https://github.com/JaKooLit/Hyprland-Dots/pull/705)
+- quickshell config. Huge Thanks to Kiran @SherLock707 [MR #737](https://github.com/JaKooLit/Hyprland-Dots/pull/737)
+
+
 
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=22&pause=1000&color=F7077E&width=435&lines=v2.3.15)](https://git.io/typing-svg)
 
+> What's new?
 - added mpvpaper support. See [`HERE`](https://github.com/JaKooLit/Hyprland-Dots/issues/631#issuecomment-2727228118)
 - Added `WindowRules-new.conf` in preparation for deprecation of windowrule v2
 - Added `WaybarScripts.sh` Waybar modules can use the default terminal set in `~/.config/hypr/UserConfigs/01-UserDefaults.conf`
