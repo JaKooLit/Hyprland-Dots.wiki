@@ -1,15 +1,29 @@
-Development [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=22&pause=1000&color=F7077E&width=435&lines=v2.3.16)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=22&pause=1000&color=F7077E&width=435&lines=v2.3.16-Development)](https://git.io/typing-svg)
 
 > What's new? & changes
 - introduction of quickshell (alternative to AGS overview)
 - adjusted copy.sh to for new quickshell
+- disabled explicit_sync by default
+- Added battery info on Hyprlock (only for laptop)
 
 - > MR's
 - added hyprlock battery information to hyprlock. Thanks to @aditya-an1l [MR #705](https://github.com/JaKooLit/Hyprland-Dots/pull/705)
 - quickshell config. Huge Thanks to Kiran @SherLock707 [MR #737](https://github.com/JaKooLit/Hyprland-Dots/pull/737)
+- improved drop down terminal to behave like pyprland. Huge Thanks to Kira @SherLock707 [MR #723](https://github.com/JaKooLit/Hyprland-Dots/pull/723)
+- Added Romanian, Russian and Ukrainian translation for Readme file. Thanks to @CristianSw [MR #729](https://github.com/JaKooLit/Hyprland-Dots/pull/729)
 
-
-
+> Thanks to these beautiful people for donating / sponsoring for the 3 months
+- zotrix (Kofi)
+- EdvardMajakari (Kofi)
+- ThreeFatPandas (Kofi)
+- mayf (Kofi)
+- Josh Mc (Kofi)
+- Vitalij (Kofi)
+- Scott G (Kofi)
+- Joel (Buymecoffee)
+- Bruno Correia(Buymecoffee)
+- Chris Paine (Buymecoffee)
+- Wang.w (Buymecoffee)
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=22&pause=1000&color=F7077E&width=435&lines=v2.3.15)](https://git.io/typing-svg)
 
