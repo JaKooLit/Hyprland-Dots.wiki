@@ -8,6 +8,7 @@
 - Added hyprpicker in waybar. However, not planning to add hyprpicker in the packages to install
 - Improved response for monitor brightness script
 - adjusted copy.sh to work with simple_sddm_2
+- integrated wallust color for SDDM theme simple_sddm_2
 
 - > MR's
 - added hyprlock battery information to hyprlock. Thanks to @aditya-an1l [MR #705](https://github.com/JaKooLit/Hyprland-Dots/pull/705)
