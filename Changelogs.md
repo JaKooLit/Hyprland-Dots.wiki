@@ -9,6 +9,7 @@
 - Improved response for monitor brightness script
 - adjusted copy.sh to work with simple_sddm_2
 - integrated wallust color for SDDM theme simple_sddm_2
+- improved rofi theme selector (added preview)
 
 - > MR's
 - added hyprlock battery information to hyprlock. Thanks to @aditya-an1l [MR #705](https://github.com/JaKooLit/Hyprland-Dots/pull/705)
@@ -17,6 +18,7 @@
 - Added Romanian, Russian and Ukrainian translation for Readme file. Thanks to @CristianSw [MR #729](https://github.com/JaKooLit/Hyprland-Dots/pull/729)
 - Added hyprpicker in waybar. Thanks to @IT-ess [MR #675](https://github.com/JaKooLit/Hyprland-Dots/pull/675)
 - Improve monitor brightness control response?. Thanks to @lonerOrz [MR #750](https://github.com/JaKooLit/Hyprland-Dots/pull/750)
+- Improve rofi theme selector, adding preview. Huge thanks to @tnfru [MR #741](https://github.com/JaKooLit/Hyprland-Dots/pull/741)
 
 > Thanks to these beautiful people for donating / sponsoring for the 3 months
 - zotrix (Kofi)
