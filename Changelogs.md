@@ -10,8 +10,9 @@
 - adjusted copy.sh to work with simple_sddm_2
 - integrated wallust color for SDDM theme simple_sddm_2
 - improved rofi theme selector (added preview)
+-
 
-- > MR's
+> MR's
 - added hyprlock battery information to hyprlock. Thanks to @aditya-an1l [MR #705](https://github.com/JaKooLit/Hyprland-Dots/pull/705)
 - quickshell config. Huge Thanks to Kiran @SherLock707 [MR #737](https://github.com/JaKooLit/Hyprland-Dots/pull/737)
 - improved drop down terminal to behave like pyprland. Huge Thanks to Kira @SherLock707 [MR #723](https://github.com/JaKooLit/Hyprland-Dots/pull/723)
@@ -19,6 +20,7 @@
 - Added hyprpicker in waybar. Thanks to @IT-ess [MR #675](https://github.com/JaKooLit/Hyprland-Dots/pull/675)
 - Improve monitor brightness control response?. Thanks to @lonerOrz [MR #750](https://github.com/JaKooLit/Hyprland-Dots/pull/750)
 - Improve rofi theme selector, adding preview. Huge thanks to @tnfru [MR #741](https://github.com/JaKooLit/Hyprland-Dots/pull/741)
+-
 
 > Thanks to these beautiful people for donating / sponsoring for the 3 months
 - zotrix (Kofi)
@@ -32,7 +34,7 @@
 - Bruno Correia(Buymecoffee)
 - Chris Paine (Buymecoffee)
 - Wang.w (Buymecoffee)
-
+-
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=22&pause=1000&color=F7077E&width=435&lines=v2.3.15)](https://git.io/typing-svg)
 
 > What's new?
