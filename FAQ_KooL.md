@@ -203,3 +203,8 @@ or this might help ['Arch Wiki Backlight'](https://wiki.archlinux.org/title/Back
 
 #### 🫥 Improving performance for Older Nvidia Cards using driver 470
 - [`SEE HERE`](https://github.com/JaKooLit/Hyprland-Dots/discussions/123#discussion-6035205)
+
+#### 🔣 How to add additional keyboard layout / language
+- `super shit e` - User Settings
+- `kb_layout = us, jp` (This is example for adding us and japan kb layout). 
+- Of course you also need to make sure additionalo locale is enabled, etc. Its not like a magically just add japan layout
