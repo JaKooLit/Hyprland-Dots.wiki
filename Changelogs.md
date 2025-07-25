@@ -1,4 +1,4 @@
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=22&pause=1000&color=F7077E&width=435&lines=v2.3.16-Development)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=22&pause=1000&color=F7077E&width=435&lines=v2.3.16)](https://git.io/typing-svg)
 
 > What's new? & changes
 - introduction of quickshell (alternative to AGS overview)
@@ -10,6 +10,7 @@
 - adjusted copy.sh to work with simple_sddm_2
 - integrated wallust color for SDDM theme simple_sddm_2
 - improved rofi theme selector (added preview)
+- improved rofi waybar style and configs selector script. 👉 this sign means it is style or config which is currently symlinked and in use 
 -
 
 > MR's
@@ -20,6 +21,7 @@
 - Added hyprpicker in waybar. Thanks to @IT-ess [MR #675](https://github.com/JaKooLit/Hyprland-Dots/pull/675)
 - Improve monitor brightness control response?. Thanks to @lonerOrz [MR #750](https://github.com/JaKooLit/Hyprland-Dots/pull/750)
 - Improve rofi theme selector, adding preview. Huge thanks to @tnfru [MR #741](https://github.com/JaKooLit/Hyprland-Dots/pull/741)
+- Improved Waybar Style and Layout scripts. Thanks to @jteijema [MR #771](https://github.com/JaKooLit/Hyprland-Dots/pull/771)
 -
 
 > Thanks to these beautiful people for donating / sponsoring for the 3 months
@@ -35,6 +37,7 @@
 - Chris Paine (Buymecoffee)
 - Wang.w (Buymecoffee)
 -
+
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=22&pause=1000&color=F7077E&width=435&lines=v2.3.15)](https://git.io/typing-svg)
 
 > What's new?
