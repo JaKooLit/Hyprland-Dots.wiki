@@ -32,6 +32,9 @@ sh <(curl -L https://raw.githubusercontent.com/JaKooLit/Hyprland-Dots/main/Distr
 - Just a small note regarding Ubuntu Hyprland Github Project. Branches contains and as per Ubuntu Versions. Refer to branches Readme for installations
 - Ubuntu 24.04 LTS will pull from releases and rest will pull from branches. This was due to Ubuntu 24.04 can only install a very old version of Hyprland in which some Hyprland settings are not compatible
 
+> [!IMPORTANT]
+> Ubuntu 24.04 - Hyprland Project support ended 25 July 2025
+
 <h3 align="left">
 	<img src="https://github.com/JaKooLit/Telegram-Animated-Emojis/blob/main/Flags/Chequered Flag.webp" alt="Sparkles" width="38" height="50" /> 
 ❗❗❗  
