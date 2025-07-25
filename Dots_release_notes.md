@@ -1,5 +1,245 @@
 # Created this for easy reference rather than clicking each releases
 
+# v2.3.16
+Hey Hey Hey!
+It has been 2 months since I released a new version.
+
+Well, most users knew I was at work and I have been extremely busy
+
+But I am very thankful to the community for submitting Merge Request, submit a bug report, etc etc.
+
+Biggest change for this release was maybe using Quick Shell for Desktop Overview. Sorry Debian and Ubuntu, I am still trying to figure out how to install quickshell
+to all Debian Based Distro like Ubunt and Kali.
+
+Huge thanks to @SherLock707, original author of AGS Desktop Overview and I was happy that he shared quickshell overview
+
+In any case, enjoy. Please go through the Whats New and Changes as per below
+
+
+> What's new? & changes
+- introduction of quickshell (alternative to AGS overview)
+- adjusted copy.sh to for new quickshell
+- disabled explicit_sync by default
+- Added battery info on Hyprlock (only for laptop)
+- Added hyprpicker in waybar. However, not planning to add hyprpicker in the packages to install
+- Improved response for monitor brightness script
+- adjusted copy.sh to work with simple_sddm_2
+- integrated wallust color for SDDM theme simple_sddm_2
+- improved rofi theme selector (added preview)
+- improved rofi waybar style and configs selector script. 👉 this sign means it is style or config which is currently symlinked and in use 
+-
+
+> MR's
+- added hyprlock battery information to hyprlock. Thanks to @aditya-an1l [MR #705](https://github.com/JaKooLit/Hyprland-Dots/pull/705)
+- quickshell config. Huge Thanks to Kiran @SherLock707 [MR #737](https://github.com/JaKooLit/Hyprland-Dots/pull/737)
+- improved drop down terminal to behave like pyprland. Huge Thanks to Kira @SherLock707 [MR #723](https://github.com/JaKooLit/Hyprland-Dots/pull/723)
+- Added Romanian, Russian and Ukrainian translation for Readme file. Thanks to @CristianSw [MR #729](https://github.com/JaKooLit/Hyprland-Dots/pull/729)
+- Added hyprpicker in waybar. Thanks to @IT-ess [MR #675](https://github.com/JaKooLit/Hyprland-Dots/pull/675)
+- Improve monitor brightness control response?. Thanks to @lonerOrz [MR #750](https://github.com/JaKooLit/Hyprland-Dots/pull/750)
+- Improve rofi theme selector, adding preview. Huge thanks to @tnfru [MR #741](https://github.com/JaKooLit/Hyprland-Dots/pull/741)
+- Improved Waybar Style and Layout scripts. Thanks to @jteijema [MR #771](https://github.com/JaKooLit/Hyprland-Dots/pull/771)
+-
+
+> Thanks to these beautiful people for donating / sponsoring for the 3 months
+- zotrix (Kofi)
+- EdvardMajakari (Kofi)
+- ThreeFatPandas (Kofi)
+- mayf (Kofi)
+- Josh Mc (Kofi)
+- Vitalij (Kofi)
+- Scott G (Kofi)
+- Joel (Buymecoffee)
+- Bruno Correia(Buymecoffee)
+- Chris Paine (Buymecoffee)
+- Wang.w (Buymecoffee)
+-
+
+# v2.3.15
+First off, Huge thanks to @dwilliam62  for keeping an eye on the changes and exerting lots of efforts to changes / bug fixes / issues
+
+I'd like to thank community for submitting some bug fixes / updates on the Dots.
+
+I apologize for not being active for the past months. I was really busy with work.
+Im still at work so I cant really contribute much. Most likely by July until I can give my full attention to this projects
+
+I see some PR's already to development, and I recently tested this version. So I believe it is good to go to publish this release version.
+
+Anyway, time to close and publish this version for any MR and start to work on the development branch for next version
+
+- added mpvpaper support. See [`HERE`](https://github.com/JaKooLit/Hyprland-Dots/issues/631#issuecomment-2727228118)
+- Added `WindowRules-new.conf` in preparation for deprecation of windowrule v2
+- Added `WaybarScripts.sh` Waybar modules can use the default terminal set in `~/.config/hypr/UserConfigs/01-UserDefaults.conf`
+- Added Kitty Themes selector from downloaded theme from [`HERE`](https://github.com/dexpota/kitty-themes). Added in KooL Hyprland Settings `SUPER SHIFT E`
+- Note regarding the kitty themes selector. You MUST replace kitty config dir. There are lines needed in kitty.conf and themes are in that directory. 
+- `Kool Hyprland Settings` updated due to these "expansions"
+- moved `Kitty-wallust-colors`to kitty themes. User's can easily switch themes by choosing `01-Wallust` on kitty-themes-selector.
+- adjusted copy.sh to work with some shell like fish  
+- updated hyprlock configs - Repositioned and resize keyboard layouts
+
+
+> MR's
+- added video wallpaper preview for the Wallpaper Menu. Thanks to @lonerOrz [MR #637](https://github.com/JaKooLit/Hyprland-Dots/pull/637)
+- added wl-copy to swappy. Thanks to @Dolbaeb777K [MR #641](https://github.com/JaKooLit/Hyprland-Dots/pull/641)
+- added German README translation. Thanks to @mio-dokuhaki and his friend [MR #640](https://github.com/JaKooLit/Hyprland-Dots/pull/640)
+- added Keyboard Layout on hyprland. Thanks to @vailrahmatulin [MR #661](https://github.com/JaKooLit/Hyprland-Dots/pull/661)
+- Weather.py bug fix. Thanks to @mio-dokuhaki [MR #663](https://github.com/JaKooLit/Hyprland-Dots/pull/663)
+- Hyprpolkit bug fix. Thanks to @running4ever [MR #670](https://github.com/JaKooLit/Hyprland-Dots/pull/670)
+- Screenshot.sh bug fix. Thanks to @69MichelleDB [MR #680](https://github.com/JaKooLit/Hyprland-Dots/pull/680)
+- Roribeats.sh additional stop music function. Thanks to Mtp81 [MR #691](https://github.com/JaKooLit/Hyprland-Dots/pull/691)
+- Waybar bug fix - correct week no.s . Thank to @Urkrathos [MR #693](https://github.com/JaKooLit/Hyprland-Dots/pull/693)
+- Better Kitty theme switcher. Thanks to @tnfru [MR #694](https://github.com/JaKooLit/Hyprland-Dots/pull/694)
+- Weather.sh minor bug fix. Thanks to @ItsChoudhry [MR #689](https://github.com/JaKooLit/Hyprland-Dots/pull/689Main t)
+
+> Thanks to these beautiful people for donating / sponsoring for the past months
+- EdvardMajakari (Kofi)
+- ThreeFatPandas (Kofi)
+- Wan.w (Buymecoffee)
+- ChrisPaine (Buymecoffee)
+- BrunoCorreia (Buymecoffee)
+
+# v2.3.14
+As usual, created this for backup as incoming new v2.3.15 is in the horizon
+
+- default rofi style is Style-4 . You can change to a new rofi theme with `SUPER CTL R` or `SUPER CTRL SHIFT R` 
+- dropped pyprland in favor of Hyprland built in tool.
+- dopping pyprland means I will not include anymore in the list of packages to install and I will not include in the backup process.
+- Previous pyprland `SUPER Z` zoom will be removed as well.
+- Desktop zoom or magnifier will now be `SUPER ALT mouse middle scroll up or down` so yeah keybind change :)
+- drop down terminal will still be `SUPER SHIFT Return` but to exit the drop down terminal is `SUPER Q` or by typing `exit`
+- added `waybar style [Extra] Neon Cicuit`
+- expanded KooL Settings Rofi menu - added Dark Light theme switcher
+- expanded KooL Settings Rofi menu - added Gamemode
+- expanded KooL Settings Rofi menu - added User-Defaults
+- expanded KooL Settings Rofi menu - added nwg-look, qt6ct & qt5ct on KooL Hyprland Settings. 
+- added `cursor_trail 1` to kitty.conf.
+- edited Dark-Light.sh to not close kitty during theme switch
+- added tooltip on mpris, updated waybar 0-ja-0 layout
+- added [Extra] ML4W waybar starter style
+- hardware_cursor is disabled if nvidia gpu detected
+
+- User Settings changes: ~/.config/hypr/UserConfigs/UserSettings.conf 
+- NOTE: may affect some packages behaviour like pyprland
+- misc:enable_swallow = off
+- touchpad:natural_scroll = true
+
+
+- Along with this release will be uninstall script on `Distro-Hyprland install scripts`. Mind you that this could make your system unstable.
+- You are given choices which packages to uninstall and configs to remove.
+
+> fixes / done from issues & discussions
+- Fixed some UserSettings.conf variables. [ISSUE #623](https://github.com/JaKooLit/Hyprland-Dots/issues/623)
+
+> MR's
+- Japanese Readme Translation. Huge thanks to @mio-dokuhaki [`MR #622`](https://github.com/JaKooLit/Hyprland-Dots/pull/622)
+- Added some icons on waybar workspaces#rw. Thanks to @brockar [`NR #628`](https://github.com/JaKooLit/Hyprland-Dots/pull/628)
+
+
+> Thanks to these beautiful people for donating / sponsoring for the past months
+- Pain (Ko-Fi - Monthly)
+- skarpass (Kofi)
+- yeonatan (buy me coffee)
+- solomon (buy me coffee)
+- lurifos (Ko-Fi)
+- dwilliams (Ddubs) (Ko-Fi)
+- zotrix (Ko-Fi)
+
+# v2.3.13
+As usual, creating this release to prepare for the upcoming v2.3.14 in the main.
+
+In case you wonder, all the releases are currently 1 version older from main.
+
+- HEADS up some minor keybinds and script change (not really)
+- The KooL Hyprland Settings Menu (SUPER SHIFT E) is moved into scripts directory. This is because I will expand this at later stage.
+- Keybinds remain unchanged by it is now added in `default keybinds.conf`, taken out from `UserKeybinds.conf`
+- Introduction of `01-UserDefaults.conf` file on UserConfigs, for users to state their default terminal, file manager including search engine. The file `~/.config/hypr/UserConfigs/01-UserDefaults.conf` have some added comments so even a 5 yrs old kid can understand.
+- copy.sh is modified to offer restore of `01-UserDefaults.conf` 
+- Added Prismatic Glow Waybar Style
+- Added Top and Bot, Summit split v2 waybar layout
+- Adjusted Select Wallpaper and effects yad notification for SDDM setter to avoid multiple yad notifications
+- reduced yad timeout for applying SDDM background to 5 secs from 10 secs
+- updated startup_apps.conf. remove & on most of the startup
+- corrected some items in hyprlock.conf
+- added gamemode on KooDotSettings-Menu
+- added Rofi - solarized theme
+- Added a universal Distro-Hyprland install script on Dots, which will clone and download appropriate Distros. See README for details
+
+
+> Thanks to these beautiful people for donating / sponsoring for the past months
+- Pain (Ko-Fi - Monthly)
+- skarpass (Kofi)
+- yeonatan (buy me coffee)
+- solomon (buy me coffee)
+- lurifos (Ko-Fi)
+- dwilliams (Ddubs) (Ko-Fi)
+
+
+# v2.3.12
+This is serving as backup for v2.3.12 since v2.3.13 is coming soon...
+
+
+> What's new?
+- Hyprlock removal of the picture, move down the date and added some other fonts as well
+<p align="left">
+    <img align="center" width="75%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Changelogs-Screenshots/2.3.12/screenlock1.png" />
+
+- improvement of aesthetics for the rofi-wallpaper menu
+<p align="left">
+    <img align="center" width="75%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Changelogs-Screenshots/2.3.12/rofi-wallpaper2.png" />
+
+- 28-Feb-205 returned old wlogout styte. >1080p
+<p align="left">
+    <img align="center" width="75%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Changelogs-Screenshots/2.3.12/>1080p.png" />
+
+- 28-Feb-205 returned old wlogout styte. <1080p
+<p align="left">
+    <img align="center" width="75%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Changelogs-Screenshots/2.3.12/<1080p.png" />
+
+
+- added some waybar styles and layouts
+- rofi themes and configs tweaked
+- added rofi-vertical
+- featuring rofi style 9 for this release. A modified version of rofi style provided by @lonerOrz
+- added nwg-displays to handle monitor configuration ( you need to install nwg-displays)
+- added an option to create and save `Monitor Profiles`.
+- added UserModules in waybar. Basically this is where users add their own waybar modules. copy.sh will restore this file so it is paramount that it should not be renamed
+- can now change the kb_layout (if you have more than 1 kb_layout set of course) even on screenlocked (hyprlock)
+- Default weather provider is now the python based since it is now getting user location automatically thanks to latest MR.
+- improved copy.sh: will restore automatically previous wallpaper
+- improved copy.sh: will restore unique waybar styles and configs created in their respective directories. (This is only done if user chose to overwrite waybar directory of course). NOTE: User need to choose waybar styles and layouts before running copy.sh. This is to refresh the symlinks
+- improved copy.sh: will restore unique rofi themes in ~/.config/rofi/themes. So you can load again your own rofi themes
+
+#### expanded functionality of `SUPER SHIFT E`
+- Choosing Hyprland Animations
+- Choosing Rofi Themes
+- Choosing Monitor Profiles
+- Added the `Search Keybinds` function
+
+last minute push after publish [YT video](https://youtu.be/oBJb1qMNKY0?si=seepWXfIj0kVIMdv)
+- added rofi shared-fonts.rasi and will be restored when running copy.sh. Basically this is where you can change fonts and sizes
+- This mean that all rofi themes are altered. But should not affect much by setting a global font
+- added rofi style 14
+- added yad timeout of 10secs for setting the sddm background
+
+
+> fixes / done from issues & discussions
+- added an option to create and save `Monitor Profiles`
+- Fixed SDDM setting of background from v2.3.11. Thanks to skarpass from Discord for the idea. Kindly note SDDM wallpaper background is ONLY supported for Sequoia_2 theme which I set to install, if you opted to install SDDM theme
+- Fixed pixelated wallpaper on wallpaper menu for lower resolutions. [ISSUE #589](https://github.com/JaKooLit/Hyprland-Dots/issues/589)
+- added initial prompts to release.sh and upgrade.sh scripts [DISCUSSION #573](https://github.com/JaKooLit/Hyprland-Dots/discussions/573)
+
+
+> MR's
+- auto location detection of Weather.py . Thanks to @brockar for this [`MR #574`](https://github.com/JaKooLit/Hyprland-Dots/pull/574)
+- added a limit of 30fps for waybar-cava.sh as it helps reducing cpu usage. Thanks to @dwilliams62 for [`MR #587`](https://github.com/JaKooLit/Hyprland-Dots/pull/587) and idea from @Packss [Enhancement Request](https://github.com/JaKooLit/Hyprland-Dots/issues/586)
+
+> Thanks to these beautiful people for donating / sponsoring for the past months
+- Pain (Ko-Fi - Monthly)
+- skarpass (Kofi)
+- yeonatan (buy me coffee)
+- solomon (buy me coffee)
+- lurifos (Ko-Fi)
+
+
 # v2.3.11
 Well folks, 2.3.11 have some significant changes and improvements and some breaking changelogs as well.
 
