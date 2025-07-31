@@ -1,7 +1,7 @@
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=22&pause=1000&color=F7077E&width=435&lines=v2.3.17-development)](https://git.io/typing-svg)
 
 > What's new? & changes
--
+- initial waybar style updated / changed to [EXTRA] Neon Circuit
 
 > MR's
 -
