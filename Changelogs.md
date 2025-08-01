@@ -2,6 +2,8 @@
 
 > What's new? & changes
 - initial waybar style updated / changed to [EXTRA] Neon Circuit
+- added keybinds (UserKeybinds.conf) Move current workspaces to monitors (left right up or down) - NOTE that I have added F9, F10 F11 and F12 as default keybinds. It is on UserKeybinds.conf
+-
 
 > MR's
 -
