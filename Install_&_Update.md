@@ -55,28 +55,43 @@ git stash && git pull
 ## 🏴‍☠️🏴‍☠️🏴‍☠️🏴‍☠️  *** DEBIAN and UBUNTU Hyprland Dots UPDATING NOTES *** 🏴‍☠️🏴‍☠️🏴‍☠️🏴‍☠️🏴‍☠️
 > [!IMPORTANT]
 > This is very Important for Debian and Ubuntu Dots
-- Some parts of KooL's Dots are not compatible on Debian and Ubuntu especially the hyprland settings. 
-- That is the reason the DOTS for those distro's are "fixed" and they are being pulled from different branch of this repo.
+> A recent update to Debian, and ubuntu 24.04LTS and 25.10 allow them to run current Hyprland version. 
+> As of this writing, that's 0.51.1
+> Debian builds from Source,  ubuntu from a PPA 
 
-- for Debian and Ubuntu if you want to update from newest KooL's dots versions (main branch), after running copy.sh, you will have 100% error which will appear on top. However, Hyprland is very good in pin pointing those errors. 
-- You can simply just remove those lines or add # on those lines. Then, it should be ok.
+### Ubuntu users make sure you pull from the correct branch when installing Hyprland!  
+ - The installer will pull optionally pull the dotfiles and install them. 
 
-
-- For Ubuntu 24.04, you can update your dots from the Ubuntu-24.04-Dots branch of Hyprland-Dots
+-  Ubuntu 24.04  
 ```bash
-git clone --depth=1 https://github.com/JaKooLit/Hyprland-Dots.git -b Ubuntu-24.04-Dots ~/Ubuntu-Hyprland-24.04
-cd ~/Ubuntu-Hyprland-24.04
+git clone --depth=1 https://github.com/JaKooLit/Ubuntu-Hyprland.git -b 24.04  ~/Ubuntu-Hyprland
+cd ~/Ubuntu-Hyprland
+./install.sh
+```
+- Ubuntu 25.10  
+```bash
+git clone --depth=1 https://github.com/JaKooLit/Ubuntu-Hyprland.git -b 25.10  ~/Ubuntu-Hyprland
+cd ~/Ubuntu-Hyprland
+./install.sh
+```
+
+- Debian Trixie or later only! 
+```bash
+git clone --depth=1 https://github.com/JaKooLit/Debian-Hyprland.git   ~/Ubuntu-Hyprland
+cd ~/Debian-Hyprland
+./install.sh
+```
+
+
+To download the dotfiles only run: 
+
+```bash
+git clone --depth=1 https://github.com/JaKooLit/Hyprland-Dots  ~/Hyprland-Dots
+cd ~/Hyprland-Dots
 ./copy.sh
 ```
 
-- For Debian and other Ubuntu, you can update your dots from the Deb-Untu-Dots branch of Hyprland-Dots
-```bash
-git clone --depth=1 https://github.com/JaKooLit/Hyprland-Dots.git -b Deb-Untu-Dots ~/Deb-Ubuntu-Hyprland
-cd ~/Deb-Ubuntu-Hyprland
-./copy.sh
-```
-
-- But then again as I mentioned above, it is a lot less hassle for you to just RE-DOWNLOAD and RE-RUN the <distro>-Hyprland scripts above as I mentioned above
+- For existing users of Ubuntu, or debian, you MUST  RE-DOWNLOAD and RE-RUN the <distro>-Hyprland scripts. In order to get the updated version of Hyprland and support for the current dotfiles. 
 
 
 ## 🔔 Automatic copy of dotfiles / configurations
