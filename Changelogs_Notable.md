@@ -1,6 +1,6 @@
 ## This is where I will put the notable updates 👏🏼 and some "Breaking Changes" 😡 
 
-# NOTE THIS IS MOVED [`HERE`](https://github.com/JaKooLit/Hyprland-Dots/issues/631)
+# NOTE THIS IS MOVED [`HERE`](https://github.com/LinuxBeginnings/Hyprland-Dots/issues/631)
 ## v2.3.14
 - dropped pyprland in favor of Hyprland built in tool.
 - Desktop zoom or magnifier will now be `SUPER ALT mouse middle scroll up or down` so yeah keybind change :)
@@ -69,7 +69,7 @@ last minute push after publish [YT video](https://youtu.be/oBJb1qMNKY0?si=seepWX
 
 - Introduction of KooL's Dots notification. Added beside swaync waybar module group. In this way, it will check first for update with user's choice and up to user to proceed with update or not.
 
-- minor breaking changes. New wallpaper menu needs package `bc` to calculate for icon size. If you are facing issue, install `bc` . See [THIS ISSUE](https://github.com/JaKooLit/Hyprland-Dots/issues/562)
+- minor breaking changes. New wallpaper menu needs package `bc` to calculate for icon size. If you are facing issue, install `bc` . See [THIS ISSUE](https://github.com/LinuxBeginnings/Hyprland-Dots/issues/562)
 
 - Move some keybinds from `~/.config/hypr/configs/keybinds.conf` into `~/.config/hypr/UserConfigs/UserKeybiinds.conf`
 

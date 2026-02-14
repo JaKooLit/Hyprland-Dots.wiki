@@ -5,7 +5,7 @@
 - NOTE: you need package `curl` for this to work
 
 ```bash
-sh <(curl -L https://raw.githubusercontent.com/JaKooLit/Hyprland-Dots/main/Distro-Hyprland.sh)
+sh <(curl -L https://raw.githubusercontent.com/LinuxBeginnings/Hyprland-Dots/main/Distro-Hyprland.sh)
 ```
 
 - you can now use above command to automatically clone the Distro-Hyprland install scripts below
@@ -15,17 +15,17 @@ sh <(curl -L https://raw.githubusercontent.com/JaKooLit/Hyprland-Dots/main/Distr
 > [!TIP]
 > 🌐 KooL's Hyprland-Dots are being pulled by these Hyprland-Install Scripts below
 
-- [Fedora-Linux](https://github.com/JaKooLit/Fedora-Hyprland)
+- [Fedora-Linux](https://github.com/LinuxBeginnings/Fedora-Hyprland)
 
-- [Arch-Linux](https://github.com/JaKooLit/Arch-Hyprland)
+- [Arch-Linux](https://github.com/LinuxBeginnings/Arch-Hyprland)
 
-- [OpenSUSE Tumbleweed](https://github.com/JaKooLit/OpenSuse-Hyprland)
+- [OpenSUSE Tumbleweed](https://github.com/LinuxBeginnings/OpenSuse-Hyprland)
 
-- [NixOS](https://github.com/JaKooLit/NixOS-Hyprland) * see note below for updating.
+- [NixOS](https://github.com/LinuxBeginnings/NixOS-Hyprland) * see note below for updating.
 
-- [Debian Trixie and SID Linux](https://github.com/JaKooLit/Debian-Hyprland) - pulled from different branch
+- [Debian Trixie and SID Linux](https://github.com/LinuxBeginnings/Debian-Hyprland) - pulled from different branch
 
-- [Ubuntu Linux](https://github.com/JaKooLit/Ubuntu-Hyprland) - pulled from different branch / release. See note below
+- [Ubuntu Linux](https://github.com/LinuxBeginnings/Ubuntu-Hyprland) - pulled from different branch / release. See note below
 
 > [!NOTE]
 > Ubuntu - Hyprland Project
@@ -36,7 +36,7 @@ sh <(curl -L https://raw.githubusercontent.com/JaKooLit/Hyprland-Dots/main/Distr
 > Ubuntu 24.04 - Hyprland Project support ended 25 July 2025
 
 <h3 align="left">
-	<img src="https://github.com/JaKooLit/Telegram-Animated-Emojis/blob/main/Flags/Chequered Flag.webp" alt="Sparkles" width="38" height="50" /> 
+	<img src="https://github.com/LinuxBeginnings/Telegram-Animated-Emojis/blob/main/Flags/Chequered Flag.webp" alt="Sparkles" width="38" height="50" /> 
 ❗❗❗  
  To update to current Hyprland Dots, it is HIGHLY recommended to re-download the above Distro-Hyprland install scripts. This is because to ensure newest packages required for the changes are installed. The script is adjusted so you will get the latest Dots
 ❗❗❗
@@ -64,20 +64,20 @@ git stash && git pull
 
 -  Ubuntu 24.04  
 ```bash
-git clone --depth=1 https://github.com/JaKooLit/Ubuntu-Hyprland.git -b 24.04  ~/Ubuntu-Hyprland
+git clone --depth=1 https://github.com/LinuxBeginnings/Ubuntu-Hyprland.git -b 24.04  ~/Ubuntu-Hyprland
 cd ~/Ubuntu-Hyprland
 ./install.sh
 ```
 - Ubuntu 25.10  
 ```bash
-git clone --depth=1 https://github.com/JaKooLit/Ubuntu-Hyprland.git -b 25.10  ~/Ubuntu-Hyprland
+git clone --depth=1 https://github.com/LinuxBeginnings/Ubuntu-Hyprland.git -b 25.10  ~/Ubuntu-Hyprland
 cd ~/Ubuntu-Hyprland
 ./install.sh
 ```
 
 - Debian Trixie or later only! 
 ```bash
-git clone --depth=1 https://github.com/JaKooLit/Debian-Hyprland.git   ~/Ubuntu-Hyprland
+git clone --depth=1 https://github.com/LinuxBeginnings/Debian-Hyprland.git   ~/Ubuntu-Hyprland
 cd ~/Debian-Hyprland
 ./install.sh
 ```
@@ -86,7 +86,7 @@ cd ~/Debian-Hyprland
 To download the dotfiles only run: 
 
 ```bash
-git clone --depth=1 https://github.com/JaKooLit/Hyprland-Dots  ~/Hyprland-Dots
+git clone --depth=1 https://github.com/LinuxBeginnings/Hyprland-Dots  ~/Hyprland-Dots
 cd ~/Hyprland-Dots
 ./copy.sh
 ```
@@ -122,7 +122,7 @@ cd ~/Hyprland-Dots
 - Please see the Important note above. Or better remove that directory first by typing in your terminal `rm rf Hyprland-Dots`
 
 ```bash
-git clone --depth=1 https://github.com/JaKooLit/Hyprland-Dots.git
+git clone --depth=1 https://github.com/LinuxBeginnings/Hyprland-Dots.git
 cd Hyprland-Dots
 ```
 
@@ -161,7 +161,7 @@ chmod +x upgrade.sh
 - To update your dots, you simply just add necessary packages in your `packages-fonts.nix` and then ran the `copy.sh` as per above. 
 
 #### 🗒️ Manual copy (not recommended for newbies) as I may have missed something
-- Make sure you have the necessary packages as stated [HERE](https://github.com/JaKooLit/Hyprland-Dots/wiki/Packages_Required)
+- Make sure you have the necessary packages as stated [HERE](https://github.com/LinuxBeginnings/Hyprland-Dots/wiki/Packages_Required)
 - Backup your existing directories in ~/.config (advisable)
 - copy all contents of configs into ~/.config, overwriting all
 - copy contents of wallpapers into ~/Pictures/wallpapers/ (create wallpapers directory if required)
@@ -207,7 +207,7 @@ Log out and Re-log in
 ### Development Branch
 - If you want to see the what is upcoming or participate in enhancing the dots
 ```bash
-git clone --depth=1 -b development https://github.com/JaKooLit/Hyprland-Dots.git ~/Hyprland-Dots-development
+git clone --depth=1 -b development https://github.com/LinuxBeginnings/Hyprland-Dots.git ~/Hyprland-Dots-development
 cd Hyprland-Dots-development
 chmod +× copy.sh
 ./copy.sh

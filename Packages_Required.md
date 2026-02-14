@@ -41,20 +41,20 @@
 ## Installation
 - See Readme on each Hyprland Scripts
 
-- [Fedora-Linux](https://github.com/JaKooLit/Fedora-Hyprland)
+- [Fedora-Linux](https://github.com/LinuxBeginnings/Fedora-Hyprland)
 
-- [Arch-Linux](https://github.com/JaKooLit/Arch-Hyprland)
+- [Arch-Linux](https://github.com/LinuxBeginnings/Arch-Hyprland)
 
-- [NixOS](https://github.com/JaKooLit/NixOS-Hyprland)
+- [NixOS](https://github.com/LinuxBeginnings/NixOS-Hyprland)
 
-- [OpenSUSE Tumbleweed](https://github.com/JaKooLit/OpenSuse-Hyprland)
+- [OpenSUSE Tumbleweed](https://github.com/LinuxBeginnings/OpenSuse-Hyprland)
 
-- [Debian Trixie & SID Linux](https://github.com/JaKooLit/Debian-Hyprland)
+- [Debian Trixie & SID Linux](https://github.com/LinuxBeginnings/Debian-Hyprland)
 
-- [Ubuntu Linux](https://github.com/JaKooLit/Ubuntu-Hyprland)
+- [Ubuntu Linux](https://github.com/LinuxBeginnings/Ubuntu-Hyprland)
 
 ## Keybindings
-- [`KEYBINDS`](https://github.com/JaKooLit/Hyprland-Dots/wiki/Keybinds)
+- [`KEYBINDS`](https://github.com/LinuxBeginnings/Hyprland-Dots/wiki/Keybinds)
 - `SUPER H` for a quick launch of keyhints which contains most used keybinds
 - `SUPER SHIFT K` to search configured keybinds
 - `SUPER SHIFT E` - choose "View Keybinds" to view/edit Keybinds

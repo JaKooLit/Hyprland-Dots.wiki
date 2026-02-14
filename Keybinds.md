@@ -119,10 +119,10 @@ Workspaces, Window related
 - `SUPER SHIFT E` to view Additional Keybinds / View Hyprland Settings
 
 <div style="display: flex; justify-content: space-between; width: 100%;">
-  <a href="https://github.com/JaKooLit/Hyprland-Dots" style="text-align: left;">
+  <a href="https://github.com/LinuxBeginnings/Hyprland-Dots" style="text-align: left;">
     <kbd>Back to Main 🔙</kbd>
   </a>
-  <a href="https://github.com/JaKooLit/Hyprland-Dots/wiki" style="text-align: right;">
+  <a href="https://github.com/LinuxBeginnings/Hyprland-Dots/wiki" style="text-align: right;">
     <kbd>Back to WIKI 🔙</kbd>
   </a>
 </div>

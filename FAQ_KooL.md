@@ -7,7 +7,7 @@
 ## ⌨️ KEYBINDS
 <div align="left">
 <br>
-<a href="https://github.com/JaKooLit/Hyprland-Dots/wiki/Keybinds"><kbd> <br> KEYBINDS ⌨ <br> </kbd></a>
+<a href="https://github.com/LinuxBeginnings/Hyprland-Dots/wiki/Keybinds"><kbd> <br> KEYBINDS ⌨ <br> </kbd></a>
 </div>
 
 #### 😕 Hey Ja, Im confused, where to put settings since you have lots of source files in hyprland.conf
@@ -19,7 +19,7 @@
 ---
 
 #### 🙋 How to uninstall KooL Dots? 
-- See [`HERE`](https://github.com/JaKooLit/Hyprland-Dots/wiki/Uninstall)
+- See [`HERE`](https://github.com/LinuxBeginnings/Hyprland-Dots/wiki/Uninstall)
 ---
 
 #### 🎗️ KooL Hyprland configurations
@@ -148,16 +148,16 @@
 ---
 
 #### ⌨️ Keyboard layout switch.
-- pls see this PR [`Pull Request #292`](https://github.com/JaKooLit/Hyprland-Dots/pull/292)
+- pls see this PR [`Pull Request #292`](https://github.com/LinuxBeginnings/Hyprland-Dots/pull/292)
 - a note from author ["If the layout in the waybar does not match the current keyboard layout, run: echo "us" > ~./.cache/kb_layout instead of "us", put the identifier of the current keyboard layout, for example "ru" or "en" or "ua", etc."]
 ---
 
 #### ⌨ Keyboard switching issue for multiple keyboard layouts
-- This [`POST`](https://github.com/JaKooLit/Hyprland-Dots/issues/422) maybe a fix
+- This [`POST`](https://github.com/LinuxBeginnings/Hyprland-Dots/issues/422) maybe a fix
 ---
 
 #### ☀️ Cant control brightness of monitor on laptop
-- This might work for you especially if you have nvidia [`LINK`](https://github.com/JaKooLit/Arch-Hyprland/issues/82#issuecomment-2129291707)
+- This might work for you especially if you have nvidia [`LINK`](https://github.com/LinuxBeginnings/Arch-Hyprland/issues/82#issuecomment-2129291707)
 or this might help ['Arch Wiki Backlight'](https://wiki.archlinux.org/title/Backlight)
 ---
 
@@ -202,7 +202,7 @@ or this might help ['Arch Wiki Backlight'](https://wiki.archlinux.org/title/Back
 ---
 
 #### 🫥 Improving performance for Older Nvidia Cards using driver 470
-- [`SEE HERE`](https://github.com/JaKooLit/Hyprland-Dots/discussions/123#discussion-6035205)
+- [`SEE HERE`](https://github.com/LinuxBeginnings/Hyprland-Dots/discussions/123#discussion-6035205)
 
 #### 🔣 How to add additional keyboard layout / language
 - `super shit e` - User Settings

@@ -1,7 +1,7 @@
 ### 💞 These are videos and reviews 
 
 ### Youtube videos (Click to view and watch the playlist)
-[![Youtube Playlist Thumbnail](https://raw.githubusercontent.com/JaKooLit/screenshots/main/Youtube.png)](https://youtube.com/playlist?list=PLDtGd5Fw5_GjXCznR0BzCJJDIQSZJRbxx&si=iaNjLulFdsZ6AV-t)
+[![Youtube Playlist Thumbnail](https://raw.githubusercontent.com/LinuxBeginnings/screenshots/main/Youtube.png)](https://youtube.com/playlist?list=PLDtGd5Fw5_GjXCznR0BzCJJDIQSZJRbxx&si=iaNjLulFdsZ6AV-t)
 
 ### 3rd Party
 - 🔥 by KsK Royal (English) Kali Linux xfce [`Youtube Link`](https://youtu.be/NtpRtSBjz3I?si=YGkS75u_7cW5D_zu)

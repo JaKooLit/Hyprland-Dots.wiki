@@ -1,7 +1,7 @@
 ## 🎗️ FAQ For Decorations an Themings and Decorations
 
 #### Hyprland + Plasma QT apps theming
-- See [THIS](https://github.com/JaKooLit/Hyprland-Dots/wiki/HOW-TO#qt-apps-theming)
+- See [THIS](https://github.com/LinuxBeginnings/Hyprland-Dots/wiki/HOW-TO#qt-apps-theming)
 
 #### ♨️ Adjusting fonts sizes and font scaling including waybar fonts
 - nwg-look is a very good app. Use it to adjust your own preference. 
@@ -37,7 +37,7 @@
 
 
 #### ♨️ Themes are broken when changing dark light or NO THEMES after installing even opted to install GTK Themes
-- Check contents of ~.themes and ~.icons . If no contents, you can download from here [`GTK Themes & Icons Link`](https://github.com/JaKooLit/GTK-themes-icons)
+- Check contents of ~.themes and ~.icons . If no contents, you can download from here [`GTK Themes & Icons Link`](https://github.com/LinuxBeginnings/GTK-themes-icons)
 - Press the dark light button on waybar "󰔎" to switch between dark or light and gtk theme to take effect. Or use nwg-look utility to adjust GTK settings.
 - If you opt for GTK themes, Bibata cursor was also downloaded in your system.
 - You can also install your own dark and light themes and icons. Just ensure to rename the themes icons  with -Dark or -Light as this is the reference keyword that script is looking for if you want to utilize the dark / light transition script.
@@ -54,4 +54,4 @@
 - Note that by default is sourcing colors from wallust. If you dont want the wallust color, around line 9 delete or put # on `source = $HOME/.config/hypr/wallust/wallust-hyprland.conf` . 
 - all the one with $color0-15 are from wallust-colors. Set colors how ever you want. [`Hyprland WIKI`](https://wiki.hyprland.org/Configuring/Variables)
 > [!NOTE]
-> In order for this to take effect, you need to disable the Rainbow Colors. See [`HERE`](https://github.com/JaKooLit/Hyprland-Dots/wiki/FAQ_KooL#%EF%B8%8F-dont-like-rainbow-borders)
+> In order for this to take effect, you need to disable the Rainbow Colors. See [`HERE`](https://github.com/LinuxBeginnings/Hyprland-Dots/wiki/FAQ_KooL#%EF%B8%8F-dont-like-rainbow-borders)

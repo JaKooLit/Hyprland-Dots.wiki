@@ -19,7 +19,7 @@
 - Or you dont really need to worry about since the modules not defined on waybar configs are not loaded.
 - So best and recommended to is to edit both the configs and styles that you prefer on configs and styles directory in  `~/.config/waybar` . Then simply load it. 
 
-- See [HERE](https://github.com/JaKooLit/Hyprland-Dots/wiki/Customizing_waybar) for customizing your waybar 
+- See [HERE](https://github.com/LinuxBeginnings/Hyprland-Dots/wiki/Customizing_waybar) for customizing your waybar 
 
 
   > [!NOTE]
@@ -44,7 +44,7 @@
 
 #### 🔣 waybar-cava broken
 <p align="center">
-    <img align="center" width="49%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/Errors/waybar-caba.png" />
+    <img align="center" width="49%" src="https://raw.githubusercontent.com/LinuxBeginnings/screenshots/main/Errors/waybar-caba.png" />
 
 - This is because LANG on locale was not set. You can set your system locale 
 - edit `/etc/locale.conf` and add
@@ -62,7 +62,7 @@ sudo localectl set-locale LANG=en_US.UTF-8
 #### 🫢 waybar idle-inhibitor
 - this one is mostly ask. [`LINK`](https://github.com/Alexays/Waybar/wiki/Module:-Idle-Inhibitor)
 <p align="center">
-    <img align="center" width="49%" src="https://raw.githubusercontent.com/JaKooLit/screenshots/main/FAQ/idle-inhibit.png" />
+    <img align="center" width="49%" src="https://raw.githubusercontent.com/LinuxBeginnings/screenshots/main/FAQ/idle-inhibit.png" />
 </p>
 
 

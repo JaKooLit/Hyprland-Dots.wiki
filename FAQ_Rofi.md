@@ -13,6 +13,6 @@
 
 #### 🫓 Flatpak apps not showing in rofi
 - Try logging out and back in.
-- [`THIS`](https://github.com/JaKooLit/Debian-Hyprland/issues/72#issuecomment-2118682548)  might help
+- [`THIS`](https://github.com/LinuxBeginnings/Debian-Hyprland/issues/72#issuecomment-2118682548)  might help
 
 
